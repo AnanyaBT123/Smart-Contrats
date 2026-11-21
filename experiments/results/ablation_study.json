@@ -1,0 +1,61 @@
+{
+  "Static Only": {
+    "total_samples": 5,
+    "true_positives": 1,
+    "true_negatives": 2,
+    "false_positives": 2,
+    "false_negatives": 0,
+    "accuracy": 0.6,
+    "precision": 0.3333,
+    "recall": 1.0,
+    "f1_score": 0.5,
+    "false_positive_rate": 0.5,
+    "false_negative_rate": 0.0,
+    "execution_time_sec": 0.184,
+    "avg_time_per_contract_ms": 36.78
+  },
+  "Static + ML": {
+    "total_samples": 5,
+    "true_positives": 1,
+    "true_negatives": 4,
+    "false_positives": 0,
+    "false_negatives": 0,
+    "accuracy": 1.0,
+    "precision": 1.0,
+    "recall": 1.0,
+    "f1_score": 1.0,
+    "false_positive_rate": 0.0,
+    "false_negative_rate": 0.0,
+    "execution_time_sec": 0.321,
+    "avg_time_per_contract_ms": 64.24
+  },
+  "Static + Dynamic": {
+    "total_samples": 5,
+    "true_positives": 1,
+    "true_negatives": 3,
+    "false_positives": 1,
+    "false_negatives": 0,
+    "accuracy": 0.8,
+    "precision": 0.5,
+    "recall": 1.0,
+    "f1_score": 0.6667,
+    "false_positive_rate": 0.25,
+    "false_negative_rate": 0.0,
+    "execution_time_sec": 0.254
+  },
+  "Static + ML + Dynamic (Proposed)": {
+    "total_samples": 5,
+    "true_positives": 1,
+    "true_negatives": 3,
+    "false_positives": 1,
+    "false_negatives": 0,
+    "accuracy": 0.8,
+    "precision": 0.5,
+    "recall": 1.0,
+    "f1_score": 0.6667,
+    "false_positive_rate": 0.25,
+    "false_negative_rate": 0.0,
+    "execution_time_sec": 0.411,
+    "avg_time_per_contract_ms": 82.13
+  }
+}
