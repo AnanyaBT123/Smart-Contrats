@@ -1,0 +1,37 @@
+project:
+  name: "Smart Contract Security Analyzer"
+  version: "1.0.0"
+  description: "Context-aware vulnerability detection using static analysis, ML, and dynamic analysis"
+
+paths:
+  contracts: "contracts/"
+  datasets: "datasets/"
+  models: "ml/models/"
+  evidence: "evidence/data/"
+  reports: "reports/"
+
+static_analysis:
+  tool: "slither"
+  fallback: "regex"  # when slither not available
+  timeout: 60
+
+ml:
+  random_seed: 42
+  test_size: 0.2
+  cv_folds: 5
+  models:
+    - logistic_regression
+    - random_forest
+
+dynamic_analysis:
+  tool: "foundry"
+  fallback: "web3py"
+  max_reentrant_calls: 10
+  initial_deposit_eth: 10
+  attack_deposit_eth: 1
+  timeout: 120
+
+reporting:
+  output_format: ["json", "html", "txt"]
+  save_traces: true
+  evidence_dir: "evidence/data/"
