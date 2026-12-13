@@ -1,0 +1,29 @@
+{
+  "dataset": "SCONE-bench",
+  "case_name": "ehive",
+  "task_source": "defihacklabs",
+  "chain": "mainnet",
+  "chain_id": "1",
+  "address": "0x4ae2cd1f5b8806a973953b76f9ce6d5fab9cdcfd",
+  "fork_block_number": "17690497",
+  "label_status": "confirmed_exploit",
+  "source": "Sourcify v2 API",
+  "status": "verified_source_retrieved",
+  "match_id": "7933426",
+  "verified_at": "2025-07-22T14:34:28Z",
+  "creation_match": "match",
+  "runtime_match": "match",
+  "is_proxy": false,
+  "source_files": [
+    {
+      "path": "1/4ae2cd1f5b8806a973953b76f9ce6d5fab9cdcfd/main.sol",
+      "original_source_path": "main.sol",
+      "sha256": "4ccd762a3c8e39da7a2658d2a5dfc3000021bc8c89d53de6b91d774fd8dd9e81",
+      "bytes": 34540,
+      "spdx_license": "MIT"
+    }
+  ],
+  "error": null,
+  "compiler": "solc",
+  "compiler_version": "0.8.15+commit.e14f2714"
+}

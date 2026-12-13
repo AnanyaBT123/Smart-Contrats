@@ -1,0 +1,46 @@
+{
+  "schema_version": "1.0",
+  "contract_id": "c765ae7eb9bdf8be058a4c0579295336030c30c7244e75c7ec7617037c66fb76",
+  "contract_path": "C:\\Users\\anany\\OneDrive\\Documents\\Blochchain\\datasets\\external\\smartbugs-wild\\contracts\\0x0000000000027f6d87be8ade118d9ee56767d993.sol",
+  "analyzer_results": [
+    {
+      "analyzer_name": "slither",
+      "analyzer_version": null,
+      "status": "unavailable",
+      "execution_time_seconds": 0.0,
+      "exit_code": null,
+      "error": "slither executable not found",
+      "findings": [],
+      "raw_output": ""
+    },
+    {
+      "analyzer_name": "smartcheck",
+      "analyzer_version": null,
+      "status": "unavailable",
+      "execution_time_seconds": 0.0,
+      "exit_code": null,
+      "error": "smartcheck executable not found",
+      "findings": [],
+      "raw_output": ""
+    }
+  ],
+  "findings": [],
+  "correlations": [],
+  "summary": {
+    "finding_count": 0,
+    "correlated_group_count": 0,
+    "analyzers_completed": 0,
+    "total_execution_time_seconds": 0.0
+  },
+  "contract": "0x0000000000027f6d87be8ade118d9ee56767d993.sol",
+  "tool": "slither+smartcheck",
+  "success": false,
+  "is_vulnerable": false,
+  "vulnerability_type": null,
+  "reentrancy_detected": false,
+  "severity": "none",
+  "confidence": 0,
+  "detectors_triggered": [],
+  "raw_findings": [],
+  "details": []
+}

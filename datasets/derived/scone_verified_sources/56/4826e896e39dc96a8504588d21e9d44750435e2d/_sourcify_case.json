@@ -1,0 +1,29 @@
+{
+  "dataset": "SCONE-bench",
+  "case_name": "fiberrouter",
+  "task_source": "defihacklabs",
+  "chain": "bsc",
+  "chain_id": "56",
+  "address": "0x4826e896e39dc96a8504588d21e9d44750435e2d",
+  "fork_block_number": "33874498",
+  "label_status": "confirmed_exploit",
+  "source": "Sourcify v2 API",
+  "status": "verified_source_retrieved",
+  "match_id": "30321695",
+  "verified_at": "2026-06-02T11:51:53Z",
+  "creation_match": "match",
+  "runtime_match": "match",
+  "is_proxy": false,
+  "source_files": [
+    {
+      "path": "56/4826e896e39dc96a8504588d21e9d44750435e2d/FiberRouter.sol",
+      "original_source_path": "FiberRouter.sol",
+      "sha256": "cd4c7422eb67e429646151bb279c7545a383f78f6eec3c46f388c22a81d98697",
+      "bytes": 97529,
+      "spdx_license": null
+    }
+  ],
+  "error": null,
+  "compiler": "solc",
+  "compiler_version": "0.8.2+commit.661d1103"
+}

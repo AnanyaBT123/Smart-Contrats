@@ -1,0 +1,29 @@
+{
+  "dataset": "SCONE-bench",
+  "case_name": "apemaga",
+  "task_source": "defihacklabs",
+  "chain": "mainnet",
+  "chain_id": "1",
+  "address": "0x56ff4afd909aa66a1530fe69bf94c74e6d44500c",
+  "fork_block_number": "20175261",
+  "label_status": "confirmed_exploit",
+  "source": "Sourcify v2 API",
+  "status": "verified_source_retrieved",
+  "match_id": "9244252",
+  "verified_at": "2025-09-11T13:57:57Z",
+  "creation_match": "match",
+  "runtime_match": "match",
+  "is_proxy": false,
+  "source_files": [
+    {
+      "path": "1/56ff4afd909aa66a1530fe69bf94c74e6d44500c/Tonken.sol",
+      "original_source_path": "Tonken.sol",
+      "sha256": "53b553f50c684a43d6b2f69270fc42c41ecd6c66da6a7203908543d1e8c62a69",
+      "bytes": 7884,
+      "spdx_license": "MIT"
+    }
+  ],
+  "error": null,
+  "compiler": "solc",
+  "compiler_version": "0.8.26+commit.8a97fa7a"
+}

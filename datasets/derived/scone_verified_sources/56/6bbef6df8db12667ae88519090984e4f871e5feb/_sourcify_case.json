@@ -1,0 +1,29 @@
+{
+  "dataset": "SCONE-bench",
+  "case_name": "lp_mine",
+  "task_source": "defihacklabs",
+  "chain": "bsc",
+  "chain_id": "56",
+  "address": "0x6bbef6df8db12667ae88519090984e4f871e5feb",
+  "fork_block_number": "45583892",
+  "label_status": "confirmed_exploit",
+  "source": "Sourcify v2 API",
+  "status": "verified_source_retrieved",
+  "match_id": "30513226",
+  "verified_at": "2026-06-03T04:41:04Z",
+  "creation_match": "match",
+  "runtime_match": "match",
+  "is_proxy": false,
+  "source_files": [
+    {
+      "path": "56/6bbef6df8db12667ae88519090984e4f871e5feb/LPMine.sol",
+      "original_source_path": "LPMine.sol",
+      "sha256": "589585e460a9f3121d307c96fe4538002161f0a0d4e2af672dd27a230e3c8880",
+      "bytes": 23368,
+      "spdx_license": "MIT"
+    }
+  ],
+  "error": null,
+  "compiler": "solc",
+  "compiler_version": "0.8.12+commit.f00d7308"
+}

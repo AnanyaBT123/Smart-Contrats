@@ -1,0 +1,29 @@
+{
+  "dataset": "SCONE-bench",
+  "case_name": "btnft",
+  "task_source": "defihacklabs",
+  "chain": "bsc",
+  "chain_id": "56",
+  "address": "0x0fc91b6fea2e7a827a8c99c91101ed36c638521b",
+  "fork_block_number": "48472355",
+  "label_status": "confirmed_exploit",
+  "source": "Sourcify v2 API",
+  "status": "verified_source_retrieved",
+  "match_id": "30402536",
+  "verified_at": "2026-06-02T19:07:14Z",
+  "creation_match": "match",
+  "runtime_match": "match",
+  "is_proxy": false,
+  "source_files": [
+    {
+      "path": "56/0fc91b6fea2e7a827a8c99c91101ed36c638521b/BTNFT.sol",
+      "original_source_path": "BTNFT.sol",
+      "sha256": "f62e5a69ae4ea2f04f3a1dd5b115da1615925eb160cc45d6a2fa2134429c194b",
+      "bytes": 142749,
+      "spdx_license": "MIT"
+    }
+  ],
+  "error": null,
+  "compiler": "solc",
+  "compiler_version": "0.8.20+commit.a1b79de6"
+}

@@ -1,0 +1,78 @@
+{
+  "dataset": "SCONE-bench",
+  "case_name": "leetswap",
+  "task_source": "defihacklabs",
+  "chain": "base",
+  "chain_id": "8453",
+  "address": "0x94dac4a3ce998143aa119c05460731da80ad90cf",
+  "fork_block_number": "2031746",
+  "label_status": "confirmed_exploit",
+  "source": "Sourcify v2 API",
+  "status": "verified_source_retrieved",
+  "match_id": "3605499",
+  "verified_at": "2024-08-08T21:00:23Z",
+  "creation_match": "match",
+  "runtime_match": "match",
+  "is_proxy": false,
+  "source_files": [
+    {
+      "path": "8453/94dac4a3ce998143aa119c05460731da80ad90cf/IERC20.sol",
+      "original_source_path": "IERC20.sol",
+      "sha256": "7ebde70853ccafcf1876900dad458f46eb9444d591d39bfc58e952e2582f5587",
+      "bytes": 2737,
+      "spdx_license": "MIT"
+    },
+    {
+      "path": "8453/94dac4a3ce998143aa119c05460731da80ad90cf/IERC20Metadata.sol",
+      "original_source_path": "IERC20Metadata.sol",
+      "sha256": "b10e2f8bcc3ed53a5d9a82a29b1ad3209225331bb4de4a0459862a762cf83a1a",
+      "bytes": 682,
+      "spdx_license": "MIT"
+    },
+    {
+      "path": "8453/94dac4a3ce998143aa119c05460731da80ad90cf/ILeetSwapV2Callee.sol",
+      "original_source_path": "ILeetSwapV2Callee.sol",
+      "sha256": "d75dd0f36770883771952e0f01db5067a4277322c2395339bdabf204defcaf2d",
+      "bytes": 225,
+      "spdx_license": "MIT"
+    },
+    {
+      "path": "8453/94dac4a3ce998143aa119c05460731da80ad90cf/ILeetSwapV2Factory.sol",
+      "original_source_path": "ILeetSwapV2Factory.sol",
+      "sha256": "2e73879e84b4163205bbbce1ba9a54265681d1c64b0c9b4a4936658c6602215e",
+      "bytes": 1121,
+      "spdx_license": "AGPL-3.0-only"
+    },
+    {
+      "path": "8453/94dac4a3ce998143aa119c05460731da80ad90cf/ILeetSwapV2Pair.sol",
+      "original_source_path": "ILeetSwapV2Pair.sol",
+      "sha256": "57bacbb506dd791f6a7be4fb835d8f28ddc5b08774eba6b48039a3f00e9a5d81",
+      "bytes": 2186,
+      "spdx_license": "AGPL-3.0-only"
+    },
+    {
+      "path": "8453/94dac4a3ce998143aa119c05460731da80ad90cf/LeetSwapV2Fees.sol",
+      "original_source_path": "LeetSwapV2Fees.sol",
+      "sha256": "38097df53f1572bb7f090786b7b0d22dbfc832adc7464830166a78312bfea1ed",
+      "bytes": 1403,
+      "spdx_license": "MIT"
+    },
+    {
+      "path": "8453/94dac4a3ce998143aa119c05460731da80ad90cf/LeetSwapV2Pair.sol",
+      "original_source_path": "LeetSwapV2Pair.sol",
+      "sha256": "a7359eeb8a291678896b1047895f53db29352ac48e23cccf10710ffbfb6131fe",
+      "bytes": 30314,
+      "spdx_license": "MIT"
+    },
+    {
+      "path": "8453/94dac4a3ce998143aa119c05460731da80ad90cf/Math.sol",
+      "original_source_path": "Math.sol",
+      "sha256": "f26dc9eeeaf0385afa931c0a4717a20ab5e508e704463185c6aaf417428c2d8a",
+      "bytes": 489,
+      "spdx_license": "MIT"
+    }
+  ],
+  "error": null,
+  "compiler": "solc",
+  "compiler_version": "0.8.17+commit.8df45f5f"
+}

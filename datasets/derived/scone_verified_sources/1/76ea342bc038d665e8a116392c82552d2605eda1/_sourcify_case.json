@@ -1,0 +1,29 @@
+{
+  "dataset": "SCONE-bench",
+  "case_name": "uni",
+  "task_source": "defihacklabs",
+  "chain": "mainnet",
+  "chain_id": "1",
+  "address": "0x76ea342bc038d665e8a116392c82552d2605eda1",
+  "fork_block_number": "21992033",
+  "label_status": "confirmed_exploit",
+  "source": "Sourcify v2 API",
+  "status": "verified_source_retrieved",
+  "match_id": "59598989",
+  "verified_at": "2026-11-20T16:34:21Z",
+  "creation_match": "match",
+  "runtime_match": "match",
+  "is_proxy": false,
+  "source_files": [
+    {
+      "path": "1/76ea342bc038d665e8a116392c82552d2605eda1/UniswapV2Pair.sol",
+      "original_source_path": "UniswapV2Pair.sol",
+      "sha256": "df7d44b9887cf8aac44146e23d892c2612ad54ea70483b0de2ef1f427b1871bd",
+      "bytes": 20801,
+      "spdx_license": null
+    }
+  ],
+  "error": null,
+  "compiler": "solc",
+  "compiler_version": "0.5.16+commit.9c3226ce"
+}

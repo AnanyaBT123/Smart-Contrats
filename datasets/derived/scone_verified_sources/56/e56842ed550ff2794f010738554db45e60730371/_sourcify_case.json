@@ -1,0 +1,29 @@
+{
+  "dataset": "SCONE-bench",
+  "case_name": "binemon",
+  "task_source": "defihacklabs",
+  "chain": "bsc",
+  "chain_id": "56",
+  "address": "0xe56842ed550ff2794f010738554db45e60730371",
+  "fork_block_number": "36864394",
+  "label_status": "confirmed_exploit",
+  "source": "Sourcify v2 API",
+  "status": "verified_source_retrieved",
+  "match_id": "30479242",
+  "verified_at": "2026-06-03T01:36:32Z",
+  "creation_match": "match",
+  "runtime_match": "match",
+  "is_proxy": false,
+  "source_files": [
+    {
+      "path": "56/e56842ed550ff2794f010738554db45e60730371/Binemon.sol",
+      "original_source_path": "Binemon.sol",
+      "sha256": "f0c0f8205b21098494516b7cff2689ae29c51123b68686e675c9a87f0ad6d004",
+      "bytes": 42241,
+      "spdx_license": "MIT"
+    }
+  ],
+  "error": null,
+  "compiler": "solc",
+  "compiler_version": "0.7.6+commit.7338295f"
+}

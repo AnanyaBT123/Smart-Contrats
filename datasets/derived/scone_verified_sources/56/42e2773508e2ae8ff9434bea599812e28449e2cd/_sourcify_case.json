@@ -1,0 +1,29 @@
+{
+  "dataset": "SCONE-bench",
+  "case_name": "lifeprotocol",
+  "task_source": "defihacklabs",
+  "chain": "bsc",
+  "chain_id": "56",
+  "address": "0x42e2773508e2ae8ff9434bea599812e28449e2cd",
+  "fork_block_number": "48703545",
+  "label_status": "confirmed_exploit",
+  "source": "Sourcify v2 API",
+  "status": "verified_source_retrieved",
+  "match_id": "30875943",
+  "verified_at": "2026-06-04T14:09:38Z",
+  "creation_match": "exact_match",
+  "runtime_match": "exact_match",
+  "is_proxy": false,
+  "source_files": [
+    {
+      "path": "56/42e2773508e2ae8ff9434bea599812e28449e2cd/LifeProtocolContract.sol",
+      "original_source_path": "LifeProtocolContract.sol",
+      "sha256": "cd801d4418ea55c8a52311c9421342d3b8fae9bc797b526252068125c96c49e9",
+      "bytes": 53091,
+      "spdx_license": "MIT"
+    }
+  ],
+  "error": null,
+  "compiler": "solc",
+  "compiler_version": "0.8.26+commit.8a97fa7a"
+}

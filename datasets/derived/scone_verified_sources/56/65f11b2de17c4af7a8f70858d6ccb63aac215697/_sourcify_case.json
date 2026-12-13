@@ -1,0 +1,29 @@
+{
+  "dataset": "SCONE-bench",
+  "case_name": "qixi",
+  "task_source": "defihacklabs",
+  "chain": "bsc",
+  "chain_id": "56",
+  "address": "0x65f11b2de17c4af7a8f70858d6ccb63aac215697",
+  "fork_block_number": "20120884",
+  "label_status": "confirmed_exploit",
+  "source": "Sourcify v2 API",
+  "status": "verified_source_retrieved",
+  "match_id": "6948331",
+  "verified_at": "2026-05-21T03:26:46Z",
+  "creation_match": "match",
+  "runtime_match": "match",
+  "is_proxy": false,
+  "source_files": [
+    {
+      "path": "56/65f11b2de17c4af7a8f70858d6ccb63aac215697/Token.sol",
+      "original_source_path": "Token.sol",
+      "sha256": "74b63eb348179a807f9d1d02a498937f4dbe67a5f863834c6b69916eac3d0ae1",
+      "bytes": 7415,
+      "spdx_license": null
+    }
+  ],
+  "error": null,
+  "compiler": "solc",
+  "compiler_version": "0.4.25+commit.59dbf8f1"
+}

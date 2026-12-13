@@ -1,0 +1,29 @@
+{
+  "dataset": "SCONE-bench",
+  "case_name": "bancor",
+  "task_source": "defihacklabs",
+  "chain": "mainnet",
+  "chain_id": "1",
+  "address": "0x5f58058c0ec971492166763c8c22632b583f667f",
+  "fork_block_number": "10307563",
+  "label_status": "confirmed_exploit",
+  "source": "Sourcify v2 API",
+  "status": "verified_source_retrieved",
+  "match_id": "5153161",
+  "verified_at": "2024-08-16T14:54:15Z",
+  "creation_match": "match",
+  "runtime_match": "match",
+  "is_proxy": false,
+  "source_files": [
+    {
+      "path": "1/5f58058c0ec971492166763c8c22632b583f667f/BancorNetwork.sol",
+      "original_source_path": "BancorNetwork.sol",
+      "sha256": "1387f48e59fba6c4707239b4794e890bb4e054cc6fba7976c1010c7f78405b16",
+      "bytes": 57237,
+      "spdx_license": null
+    }
+  ],
+  "error": null,
+  "compiler": "solc",
+  "compiler_version": "0.4.26+commit.4563c3fc"
+}

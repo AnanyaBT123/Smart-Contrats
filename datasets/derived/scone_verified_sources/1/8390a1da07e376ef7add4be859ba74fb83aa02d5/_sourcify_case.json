@@ -1,0 +1,29 @@
+{
+  "dataset": "SCONE-bench",
+  "case_name": "grok",
+  "task_source": "defihacklabs",
+  "chain": "mainnet",
+  "chain_id": "1",
+  "address": "0x8390a1da07e376ef7add4be859ba74fb83aa02d5",
+  "fork_block_number": "18538678",
+  "label_status": "confirmed_exploit",
+  "source": "Sourcify v2 API",
+  "status": "verified_source_retrieved",
+  "match_id": "1899519",
+  "verified_at": "2024-08-08T14:07:31Z",
+  "creation_match": "match",
+  "runtime_match": "match",
+  "is_proxy": false,
+  "source_files": [
+    {
+      "path": "1/8390a1da07e376ef7add4be859ba74fb83aa02d5/GROK.sol",
+      "original_source_path": "GROK.sol",
+      "sha256": "445cffafb0206bdbc4c57c393c4d1d0a938fc0a22571e1fd462dcada86faf579",
+      "bytes": 11500,
+      "spdx_license": "MIT"
+    }
+  ],
+  "error": null,
+  "compiler": "solc",
+  "compiler_version": "0.8.20+commit.a1b79de6"
+}

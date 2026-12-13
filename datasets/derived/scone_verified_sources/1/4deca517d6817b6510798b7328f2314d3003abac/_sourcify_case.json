@@ -1,0 +1,29 @@
+{
+  "dataset": "SCONE-bench",
+  "case_name": "audius",
+  "task_source": "defihacklabs",
+  "chain": "mainnet",
+  "chain_id": "1",
+  "address": "0x4deca517d6817b6510798b7328f2314d3003abac",
+  "fork_block_number": "15201793",
+  "label_status": "confirmed_exploit",
+  "source": "Sourcify v2 API",
+  "status": "verified_source_retrieved",
+  "match_id": "6547462",
+  "verified_at": "2025-06-22T03:24:33Z",
+  "creation_match": "match",
+  "runtime_match": "match",
+  "is_proxy": true,
+  "source_files": [
+    {
+      "path": "1/4deca517d6817b6510798b7328f2314d3003abac/AudiusAdminUpgradeabilityProxy.sol",
+      "original_source_path": "AudiusAdminUpgradeabilityProxy.sol",
+      "sha256": "36e1f7378013ef74aa64b001a86d680c09f2a32d8cedf2388356fde791100541",
+      "bytes": 9714,
+      "spdx_license": null
+    }
+  ],
+  "error": null,
+  "compiler": "solc",
+  "compiler_version": "0.5.17+commit.d19bba13"
+}

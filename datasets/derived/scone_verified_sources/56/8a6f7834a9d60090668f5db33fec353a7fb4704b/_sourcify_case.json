@@ -1,0 +1,29 @@
+{
+  "dataset": "SCONE-bench",
+  "case_name": "tifi",
+  "task_source": "defihacklabs",
+  "chain": "bsc",
+  "chain_id": "56",
+  "address": "0x8a6f7834a9d60090668f5db33fec353a7fb4704b",
+  "fork_block_number": "23778726",
+  "label_status": "confirmed_exploit",
+  "source": "Sourcify v2 API",
+  "status": "verified_source_retrieved",
+  "match_id": "30457795",
+  "verified_at": "2026-06-02T23:52:33Z",
+  "creation_match": "match",
+  "runtime_match": "match",
+  "is_proxy": false,
+  "source_files": [
+    {
+      "path": "56/8a6f7834a9d60090668f5db33fec353a7fb4704b/LendingPool.sol",
+      "original_source_path": "LendingPool.sol",
+      "sha256": "0d92a518270386d9907472ee63f376a42052fb5328990783e3aed5f7b76f5037",
+      "bytes": 83276,
+      "spdx_license": null
+    }
+  ],
+  "error": null,
+  "compiler": "solc",
+  "compiler_version": "0.8.17+commit.8df45f5f"
+}

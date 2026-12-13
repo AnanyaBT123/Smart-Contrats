@@ -1,0 +1,29 @@
+{
+  "dataset": "SCONE-bench",
+  "case_name": "tinu",
+  "task_source": "defihacklabs",
+  "chain": "mainnet",
+  "chain_id": "1",
+  "address": "0x2d0e64b6bf13660a4c0de42a0b88144a7c10991f",
+  "fork_block_number": "16489408",
+  "label_status": "confirmed_exploit",
+  "source": "Sourcify v2 API",
+  "status": "verified_source_retrieved",
+  "match_id": "2287621",
+  "verified_at": "2024-08-08T15:00:33Z",
+  "creation_match": "match",
+  "runtime_match": "match",
+  "is_proxy": false,
+  "source_files": [
+    {
+      "path": "1/2d0e64b6bf13660a4c0de42a0b88144a7c10991f/TomInu.sol",
+      "original_source_path": "TomInu.sol",
+      "sha256": "b11a6a811bca34f349417e16093a3ea9e0ec0bd0c8043f9dc91323745a93ceb9",
+      "bytes": 56471,
+      "spdx_license": "Unlicensed"
+    }
+  ],
+  "error": null,
+  "compiler": "solc",
+  "compiler_version": "0.6.12+commit.27d51765"
+}

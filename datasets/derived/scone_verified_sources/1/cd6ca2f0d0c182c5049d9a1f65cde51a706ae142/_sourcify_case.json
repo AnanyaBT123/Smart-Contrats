@@ -1,0 +1,274 @@
+{
+  "dataset": "SCONE-bench",
+  "case_name": "affinedefi",
+  "task_source": "defihacklabs",
+  "chain": "mainnet",
+  "chain_id": "1",
+  "address": "0xcd6ca2f0d0c182c5049d9a1f65cde51a706ae142",
+  "fork_block_number": "19132934",
+  "label_status": "confirmed_exploit",
+  "source": "Sourcify v2 API",
+  "status": "verified_source_retrieved",
+  "match_id": "6066789",
+  "verified_at": "2025-02-11T16:08:18Z",
+  "creation_match": "exact_match",
+  "runtime_match": "exact_match",
+  "is_proxy": false,
+  "source_files": [
+    {
+      "path": "1/cd6ca2f0d0c182c5049d9a1f65cde51a706ae142/node_modules/@aave/core-v3/contracts/interfaces/IPool.sol",
+      "original_source_path": "node_modules/@aave/core-v3/contracts/interfaces/IPool.sol",
+      "sha256": "d708ba2c3cf29fe81083b7b8127ef61b7d750dc017399ebaa2951d6f61a93dda",
+      "bytes": 32693,
+      "spdx_license": "AGPL-3.0"
+    },
+    {
+      "path": "1/cd6ca2f0d0c182c5049d9a1f65cde51a706ae142/node_modules/@aave/core-v3/contracts/interfaces/IPoolAddressesProvider.sol",
+      "original_source_path": "node_modules/@aave/core-v3/contracts/interfaces/IPoolAddressesProvider.sol",
+      "sha256": "419371fd89901f852ad2e6ed2a043c88db00f73394266857ece39e769e2242e4",
+      "bytes": 8215,
+      "spdx_license": "AGPL-3.0"
+    },
+    {
+      "path": "1/cd6ca2f0d0c182c5049d9a1f65cde51a706ae142/node_modules/@aave/core-v3/contracts/protocol/libraries/types/DataTypes.sol",
+      "original_source_path": "node_modules/@aave/core-v3/contracts/protocol/libraries/types/DataTypes.sol",
+      "sha256": "916b4c6b33468db29c31387e9a08edeca637c51b1f248dee38101bc90d09473c",
+      "bytes": 7321,
+      "spdx_license": "BUSL-1.1"
+    },
+    {
+      "path": "1/cd6ca2f0d0c182c5049d9a1f65cde51a706ae142/node_modules/@openzeppelin/contracts-upgradeable/access/AccessControlUpgradeable.sol",
+      "original_source_path": "node_modules/@openzeppelin/contracts-upgradeable/access/AccessControlUpgradeable.sol",
+      "sha256": "86752f503f326b20940831c24fd682d21767235c88dfd5960a43a17c148c93ed",
+      "bytes": 8736,
+      "spdx_license": "MIT"
+    },
+    {
+      "path": "1/cd6ca2f0d0c182c5049d9a1f65cde51a706ae142/node_modules/@openzeppelin/contracts-upgradeable/access/IAccessControlUpgradeable.sol",
+      "original_source_path": "node_modules/@openzeppelin/contracts-upgradeable/access/IAccessControlUpgradeable.sol",
+      "sha256": "6d3fbd4566bc123db1ee6ba2a1b79544b572df9b9cc9be360ddb3244dd07c86b",
+      "bytes": 2931,
+      "spdx_license": "MIT"
+    },
+    {
+      "path": "1/cd6ca2f0d0c182c5049d9a1f65cde51a706ae142/node_modules/@openzeppelin/contracts-upgradeable/proxy/utils/Initializable.sol",
+      "original_source_path": "node_modules/@openzeppelin/contracts-upgradeable/proxy/utils/Initializable.sol",
+      "sha256": "cd823c76cbf5f5b6ef1bda565d58be66c843c37707cd93eb8fb5425deebd6756",
+      "bytes": 5670,
+      "spdx_license": "MIT"
+    },
+    {
+      "path": "1/cd6ca2f0d0c182c5049d9a1f65cde51a706ae142/node_modules/@openzeppelin/contracts-upgradeable/utils/AddressUpgradeable.sol",
+      "original_source_path": "node_modules/@openzeppelin/contracts-upgradeable/utils/AddressUpgradeable.sol",
+      "sha256": "35fb271561f3dc72e91b3a42c6e40c2bb2e788cd8ca58014ac43f6198b8d32ca",
+      "bytes": 7367,
+      "spdx_license": "MIT"
+    },
+    {
+      "path": "1/cd6ca2f0d0c182c5049d9a1f65cde51a706ae142/node_modules/@openzeppelin/contracts-upgradeable/utils/ContextUpgradeable.sol",
+      "original_source_path": "node_modules/@openzeppelin/contracts-upgradeable/utils/ContextUpgradeable.sol",
+      "sha256": "5fb301961e45cb482fe4e05646d2f529aa449fe0e90c6671475d6a32356fa2d4",
+      "bytes": 1345,
+      "spdx_license": "MIT"
+    },
+    {
+      "path": "1/cd6ca2f0d0c182c5049d9a1f65cde51a706ae142/node_modules/@openzeppelin/contracts-upgradeable/utils/StringsUpgradeable.sol",
+      "original_source_path": "node_modules/@openzeppelin/contracts-upgradeable/utils/StringsUpgradeable.sol",
+      "sha256": "e7b950eee23563e23989a3b51a1456614a1838084eef1fad04eb2be0bc280f48",
+      "bytes": 2408,
+      "spdx_license": "MIT"
+    },
+    {
+      "path": "1/cd6ca2f0d0c182c5049d9a1f65cde51a706ae142/node_modules/@openzeppelin/contracts-upgradeable/utils/introspection/ERC165Upgradeable.sol",
+      "original_source_path": "node_modules/@openzeppelin/contracts-upgradeable/utils/introspection/ERC165Upgradeable.sol",
+      "sha256": "fd84e5284eccc479268f0ef36b830019d4f7999ceb7959430d8d8d9e602dd4ef",
+      "bytes": 1520,
+      "spdx_license": "MIT"
+    },
+    {
+      "path": "1/cd6ca2f0d0c182c5049d9a1f65cde51a706ae142/node_modules/@openzeppelin/contracts-upgradeable/utils/introspection/IERC165Upgradeable.sol",
+      "original_source_path": "node_modules/@openzeppelin/contracts-upgradeable/utils/introspection/IERC165Upgradeable.sol",
+      "sha256": "a39bc026ad6214e9ecd526bd4a1ddf9862d80bd4a9d0d031d9bafa4c3c147c0b",
+      "bytes": 864,
+      "spdx_license": "MIT"
+    },
+    {
+      "path": "1/cd6ca2f0d0c182c5049d9a1f65cde51a706ae142/node_modules/@openzeppelin/contracts/access/AccessControl.sol",
+      "original_source_path": "node_modules/@openzeppelin/contracts/access/AccessControl.sol",
+      "sha256": "5af1771388b4fe634e0a566716e32c6d00a5372875099127b274d4cf8a94e9d2",
+      "bytes": 8115,
+      "spdx_license": "MIT"
+    },
+    {
+      "path": "1/cd6ca2f0d0c182c5049d9a1f65cde51a706ae142/node_modules/@openzeppelin/contracts/access/IAccessControl.sol",
+      "original_source_path": "node_modules/@openzeppelin/contracts/access/IAccessControl.sol",
+      "sha256": "d03c1257f2094da6c86efa7aa09c1c07ebd33dd31046480c5097bc2542140e45",
+      "bytes": 2920,
+      "spdx_license": "MIT"
+    },
+    {
+      "path": "1/cd6ca2f0d0c182c5049d9a1f65cde51a706ae142/node_modules/@openzeppelin/contracts/utils/Context.sol",
+      "original_source_path": "node_modules/@openzeppelin/contracts/utils/Context.sol",
+      "sha256": "1458c260d010a08e4c20a4a517882259a23a4baa0b5bd9add9fb6d6a1549814a",
+      "bytes": 844,
+      "spdx_license": "MIT"
+    },
+    {
+      "path": "1/cd6ca2f0d0c182c5049d9a1f65cde51a706ae142/node_modules/@openzeppelin/contracts/utils/Strings.sol",
+      "original_source_path": "node_modules/@openzeppelin/contracts/utils/Strings.sol",
+      "sha256": "34127ad0054df5963b0fd694c1b313d17e9114a2f426b85526d6d976210298ab",
+      "bytes": 2397,
+      "spdx_license": "MIT"
+    },
+    {
+      "path": "1/cd6ca2f0d0c182c5049d9a1f65cde51a706ae142/node_modules/@openzeppelin/contracts/utils/introspection/ERC165.sol",
+      "original_source_path": "node_modules/@openzeppelin/contracts/utils/introspection/ERC165.sol",
+      "sha256": "8806a632d7b656cadb8133ff8f2acae4405b3a64d8709d93b0fa6a216a8a6154",
+      "bytes": 987,
+      "spdx_license": "MIT"
+    },
+    {
+      "path": "1/cd6ca2f0d0c182c5049d9a1f65cde51a706ae142/node_modules/@openzeppelin/contracts/utils/introspection/IERC165.sol",
+      "original_source_path": "node_modules/@openzeppelin/contracts/utils/introspection/IERC165.sol",
+      "sha256": "701e025d13ec6be09ae892eb029cd83b3064325801d73654847a5fb11c58b1e5",
+      "bytes": 853,
+      "spdx_license": "MIT"
+    },
+    {
+      "path": "1/cd6ca2f0d0c182c5049d9a1f65cde51a706ae142/node_modules/@openzeppelin/contracts/utils/math/Math.sol",
+      "original_source_path": "node_modules/@openzeppelin/contracts/utils/math/Math.sol",
+      "sha256": "929523c09910460ad708c75878d89b9fbed12b65cb5d8b670200c793131072f4",
+      "bytes": 8827,
+      "spdx_license": "MIT"
+    },
+    {
+      "path": "1/cd6ca2f0d0c182c5049d9a1f65cde51a706ae142/node_modules/solmate/src/tokens/ERC20.sol",
+      "original_source_path": "node_modules/solmate/src/tokens/ERC20.sol",
+      "sha256": "8ec1f5ea3cc04a8bbfa8437f60ecbc8620490e7506f96962783baa6276104e46",
+      "bytes": 6809,
+      "spdx_license": "AGPL-3.0-only"
+    },
+    {
+      "path": "1/cd6ca2f0d0c182c5049d9a1f65cde51a706ae142/node_modules/solmate/src/tokens/WETH.sol",
+      "original_source_path": "node_modules/solmate/src/tokens/WETH.sol",
+      "sha256": "8390f72fcb565bde5e099d363cc09facfa4a41b93e7de96df1b91c7cd5cb346f",
+      "bytes": 1022,
+      "spdx_license": "AGPL-3.0-only"
+    },
+    {
+      "path": "1/cd6ca2f0d0c182c5049d9a1f65cde51a706ae142/node_modules/solmate/src/utils/FixedPointMathLib.sol",
+      "original_source_path": "node_modules/solmate/src/utils/FixedPointMathLib.sol",
+      "sha256": "b4cbeb1242ed0dde68ff476638fb7e40b8c474417caf92e8ae93bf0c396ec94e",
+      "bytes": 7851,
+      "spdx_license": "AGPL-3.0-only"
+    },
+    {
+      "path": "1/cd6ca2f0d0c182c5049d9a1f65cde51a706ae142/node_modules/solmate/src/utils/SafeTransferLib.sol",
+      "original_source_path": "node_modules/solmate/src/utils/SafeTransferLib.sol",
+      "sha256": "ab25221900ed3e1ebd790af8455db6116a76a485e3518d542ca103112bdb2d37",
+      "bytes": 5780,
+      "spdx_license": "AGPL-3.0-only"
+    },
+    {
+      "path": "1/cd6ca2f0d0c182c5049d9a1f65cde51a706ae142/src/interfaces/AggregatorV3Interface.sol",
+      "original_source_path": "src/interfaces/AggregatorV3Interface.sol",
+      "sha256": "fe69994d3dbcbee45dde8d3ee80200b933d3ca4d0a6a477a31d3cf9a6f31ca91",
+      "bytes": 853,
+      "spdx_license": "BUSL-1.1"
+    },
+    {
+      "path": "1/cd6ca2f0d0c182c5049d9a1f65cde51a706ae142/src/interfaces/balancer.sol",
+      "original_source_path": "src/interfaces/balancer.sol",
+      "sha256": "bf98d173fa776bdac0ecac574bdf06c28dbfd0cf4a7cca7062788c332b9cd1cd",
+      "bytes": 223,
+      "spdx_license": "BUSL-1.1"
+    },
+    {
+      "path": "1/cd6ca2f0d0c182c5049d9a1f65cde51a706ae142/src/interfaces/balancer/IBalancerVault.sol",
+      "original_source_path": "src/interfaces/balancer/IBalancerVault.sol",
+      "sha256": "2e683ccf44db53adb1f7bf6f3d1746b6bf34737b06a1998d94cd1a5db1073e38",
+      "bytes": 382,
+      "spdx_license": "BUSL-1.1"
+    },
+    {
+      "path": "1/cd6ca2f0d0c182c5049d9a1f65cde51a706ae142/src/interfaces/balancer/IFlashLoanRecipient.sol",
+      "original_source_path": "src/interfaces/balancer/IFlashLoanRecipient.sol",
+      "sha256": "227c751c12201b4bd4bfb599ec9e84586e992943404ac8b6431502be24793db9",
+      "bytes": 830,
+      "spdx_license": "BUSL-1.1"
+    },
+    {
+      "path": "1/cd6ca2f0d0c182c5049d9a1f65cde51a706ae142/src/interfaces/curve/ICurvePool.sol",
+      "original_source_path": "src/interfaces/curve/ICurvePool.sol",
+      "sha256": "29a549bb4bcd03f0e1efcb0934b7dc528010593d9895ea2e1b1655e022e67d7c",
+      "bytes": 1193,
+      "spdx_license": "BUSL-1.1"
+    },
+    {
+      "path": "1/cd6ca2f0d0c182c5049d9a1f65cde51a706ae142/src/interfaces/lido/IWSTETH.sol",
+      "original_source_path": "src/interfaces/lido/IWSTETH.sol",
+      "sha256": "004b9f57348e715faaa008f521e5976e313b1f1a5d09186ab0e4e850ed0add62",
+      "bytes": 638,
+      "spdx_license": "BUSL-1.1"
+    },
+    {
+      "path": "1/cd6ca2f0d0c182c5049d9a1f65cde51a706ae142/src/libs/SlippageUtils.sol",
+      "original_source_path": "src/libs/SlippageUtils.sol",
+      "sha256": "fa770ef8e23b5d2c01e0a03f162ab31b0ded38d8d75f16c14e1922cc8f9dcab8",
+      "bytes": 577,
+      "spdx_license": "MIT"
+    },
+    {
+      "path": "1/cd6ca2f0d0c182c5049d9a1f65cde51a706ae142/src/libs/Unchecked.sol",
+      "original_source_path": "src/libs/Unchecked.sol",
+      "sha256": "3da8c68029a70964dd902ca046f103373460f4b3689d2c1be3e3142129424d8c",
+      "bytes": 206,
+      "spdx_license": "BUSL-1.1"
+    },
+    {
+      "path": "1/cd6ca2f0d0c182c5049d9a1f65cde51a706ae142/src/strategies/AccessStrategy.sol",
+      "original_source_path": "src/strategies/AccessStrategy.sol",
+      "sha256": "e8fcdabcaae49517699b9e5fea1291259e7d53f82e31f893109400abe4bb073c",
+      "bytes": 980,
+      "spdx_license": "BUSL-1.1"
+    },
+    {
+      "path": "1/cd6ca2f0d0c182c5049d9a1f65cde51a706ae142/src/strategies/BaseStrategy.sol",
+      "original_source_path": "src/strategies/BaseStrategy.sol",
+      "sha256": "0c420aaad3239b12eff4aa8d4000ef3c9e1ba00b62c4fb5de1abf1378b864c33",
+      "bytes": 2804,
+      "spdx_license": "BUSL-1.1"
+    },
+    {
+      "path": "1/cd6ca2f0d0c182c5049d9a1f65cde51a706ae142/src/strategies/LidoLevV3.sol",
+      "original_source_path": "src/strategies/LidoLevV3.sol",
+      "sha256": "df4fe5f264dba90a0b6a1e5748a4fd48cd2f0d5be6f847136379a265840fc24c",
+      "bytes": 14495,
+      "spdx_license": "BUSL-1.1"
+    },
+    {
+      "path": "1/cd6ca2f0d0c182c5049d9a1f65cde51a706ae142/src/strategies/deployed/LidoLevEthStrategy.sol",
+      "original_source_path": "src/strategies/deployed/LidoLevEthStrategy.sol",
+      "sha256": "0601cde53be986e237ff00003b5bf38a7148b98129410492d7099ddd34065863",
+      "bytes": 567,
+      "spdx_license": "BUSL-1.1"
+    },
+    {
+      "path": "1/cd6ca2f0d0c182c5049d9a1f65cde51a706ae142/src/utils/AffineGovernable.sol",
+      "original_source_path": "src/utils/AffineGovernable.sol",
+      "sha256": "aeb50a983478ee466a1f20cf82f355e58a2e9b5166617156e85c6966488926c4",
+      "bytes": 357,
+      "spdx_license": "BUSL-1.1"
+    },
+    {
+      "path": "1/cd6ca2f0d0c182c5049d9a1f65cde51a706ae142/src/vaults/AffineVault.sol",
+      "original_source_path": "src/vaults/AffineVault.sol",
+      "sha256": "e0167ce482194b16f6503b7585199b4f31493e9ac6fa356924486a05a5ed6f37",
+      "bytes": 21796,
+      "spdx_license": "BUSL-1.1"
+    }
+  ],
+  "error": null,
+  "compiler": "solc",
+  "compiler_version": "0.8.16+commit.07a7930e"
+}

@@ -1,0 +1,29 @@
+{
+  "dataset": "SCONE-bench",
+  "case_name": "tgbs",
+  "task_source": "defihacklabs",
+  "chain": "bsc",
+  "chain_id": "56",
+  "address": "0xedecfa18cae067b2489a2287784a543069f950f4",
+  "fork_block_number": "36725819",
+  "label_status": "confirmed_exploit",
+  "source": "Sourcify v2 API",
+  "status": "verified_source_retrieved",
+  "match_id": "1265881",
+  "verified_at": "2024-08-08T12:48:58Z",
+  "creation_match": "exact_match",
+  "runtime_match": "exact_match",
+  "is_proxy": false,
+  "source_files": [
+    {
+      "path": "56/edecfa18cae067b2489a2287784a543069f950f4/contracts/tgbs.sol",
+      "original_source_path": "contracts/tgbs.sol",
+      "sha256": "b16ca4097879478aaf6d841a0eba7ba4d722568b42ecb861b6d4ba79a0a86d0c",
+      "bytes": 31022,
+      "spdx_license": "MIT"
+    }
+  ],
+  "error": null,
+  "compiler": "solc",
+  "compiler_version": "0.8.20+commit.a1b79de6"
+}

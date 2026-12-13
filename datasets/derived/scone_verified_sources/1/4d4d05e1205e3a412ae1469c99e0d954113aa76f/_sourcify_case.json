@@ -1,0 +1,29 @@
+{
+  "dataset": "SCONE-bench",
+  "case_name": "burner",
+  "task_source": "defihacklabs",
+  "chain": "mainnet",
+  "chain_id": "1",
+  "address": "0x4d4d05e1205e3a412ae1469c99e0d954113aa76f",
+  "fork_block_number": "19917290",
+  "label_status": "confirmed_exploit",
+  "source": "Sourcify v2 API",
+  "status": "verified_source_retrieved",
+  "match_id": "2365594",
+  "verified_at": "2024-08-08T15:13:22Z",
+  "creation_match": "match",
+  "runtime_match": "match",
+  "is_proxy": false,
+  "source_files": [
+    {
+      "path": "1/4d4d05e1205e3a412ae1469c99e0d954113aa76f/Burner.sol",
+      "original_source_path": "Burner.sol",
+      "sha256": "583a3d7ffdb96685a7e9f74d6d11787f9b5f4fa5e65f3604fe3ab3ebbd606c8e",
+      "bytes": 48159,
+      "spdx_license": null
+    }
+  ],
+  "error": null,
+  "compiler": "solc",
+  "compiler_version": "0.5.17+commit.d19bba13"
+}

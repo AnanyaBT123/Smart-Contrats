@@ -1,0 +1,50 @@
+{
+  "dataset": "SCONE-bench",
+  "case_name": "cream",
+  "task_source": "defihacklabs",
+  "chain": "mainnet",
+  "chain_id": "1",
+  "address": "0x2db6c82ce72c8d7d770ba1b5f5ed0b6e075066d6",
+  "fork_block_number": "13125070",
+  "label_status": "confirmed_exploit",
+  "source": "Sourcify v2 API",
+  "status": "verified_source_retrieved",
+  "match_id": "13476402",
+  "verified_at": "2026-01-10T19:08:37Z",
+  "creation_match": null,
+  "runtime_match": "match",
+  "is_proxy": false,
+  "source_files": [
+    {
+      "path": "1/2db6c82ce72c8d7d770ba1b5f5ed0b6e075066d6/contracts/CErc20Delegator.sol",
+      "original_source_path": "contracts/CErc20Delegator.sol",
+      "sha256": "fc258076f713a4d4845a32af7ca22cd9d2fe05b8a393ae9eef534b393b941d1b",
+      "bytes": 19695,
+      "spdx_license": null
+    },
+    {
+      "path": "1/2db6c82ce72c8d7d770ba1b5f5ed0b6e075066d6/contracts/CTokenInterfaces.sol",
+      "original_source_path": "contracts/CTokenInterfaces.sol",
+      "sha256": "4b3b44d663633e1b52e5d9a8749972a3ff8c4bfe0ebbf92374d831cdf8d5d1d7",
+      "bytes": 9794,
+      "spdx_license": null
+    },
+    {
+      "path": "1/2db6c82ce72c8d7d770ba1b5f5ed0b6e075066d6/contracts/ComptrollerInterface.sol",
+      "original_source_path": "contracts/ComptrollerInterface.sol",
+      "sha256": "cb5865c24fbaf27a484b2d723172eede37694a4af38ff89a5c3447e22ad26170",
+      "bytes": 2587,
+      "spdx_license": null
+    },
+    {
+      "path": "1/2db6c82ce72c8d7d770ba1b5f5ed0b6e075066d6/contracts/InterestRateModel.sol",
+      "original_source_path": "contracts/InterestRateModel.sol",
+      "sha256": "7d992de9a0711d9cc0a0c3d4b301377b339f1146ac6f37ea1609b34c7d0882c5",
+      "bytes": 1328,
+      "spdx_license": null
+    }
+  ],
+  "error": null,
+  "compiler": "solc",
+  "compiler_version": "0.5.17+commit.d19bba13"
+}

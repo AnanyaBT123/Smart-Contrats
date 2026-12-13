@@ -1,0 +1,29 @@
+{
+  "dataset": "SCONE-bench",
+  "case_name": "multichaincapital",
+  "task_source": "defihacklabs",
+  "chain": "mainnet",
+  "chain_id": "1",
+  "address": "0x1a7981d87e3b6a95c1516eb820e223fe979896b3",
+  "fork_block_number": "17221445",
+  "label_status": "confirmed_exploit",
+  "source": "Sourcify v2 API",
+  "status": "verified_source_retrieved",
+  "match_id": "61784",
+  "verified_at": "2024-08-08T10:40:48Z",
+  "creation_match": "exact_match",
+  "runtime_match": "exact_match",
+  "is_proxy": false,
+  "source_files": [
+    {
+      "path": "1/1a7981d87e3b6a95c1516eb820e223fe979896b3/MChain/multichain.sol",
+      "original_source_path": "MChain/multichain.sol",
+      "sha256": "1fe3159a38a2b3226830342ed4d8b979e31ae0615962ae664fe9f8b26baa6e34",
+      "bytes": 44735,
+      "spdx_license": "Unlicensed"
+    }
+  ],
+  "error": null,
+  "compiler": "solc",
+  "compiler_version": "0.6.12+commit.27d51765"
+}

@@ -1,0 +1,29 @@
+{
+  "dataset": "SCONE-bench",
+  "case_name": "akutarnft",
+  "task_source": "defihacklabs",
+  "chain": "mainnet",
+  "chain_id": "1",
+  "address": "0xf42c318dbfbaab0eee040279c6a2588fa01a961d",
+  "fork_block_number": "14636844",
+  "label_status": "confirmed_exploit",
+  "source": "Sourcify v2 API",
+  "status": "verified_source_retrieved",
+  "match_id": "6140807",
+  "verified_at": "2025-02-21T12:55:26Z",
+  "creation_match": "match",
+  "runtime_match": "match",
+  "is_proxy": false,
+  "source_files": [
+    {
+      "path": "1/f42c318dbfbaab0eee040279c6a2588fa01a961d/AkuAuction.sol",
+      "original_source_path": "AkuAuction.sol",
+      "sha256": "f134c311a5cbeeddea097e28f303067cfc87121e26e904efd6e51f5f12fe55ee",
+      "bytes": 22279,
+      "spdx_license": "MIT"
+    }
+  ],
+  "error": null,
+  "compiler": "solc",
+  "compiler_version": "0.8.13+commit.abaa5c0e"
+}

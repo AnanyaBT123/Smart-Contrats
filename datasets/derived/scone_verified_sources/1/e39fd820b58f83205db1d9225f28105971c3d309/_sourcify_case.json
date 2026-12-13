@@ -1,0 +1,29 @@
+{
+  "dataset": "SCONE-bench",
+  "case_name": "eflevervault",
+  "task_source": "defihacklabs",
+  "chain": "mainnet",
+  "chain_id": "1",
+  "address": "0xe39fd820b58f83205db1d9225f28105971c3d309",
+  "fork_block_number": "15746199",
+  "label_status": "confirmed_exploit",
+  "source": "Sourcify v2 API",
+  "status": "verified_source_retrieved",
+  "match_id": "6066827",
+  "verified_at": "2025-02-11T16:16:30Z",
+  "creation_match": "match",
+  "runtime_match": "match",
+  "is_proxy": false,
+  "source_files": [
+    {
+      "path": "1/e39fd820b58f83205db1d9225f28105971c3d309/EFLeverVault.sol",
+      "original_source_path": "EFLeverVault.sol",
+      "sha256": "17ee7662836f6d78f156baf328f26200225b959a2c25a018a73331ace0ad9c12",
+      "bytes": 21145,
+      "spdx_license": null
+    }
+  ],
+  "error": null,
+  "compiler": "solc",
+  "compiler_version": "0.5.10+commit.5a6ea5b1"
+}

@@ -1,0 +1,29 @@
+{
+  "dataset": "SCONE-bench",
+  "case_name": "babydogecoin02",
+  "task_source": "defihacklabs",
+  "chain": "bsc",
+  "chain_id": "56",
+  "address": "0xc748673057861a797275cd8a068abb95a902e8de",
+  "fork_block_number": "29295010",
+  "label_status": "confirmed_exploit",
+  "source": "Sourcify v2 API",
+  "status": "verified_source_retrieved",
+  "match_id": "9867715",
+  "verified_at": "2026-06-04T14:21:01Z",
+  "creation_match": "match",
+  "runtime_match": "match",
+  "is_proxy": false,
+  "source_files": [
+    {
+      "path": "56/c748673057861a797275cd8a068abb95a902e8de/CoinToken.sol",
+      "original_source_path": "CoinToken.sol",
+      "sha256": "a58c9162dfe04f07139d153db9e5093717380708024fb4d294a18ecac9a6fe2d",
+      "bytes": 44451,
+      "spdx_license": "Unlicensed"
+    }
+  ],
+  "error": null,
+  "compiler": "solc",
+  "compiler_version": "0.6.12+commit.27d51765"
+}

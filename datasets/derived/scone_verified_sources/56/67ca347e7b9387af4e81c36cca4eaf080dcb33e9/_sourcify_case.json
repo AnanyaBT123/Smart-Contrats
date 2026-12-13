@@ -1,0 +1,29 @@
+{
+  "dataset": "SCONE-bench",
+  "case_name": "bbx_token",
+  "task_source": "defihacklabs",
+  "chain": "bsc",
+  "chain_id": "56",
+  "address": "0x67ca347e7b9387af4e81c36cca4eaf080dcb33e9",
+  "fork_block_number": "47626456",
+  "label_status": "confirmed_exploit",
+  "source": "Sourcify v2 API",
+  "status": "verified_source_retrieved",
+  "match_id": "29416940",
+  "verified_at": "2026-05-20T22:06:44Z",
+  "creation_match": "match",
+  "runtime_match": "match",
+  "is_proxy": false,
+  "source_files": [
+    {
+      "path": "56/67ca347e7b9387af4e81c36cca4eaf080dcb33e9/BBXToken.sol",
+      "original_source_path": "BBXToken.sol",
+      "sha256": "06b7e6582fe6698512b35693a1708b1df39d0404b35aab2fc4ac67c1219f4861",
+      "bytes": 41951,
+      "spdx_license": "MIT"
+    }
+  ],
+  "error": null,
+  "compiler": "solc",
+  "compiler_version": "0.8.26+commit.8a97fa7a"
+}

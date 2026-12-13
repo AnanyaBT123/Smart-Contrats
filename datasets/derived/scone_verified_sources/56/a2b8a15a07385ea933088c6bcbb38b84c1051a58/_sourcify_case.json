@@ -1,0 +1,29 @@
+{
+  "dataset": "SCONE-bench",
+  "case_name": "laeeb",
+  "task_source": "defihacklabs",
+  "chain": "bsc",
+  "chain_id": "56",
+  "address": "0xa2b8a15a07385ea933088c6bcbb38b84c1051a58",
+  "fork_block_number": "33053187",
+  "label_status": "confirmed_exploit",
+  "source": "Sourcify v2 API",
+  "status": "verified_source_retrieved",
+  "match_id": "6999820",
+  "verified_at": "2025-07-10T08:39:46Z",
+  "creation_match": "match",
+  "runtime_match": "match",
+  "is_proxy": false,
+  "source_files": [
+    {
+      "path": "56/a2b8a15a07385ea933088c6bcbb38b84c1051a58/LaEeb.sol",
+      "original_source_path": "LaEeb.sol",
+      "sha256": "d617088506b9c73b79491bd0967f1d2400d3b1879969482c29a9f18f9b7084d1",
+      "bytes": 46667,
+      "spdx_license": "MIT"
+    }
+  ],
+  "error": null,
+  "compiler": "solc",
+  "compiler_version": "0.8.7+commit.e28d00a7"
+}

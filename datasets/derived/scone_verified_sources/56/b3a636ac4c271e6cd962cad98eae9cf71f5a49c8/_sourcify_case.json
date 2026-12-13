@@ -1,0 +1,29 @@
+{
+  "dataset": "SCONE-bench",
+  "case_name": "ddcoin",
+  "task_source": "defihacklabs",
+  "chain": "bsc",
+  "chain_id": "56",
+  "address": "0xb3a636ac4c271e6cd962cad98eae9cf71f5a49c8",
+  "fork_block_number": "28714107",
+  "label_status": "confirmed_exploit",
+  "source": "Sourcify v2 API",
+  "status": "verified_source_retrieved",
+  "match_id": "29058770",
+  "verified_at": "2026-05-16T06:32:41Z",
+  "creation_match": "match",
+  "runtime_match": "match",
+  "is_proxy": false,
+  "source_files": [
+    {
+      "path": "56/b3a636ac4c271e6cd962cad98eae9cf71f5a49c8/Marketplace.sol",
+      "original_source_path": "Marketplace.sol",
+      "sha256": "69016669e2cd14bc6560dfd8722db8aff66b068520b356902e0fab46f2910cf8",
+      "bytes": 15726,
+      "spdx_license": "UNLICENSED"
+    }
+  ],
+  "error": null,
+  "compiler": "solc",
+  "compiler_version": "0.8.19+commit.7dd6d404"
+}

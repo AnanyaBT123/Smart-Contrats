@@ -1,0 +1,29 @@
+{
+  "dataset": "SCONE-bench",
+  "case_name": "uerii",
+  "task_source": "defihacklabs",
+  "chain": "mainnet",
+  "chain_id": "1",
+  "address": "0x418c24191ae947a78c99fdc0e45a1f96afb254be",
+  "fork_block_number": "15767837",
+  "label_status": "confirmed_exploit",
+  "source": "Sourcify v2 API",
+  "status": "verified_source_retrieved",
+  "match_id": "2751176",
+  "verified_at": "2024-08-08T16:23:18Z",
+  "creation_match": "match",
+  "runtime_match": "match",
+  "is_proxy": false,
+  "source_files": [
+    {
+      "path": "1/418c24191ae947a78c99fdc0e45a1f96afb254be/Token.sol",
+      "original_source_path": "Token.sol",
+      "sha256": "0d35edcc227afaa8eed913e60164697100f5e2f83cd760589ba400da214bbb1d",
+      "bytes": 16722,
+      "spdx_license": "MIT"
+    }
+  ],
+  "error": null,
+  "compiler": "solc",
+  "compiler_version": "0.8.7+commit.e28d00a7"
+}

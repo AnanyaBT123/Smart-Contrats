@@ -1,0 +1,162 @@
+{
+  "dataset": "SCONE-bench",
+  "case_name": "hypr",
+  "task_source": "defihacklabs",
+  "chain": "mainnet",
+  "chain_id": "1",
+  "address": "0x40c31236b228935b0329eff066b1ad96e319595e",
+  "fork_block_number": "18774584",
+  "label_status": "confirmed_exploit",
+  "source": "Sourcify v2 API",
+  "status": "verified_source_retrieved",
+  "match_id": "2337409",
+  "verified_at": "2024-08-08T15:08:19Z",
+  "creation_match": "match",
+  "runtime_match": "match",
+  "is_proxy": false,
+  "source_files": [
+    {
+      "path": "1/40c31236b228935b0329eff066b1ad96e319595e/@openzeppelin/contracts/proxy/utils/Initializable.sol",
+      "original_source_path": "@openzeppelin/contracts/proxy/utils/Initializable.sol",
+      "sha256": "36cf1b60e8da3e2bca15b187f775780310bb219c30dccd6258123c43fbf84ad8",
+      "bytes": 5648,
+      "spdx_license": "MIT"
+    },
+    {
+      "path": "1/40c31236b228935b0329eff066b1ad96e319595e/@openzeppelin/contracts/utils/Address.sol",
+      "original_source_path": "@openzeppelin/contracts/utils/Address.sol",
+      "sha256": "1e0922f6c0bf6b1b8b4d480dcabb691b1359195a297bde6dc5172e79f3a1f826",
+      "bytes": 8306,
+      "spdx_license": "MIT"
+    },
+    {
+      "path": "1/40c31236b228935b0329eff066b1ad96e319595e/@openzeppelin/contracts/utils/math/Math.sol",
+      "original_source_path": "@openzeppelin/contracts/utils/math/Math.sol",
+      "sha256": "929523c09910460ad708c75878d89b9fbed12b65cb5d8b670200c793131072f4",
+      "bytes": 8827,
+      "spdx_license": "MIT"
+    },
+    {
+      "path": "1/40c31236b228935b0329eff066b1ad96e319595e/@openzeppelin/contracts/utils/math/SignedMath.sol",
+      "original_source_path": "@openzeppelin/contracts/utils/math/SignedMath.sol",
+      "sha256": "27125c61cb6f30d84019da07d2d8847a84d0224abeb4ec20849081240b5c3da4",
+      "bytes": 1264,
+      "spdx_license": "MIT"
+    },
+    {
+      "path": "1/40c31236b228935b0329eff066b1ad96e319595e/@rari-capital/solmate/src/utils/FixedPointMathLib.sol",
+      "original_source_path": "@rari-capital/solmate/src/utils/FixedPointMathLib.sol",
+      "sha256": "d3121e2524f26fbf7790f498f15a89b72af683ee4d99c826fbff9c68fd71ebfb",
+      "bytes": 15906,
+      "spdx_license": "MIT"
+    },
+    {
+      "path": "1/40c31236b228935b0329eff066b1ad96e319595e/contracts/legacy/L1ChugSplashProxy.sol",
+      "original_source_path": "contracts/legacy/L1ChugSplashProxy.sol",
+      "sha256": "666723aef99d628b90d0316676638c480c1c908741a96b48ff7ed880365f699d",
+      "bytes": 10980,
+      "spdx_license": "MIT"
+    },
+    {
+      "path": "1/40c31236b228935b0329eff066b1ad96e319595e/interfaces/L1/IResourceMetering.sol",
+      "original_source_path": "interfaces/L1/IResourceMetering.sol",
+      "sha256": "33d1370dfac9bedcbe7920e413553605204498aa0fd6260c9a4e2d1426f4695c",
+      "bytes": 680,
+      "spdx_license": "MIT"
+    },
+    {
+      "path": "1/40c31236b228935b0329eff066b1ad96e319595e/interfaces/legacy/IL1ChugSplashProxy.sol",
+      "original_source_path": "interfaces/legacy/IL1ChugSplashProxy.sol",
+      "sha256": "3185839907b5e07d1d228e4737854d6c73c326eb2f664da6d851a0d376e5c805",
+      "bytes": 995,
+      "spdx_license": "MIT"
+    },
+    {
+      "path": "1/40c31236b228935b0329eff066b1ad96e319595e/lib/openzeppelin-contracts/contracts/proxy/utils/Initializable.sol",
+      "original_source_path": "lib/openzeppelin-contracts/contracts/proxy/utils/Initializable.sol",
+      "sha256": "36cf1b60e8da3e2bca15b187f775780310bb219c30dccd6258123c43fbf84ad8",
+      "bytes": 5648,
+      "spdx_license": "MIT"
+    },
+    {
+      "path": "1/40c31236b228935b0329eff066b1ad96e319595e/lib/openzeppelin-contracts/contracts/utils/Address.sol",
+      "original_source_path": "lib/openzeppelin-contracts/contracts/utils/Address.sol",
+      "sha256": "1e0922f6c0bf6b1b8b4d480dcabb691b1359195a297bde6dc5172e79f3a1f826",
+      "bytes": 8306,
+      "spdx_license": "MIT"
+    },
+    {
+      "path": "1/40c31236b228935b0329eff066b1ad96e319595e/lib/openzeppelin-contracts/contracts/utils/math/Math.sol",
+      "original_source_path": "lib/openzeppelin-contracts/contracts/utils/math/Math.sol",
+      "sha256": "929523c09910460ad708c75878d89b9fbed12b65cb5d8b670200c793131072f4",
+      "bytes": 8827,
+      "spdx_license": "MIT"
+    },
+    {
+      "path": "1/40c31236b228935b0329eff066b1ad96e319595e/lib/openzeppelin-contracts/contracts/utils/math/SignedMath.sol",
+      "original_source_path": "lib/openzeppelin-contracts/contracts/utils/math/SignedMath.sol",
+      "sha256": "27125c61cb6f30d84019da07d2d8847a84d0224abeb4ec20849081240b5c3da4",
+      "bytes": 1264,
+      "spdx_license": "MIT"
+    },
+    {
+      "path": "1/40c31236b228935b0329eff066b1ad96e319595e/lib/solmate/src/utils/FixedPointMathLib.sol",
+      "original_source_path": "lib/solmate/src/utils/FixedPointMathLib.sol",
+      "sha256": "d3121e2524f26fbf7790f498f15a89b72af683ee4d99c826fbff9c68fd71ebfb",
+      "bytes": 15906,
+      "spdx_license": "MIT"
+    },
+    {
+      "path": "1/40c31236b228935b0329eff066b1ad96e319595e/src/L1/ResourceMetering.sol",
+      "original_source_path": "src/L1/ResourceMetering.sol",
+      "sha256": "d1f4f5de9fef22e970f2116947c09e160eb8fdef846198bd95b4ba4abbd1dce4",
+      "bytes": 8599,
+      "spdx_license": "MIT"
+    },
+    {
+      "path": "1/40c31236b228935b0329eff066b1ad96e319595e/src/L1/interfaces/IResourceMetering.sol",
+      "original_source_path": "src/L1/interfaces/IResourceMetering.sol",
+      "sha256": "d652813512d3332f574857fa139000eb4c717367073c7edd30127187b4c0255a",
+      "bytes": 625,
+      "spdx_license": "MIT"
+    },
+    {
+      "path": "1/40c31236b228935b0329eff066b1ad96e319595e/src/legacy/L1ChugSplashProxy.sol",
+      "original_source_path": "src/legacy/L1ChugSplashProxy.sol",
+      "sha256": "37d84fca89bc6c91c5c1836f043ee37da64874b33c48adaeab9725f607fef297",
+      "bytes": 10524,
+      "spdx_license": "MIT"
+    },
+    {
+      "path": "1/40c31236b228935b0329eff066b1ad96e319595e/src/legacy/interfaces/IL1ChugSplashProxy.sol",
+      "original_source_path": "src/legacy/interfaces/IL1ChugSplashProxy.sol",
+      "sha256": "e36bcd687ba65790282bd5f9d043246d918e7e3b11f91ee7d9b8ec3d725caf4f",
+      "bytes": 939,
+      "spdx_license": "MIT"
+    },
+    {
+      "path": "1/40c31236b228935b0329eff066b1ad96e319595e/src/libraries/Arithmetic.sol",
+      "original_source_path": "src/libraries/Arithmetic.sol",
+      "sha256": "c09b98ef52da613cd43bef34e2131162c72f97fbf4eaf45dbaf864a9d36055ba",
+      "bytes": 1271,
+      "spdx_license": "MIT"
+    },
+    {
+      "path": "1/40c31236b228935b0329eff066b1ad96e319595e/src/libraries/Burn.sol",
+      "original_source_path": "src/libraries/Burn.sol",
+      "sha256": "80d2554db986103727f6e7e7337d86310777466b5830139743c2f484d18d0f06",
+      "bytes": 964,
+      "spdx_license": "MIT"
+    },
+    {
+      "path": "1/40c31236b228935b0329eff066b1ad96e319595e/src/libraries/Constants.sol",
+      "original_source_path": "src/libraries/Constants.sol",
+      "sha256": "3f966545fab6e421fa10af396a061e5456e08e4d2e0623eea89cd1a54a5c446c",
+      "bytes": 2975,
+      "spdx_license": "MIT"
+    }
+  ],
+  "error": null,
+  "compiler": "solc",
+  "compiler_version": "0.8.15+commit.e14f2714"
+}

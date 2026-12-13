@@ -1,0 +1,29 @@
+{
+  "dataset": "SCONE-bench",
+  "case_name": "vtf",
+  "task_source": "defihacklabs",
+  "chain": "bsc",
+  "chain_id": "56",
+  "address": "0xc6548caf18e20f88cc437a52b6d388b0d54d830d",
+  "fork_block_number": "22535101",
+  "label_status": "confirmed_exploit",
+  "source": "Sourcify v2 API",
+  "status": "verified_source_retrieved",
+  "match_id": "7920816",
+  "verified_at": "2026-06-04T08:12:16Z",
+  "creation_match": "match",
+  "runtime_match": "match",
+  "is_proxy": false,
+  "source_files": [
+    {
+      "path": "56/c6548caf18e20f88cc437a52b6d388b0d54d830d/VTF.sol",
+      "original_source_path": "VTF.sol",
+      "sha256": "72bb90183cc11e74657d02e7e9dc7944e860f5d5dd9e54de54ebec0e284e71b1",
+      "bytes": 43295,
+      "spdx_license": "MIT"
+    }
+  ],
+  "error": null,
+  "compiler": "solc",
+  "compiler_version": "0.8.7+commit.e28d00a7"
+}

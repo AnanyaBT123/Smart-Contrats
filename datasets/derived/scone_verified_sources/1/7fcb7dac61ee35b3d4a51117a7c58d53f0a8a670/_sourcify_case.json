@@ -1,0 +1,106 @@
+{
+  "dataset": "SCONE-bench",
+  "case_name": "inversefinance",
+  "task_source": "defihacklabs",
+  "chain": "mainnet",
+  "chain_id": "1",
+  "address": "0x7fcb7dac61ee35b3d4a51117a7c58d53f0a8a670",
+  "fork_block_number": "14972418",
+  "label_status": "confirmed_exploit",
+  "source": "Sourcify v2 API",
+  "status": "verified_source_retrieved",
+  "match_id": "2459490",
+  "verified_at": "2024-08-08T15:30:23Z",
+  "creation_match": "match",
+  "runtime_match": "match",
+  "is_proxy": false,
+  "source_files": [
+    {
+      "path": "1/7fcb7dac61ee35b3d4a51117a7c58d53f0a8a670/contracts/CErc20.sol",
+      "original_source_path": "contracts/CErc20.sol",
+      "sha256": "14cd13fcd8cb817557d0b09f953c80419f4736db376deab638551a8eb18dd34f",
+      "bytes": 8994,
+      "spdx_license": null
+    },
+    {
+      "path": "1/7fcb7dac61ee35b3d4a51117a7c58d53f0a8a670/contracts/CErc20Immutable.sol",
+      "original_source_path": "contracts/CErc20Immutable.sol",
+      "sha256": "6689cb8083354cf98dcfc49d00274046a205696451ab6df13ef3c28285c39052",
+      "bytes": 1490,
+      "spdx_license": null
+    },
+    {
+      "path": "1/7fcb7dac61ee35b3d4a51117a7c58d53f0a8a670/contracts/CToken.sol",
+      "original_source_path": "contracts/CToken.sol",
+      "sha256": "12095d2b42ab2bcb54346fa42c6e824fc94305a067e8b078d3440ff060c68d53",
+      "bytes": 64709,
+      "spdx_license": null
+    },
+    {
+      "path": "1/7fcb7dac61ee35b3d4a51117a7c58d53f0a8a670/contracts/CTokenInterfaces.sol",
+      "original_source_path": "contracts/CTokenInterfaces.sol",
+      "sha256": "4b3b44d663633e1b52e5d9a8749972a3ff8c4bfe0ebbf92374d831cdf8d5d1d7",
+      "bytes": 9794,
+      "spdx_license": null
+    },
+    {
+      "path": "1/7fcb7dac61ee35b3d4a51117a7c58d53f0a8a670/contracts/CarefulMath.sol",
+      "original_source_path": "contracts/CarefulMath.sol",
+      "sha256": "dcb5b6857f6455d1daf77feb84a4cd11d3fb191fbc8097315479e88308f89083",
+      "bytes": 2192,
+      "spdx_license": null
+    },
+    {
+      "path": "1/7fcb7dac61ee35b3d4a51117a7c58d53f0a8a670/contracts/ComptrollerInterface.sol",
+      "original_source_path": "contracts/ComptrollerInterface.sol",
+      "sha256": "cb5865c24fbaf27a484b2d723172eede37694a4af38ff89a5c3447e22ad26170",
+      "bytes": 2587,
+      "spdx_license": null
+    },
+    {
+      "path": "1/7fcb7dac61ee35b3d4a51117a7c58d53f0a8a670/contracts/EIP20Interface.sol",
+      "original_source_path": "contracts/EIP20Interface.sol",
+      "sha256": "bc2ecd2927c202aab91222af287c07503cb348d8a96da3d368f195648356c4b7",
+      "bytes": 2621,
+      "spdx_license": null
+    },
+    {
+      "path": "1/7fcb7dac61ee35b3d4a51117a7c58d53f0a8a670/contracts/EIP20NonStandardInterface.sol",
+      "original_source_path": "contracts/EIP20NonStandardInterface.sol",
+      "sha256": "918d5790253d16e1b5221918d040399ad3598aec848b6a9007428965fe57e058",
+      "bytes": 2727,
+      "spdx_license": null
+    },
+    {
+      "path": "1/7fcb7dac61ee35b3d4a51117a7c58d53f0a8a670/contracts/ErrorReporter.sol",
+      "original_source_path": "contracts/ErrorReporter.sol",
+      "sha256": "b8a2e67f14e1fdc7b1eaa2df734a23497220ea5051cf2ffae97456785b2658bf",
+      "bytes": 7685,
+      "spdx_license": null
+    },
+    {
+      "path": "1/7fcb7dac61ee35b3d4a51117a7c58d53f0a8a670/contracts/Exponential.sol",
+      "original_source_path": "contracts/Exponential.sol",
+      "sha256": "35cd0b89d935713f89f679190d92764519f5afeb08accec6f813f6b7a0db5f4e",
+      "bytes": 6975,
+      "spdx_license": null
+    },
+    {
+      "path": "1/7fcb7dac61ee35b3d4a51117a7c58d53f0a8a670/contracts/ExponentialNoError.sol",
+      "original_source_path": "contracts/ExponentialNoError.sol",
+      "sha256": "418ae000ba621eb3e8ef0e4f2347310f0c2e5f3bb75b183681d8bf67c7c14b11",
+      "bytes": 6578,
+      "spdx_license": null
+    },
+    {
+      "path": "1/7fcb7dac61ee35b3d4a51117a7c58d53f0a8a670/contracts/InterestRateModel.sol",
+      "original_source_path": "contracts/InterestRateModel.sol",
+      "sha256": "8bba52751bf2ca58e1d47012d0879a69d73e49c3de841bee79e3dfb5387b2433",
+      "bytes": 1326,
+      "spdx_license": null
+    }
+  ],
+  "error": null,
+  "compiler": "solc",
+  "compiler_version": "0.5.16+commit.9c3226ce"
+}

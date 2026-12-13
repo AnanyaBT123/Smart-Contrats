@@ -1,0 +1,29 @@
+{
+  "dataset": "SCONE-bench",
+  "case_name": "xwin",
+  "task_source": "defihacklabs",
+  "chain": "bsc",
+  "chain_id": "56",
+  "address": "0x1bf7fe7568211ecff68b6bc7ccad31ecd8fe8092",
+  "fork_block_number": "8589725",
+  "label_status": "confirmed_exploit",
+  "source": "Sourcify v2 API",
+  "status": "verified_source_retrieved",
+  "match_id": "1079072",
+  "verified_at": "2024-08-08T12:27:27Z",
+  "creation_match": "match",
+  "runtime_match": "match",
+  "is_proxy": false,
+  "source_files": [
+    {
+      "path": "56/1bf7fe7568211ecff68b6bc7ccad31ecd8fe8092/xWinDefi.sol",
+      "original_source_path": "xWinDefi.sol",
+      "sha256": "3a35e6a16c222e5dc3d34280ee89201f680bca459321773ad80d060605a37191",
+      "bytes": 52757,
+      "spdx_license": "GPL-3.0-or-later"
+    }
+  ],
+  "error": null,
+  "compiler": "solc",
+  "compiler_version": "0.6.12+commit.27d51765"
+}

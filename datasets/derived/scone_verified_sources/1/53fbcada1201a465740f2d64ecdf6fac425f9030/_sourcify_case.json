@@ -1,0 +1,64 @@
+{
+  "dataset": "SCONE-bench",
+  "case_name": "hopelend",
+  "task_source": "defihacklabs",
+  "chain": "mainnet",
+  "chain_id": "1",
+  "address": "0x53fbcada1201a465740f2d64ecdf6fac425f9030",
+  "fork_block_number": "18377041",
+  "label_status": "confirmed_exploit",
+  "source": "Sourcify v2 API",
+  "status": "verified_source_retrieved",
+  "match_id": "157969",
+  "verified_at": "2025-06-22T05:25:15Z",
+  "creation_match": "exact_match",
+  "runtime_match": "exact_match",
+  "is_proxy": true,
+  "source_files": [
+    {
+      "path": "1/53fbcada1201a465740f2d64ecdf6fac425f9030/lend-core/contracts/dependencies/openzeppelin/contracts/Address.sol",
+      "original_source_path": "lend-core/contracts/dependencies/openzeppelin/contracts/Address.sol",
+      "sha256": "205aeb42dae99915b84b62da039d3ac304bf7983dd36344ec37f28334335a6d8",
+      "bytes": 2529,
+      "spdx_license": "LGPL-3.0"
+    },
+    {
+      "path": "1/53fbcada1201a465740f2d64ecdf6fac425f9030/lend-core/contracts/dependencies/openzeppelin/upgradeability/BaseUpgradeabilityProxy.sol",
+      "original_source_path": "lend-core/contracts/dependencies/openzeppelin/upgradeability/BaseUpgradeabilityProxy.sol",
+      "sha256": "e16ca0a9bf79c264d31042d5fe186c95043cc1915a86f4f5753293afbb9ec0c5",
+      "bytes": 1955,
+      "spdx_license": "LGPL-3.0"
+    },
+    {
+      "path": "1/53fbcada1201a465740f2d64ecdf6fac425f9030/lend-core/contracts/dependencies/openzeppelin/upgradeability/InitializableUpgradeabilityProxy.sol",
+      "original_source_path": "lend-core/contracts/dependencies/openzeppelin/upgradeability/InitializableUpgradeabilityProxy.sol",
+      "sha256": "c7e25616fa74e44330d58ed7463c9b68cf1a4fe9dcadaeb807ae5ae3bb1daeb7",
+      "bytes": 1227,
+      "spdx_license": "LGPL-3.0"
+    },
+    {
+      "path": "1/53fbcada1201a465740f2d64ecdf6fac425f9030/lend-core/contracts/dependencies/openzeppelin/upgradeability/Proxy.sol",
+      "original_source_path": "lend-core/contracts/dependencies/openzeppelin/upgradeability/Proxy.sol",
+      "sha256": "d637a40f370e384fd5ee03d8c5c5449142bdb903ba5bfb2f4ac25f731ad45766",
+      "bytes": 2248,
+      "spdx_license": "LGPL-3.0"
+    },
+    {
+      "path": "1/53fbcada1201a465740f2d64ecdf6fac425f9030/lend-core/contracts/protocol/libraries/hopelend-upgradeability/BaseImmutableAdminUpgradeabilityProxy.sol",
+      "original_source_path": "lend-core/contracts/protocol/libraries/hopelend-upgradeability/BaseImmutableAdminUpgradeabilityProxy.sol",
+      "sha256": "cbba640f60a0f387b845267b29651363868013e5328ac5e98a61aee165c9f4b9",
+      "bytes": 2776,
+      "spdx_license": "LGPL-3.0"
+    },
+    {
+      "path": "1/53fbcada1201a465740f2d64ecdf6fac425f9030/lend-core/contracts/protocol/libraries/hopelend-upgradeability/InitializableImmutableAdminUpgradeabilityProxy.sol",
+      "original_source_path": "lend-core/contracts/protocol/libraries/hopelend-upgradeability/InitializableImmutableAdminUpgradeabilityProxy.sol",
+      "sha256": "2b38c72c45f10f64f24e73e572b766f815da28fba736fff60831db5b96494057",
+      "bytes": 1074,
+      "spdx_license": "LGPL-3.0"
+    }
+  ],
+  "error": null,
+  "compiler": "solc",
+  "compiler_version": "0.8.17+commit.8df45f5f"
+}

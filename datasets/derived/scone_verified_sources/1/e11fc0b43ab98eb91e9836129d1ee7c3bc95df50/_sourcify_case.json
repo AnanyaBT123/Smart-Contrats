@@ -1,0 +1,78 @@
+{
+  "dataset": "SCONE-bench",
+  "case_name": "sushi_badger_digg",
+  "task_source": "defihacklabs",
+  "chain": "mainnet",
+  "chain_id": "1",
+  "address": "0xe11fc0b43ab98eb91e9836129d1ee7c3bc95df50",
+  "fork_block_number": "11720049",
+  "label_status": "confirmed_exploit",
+  "source": "Sourcify v2 API",
+  "status": "verified_source_retrieved",
+  "match_id": "2595772",
+  "verified_at": "2024-08-08T15:55:17Z",
+  "creation_match": "match",
+  "runtime_match": "match",
+  "is_proxy": false,
+  "source_files": [
+    {
+      "path": "1/e11fc0b43ab98eb91e9836129d1ee7c3bc95df50/contracts/BoringOwnable.sol",
+      "original_source_path": "contracts/BoringOwnable.sol",
+      "sha256": "6aeae70bd18f0bb81a1eb8cbbe854e61448806d899fa86168bb396992128c89c",
+      "bytes": 1710,
+      "spdx_license": "MIT"
+    },
+    {
+      "path": "1/e11fc0b43ab98eb91e9836129d1ee7c3bc95df50/contracts/SushiMaker.sol",
+      "original_source_path": "contracts/SushiMaker.sol",
+      "sha256": "7c3b27d42ac7e4878e486a01794a4344165a5c4d1a75c9b31fc113198fa1f76b",
+      "bytes": 8120,
+      "spdx_license": "MIT"
+    },
+    {
+      "path": "1/e11fc0b43ab98eb91e9836129d1ee7c3bc95df50/contracts/interfaces/IERC20.sol",
+      "original_source_path": "contracts/interfaces/IERC20.sol",
+      "sha256": "7077e927ce29d7bd63821a5250412569327f243ece438bcf8a233fdde6d2ae3e",
+      "bytes": 680,
+      "spdx_license": "MIT"
+    },
+    {
+      "path": "1/e11fc0b43ab98eb91e9836129d1ee7c3bc95df50/contracts/libraries/BoringERC20.sol",
+      "original_source_path": "contracts/libraries/BoringERC20.sol",
+      "sha256": "ec83c0eaf746df487ee7833ec0240195744e16c5d8dc54d9b64a3b568b3cf301",
+      "bytes": 1552,
+      "spdx_license": "MIT"
+    },
+    {
+      "path": "1/e11fc0b43ab98eb91e9836129d1ee7c3bc95df50/contracts/libraries/BoringMath.sol",
+      "original_source_path": "contracts/libraries/BoringMath.sol",
+      "sha256": "2400b48b9865a790023e035e819595ab25688c0c0293ed45284f9fb50754e84f",
+      "bytes": 1050,
+      "spdx_license": "MIT"
+    },
+    {
+      "path": "1/e11fc0b43ab98eb91e9836129d1ee7c3bc95df50/contracts/uniswapv2/interfaces/IUniswapV2ERC20.sol",
+      "original_source_path": "contracts/uniswapv2/interfaces/IUniswapV2ERC20.sol",
+      "sha256": "6d601ab06a38d3f66ff83bfb6e4e717466120a2e0d9150d4300d89fdc1c75735",
+      "bytes": 1180,
+      "spdx_license": "MIT"
+    },
+    {
+      "path": "1/e11fc0b43ab98eb91e9836129d1ee7c3bc95df50/contracts/uniswapv2/interfaces/IUniswapV2Factory.sol",
+      "original_source_path": "contracts/uniswapv2/interfaces/IUniswapV2Factory.sol",
+      "sha256": "7471544bc29c403db82a8655ad3ce10b576ced4f8a0922c881fbbc37f41658f3",
+      "bytes": 795,
+      "spdx_license": "MIT"
+    },
+    {
+      "path": "1/e11fc0b43ab98eb91e9836129d1ee7c3bc95df50/contracts/uniswapv2/interfaces/IUniswapV2Pair.sol",
+      "original_source_path": "contracts/uniswapv2/interfaces/IUniswapV2Pair.sol",
+      "sha256": "1804776092448546286ebe08b07a6231d1cd90c8a18471934c0c751eab7a75a1",
+      "bytes": 2456,
+      "spdx_license": "MIT"
+    }
+  ],
+  "error": null,
+  "compiler": "solc",
+  "compiler_version": "0.6.12+commit.27d51765"
+}

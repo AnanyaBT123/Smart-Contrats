@@ -1,0 +1,78 @@
+{
+  "dataset": "SCONE-bench",
+  "case_name": "swapp_staking",
+  "task_source": "defihacklabs",
+  "chain": "mainnet",
+  "chain_id": "1",
+  "address": "0x245a551ee0f55005e510b239c917fa34b41b3461",
+  "fork_block_number": "22957532",
+  "label_status": "confirmed_exploit",
+  "source": "Sourcify v2 API",
+  "status": "verified_source_retrieved",
+  "match_id": "2256011",
+  "verified_at": "2024-08-08T14:56:19Z",
+  "creation_match": "match",
+  "runtime_match": "match",
+  "is_proxy": false,
+  "source_files": [
+    {
+      "path": "1/245a551ee0f55005e510b239c917fa34b41b3461/Address.sol",
+      "original_source_path": "Address.sol",
+      "sha256": "6f9fde6d94d46d420d8eb935fafea16ed9ac7bb3a4c9d280217cd7b00706b23d",
+      "bytes": 8884,
+      "spdx_license": "MIT"
+    },
+    {
+      "path": "1/245a551ee0f55005e510b239c917fa34b41b3461/CTokenInterface.sol",
+      "original_source_path": "CTokenInterface.sol",
+      "sha256": "6dbe67c3ece5c401ad633854810078550891e898b4d571fed43d1831064faf91",
+      "bytes": 1872,
+      "spdx_license": "MIT"
+    },
+    {
+      "path": "1/245a551ee0f55005e510b239c917fa34b41b3461/EIP20NonStandardInterface.sol",
+      "original_source_path": "EIP20NonStandardInterface.sol",
+      "sha256": "9647ce337278d3fde32dca7f57ba3a7ae93bd780525d2ff20d66c06d27a2d281",
+      "bytes": 1726,
+      "spdx_license": "MIT"
+    },
+    {
+      "path": "1/245a551ee0f55005e510b239c917fa34b41b3461/IERC20.sol",
+      "original_source_path": "IERC20.sol",
+      "sha256": "de3ff78fa8408beb4f6c75cac626ff6518d9156fea7bdc10c24e4fc48e65456d",
+      "bytes": 3778,
+      "spdx_license": "MIT"
+    },
+    {
+      "path": "1/245a551ee0f55005e510b239c917fa34b41b3461/ReentrancyGuard.sol",
+      "original_source_path": "ReentrancyGuard.sol",
+      "sha256": "2c2d792270039dddd873c37984fd1490853999050de18133a8b426c4fe1e9f55",
+      "bytes": 3677,
+      "spdx_license": "MIT"
+    },
+    {
+      "path": "1/245a551ee0f55005e510b239c917fa34b41b3461/SafeERC20.sol",
+      "original_source_path": "SafeERC20.sol",
+      "sha256": "a48f4797818ecdb71e992a98c792f5011fed754e53bc6e75daf05ac2546df634",
+      "bytes": 4767,
+      "spdx_license": "MIT"
+    },
+    {
+      "path": "1/245a551ee0f55005e510b239c917fa34b41b3461/SafeMath.sol",
+      "original_source_path": "SafeMath.sol",
+      "sha256": "a679ad85467937d2270f8eb51a1d3930a27e25780a39b9f72f5af747302afbec",
+      "bytes": 6283,
+      "spdx_license": "MIT"
+    },
+    {
+      "path": "1/245a551ee0f55005e510b239c917fa34b41b3461/Staking.sol",
+      "original_source_path": "Staking.sol",
+      "sha256": "f4ed081b9f919ddfdcbd1785903a96678998875e3d3f11520c6670deb8a2fef8",
+      "bytes": 25438,
+      "spdx_license": "MIT"
+    }
+  ],
+  "error": null,
+  "compiler": "solc",
+  "compiler_version": "0.7.6+commit.7338295f"
+}

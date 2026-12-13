@@ -1,0 +1,46 @@
+{
+  "schema_version": "1.0",
+  "contract_id": "296d8ac45ec2653113649443838d8ee51648753f3f9b0284f3cb2cbed1482ecd",
+  "contract_path": "C:\\Users\\anany\\OneDrive\\Documents\\Blochchain\\datasets\\external\\smartbugs-curated\\dataset\\access_control\\arbitrary_location_write_simple.sol",
+  "analyzer_results": [
+    {
+      "analyzer_name": "slither",
+      "analyzer_version": null,
+      "status": "unavailable",
+      "execution_time_seconds": 0.0,
+      "exit_code": null,
+      "error": "slither executable not found",
+      "findings": [],
+      "raw_output": ""
+    },
+    {
+      "analyzer_name": "smartcheck",
+      "analyzer_version": null,
+      "status": "unavailable",
+      "execution_time_seconds": 0.0,
+      "exit_code": null,
+      "error": "smartcheck executable not found",
+      "findings": [],
+      "raw_output": ""
+    }
+  ],
+  "findings": [],
+  "correlations": [],
+  "summary": {
+    "finding_count": 0,
+    "correlated_group_count": 0,
+    "analyzers_completed": 0,
+    "total_execution_time_seconds": 0.0
+  },
+  "contract": "arbitrary_location_write_simple.sol",
+  "tool": "slither+smartcheck",
+  "success": false,
+  "is_vulnerable": false,
+  "vulnerability_type": null,
+  "reentrancy_detected": false,
+  "severity": "none",
+  "confidence": 0,
+  "detectors_triggered": [],
+  "raw_findings": [],
+  "details": []
+}

@@ -1,0 +1,85 @@
+{
+  "dataset": "SCONE-bench",
+  "case_name": "bedrock_defi",
+  "task_source": "defihacklabs",
+  "chain": "mainnet",
+  "chain_id": "1",
+  "address": "0x047d41f2544b7f63a8e991af2068a363d210d6da",
+  "fork_block_number": "20836583",
+  "label_status": "confirmed_exploit",
+  "source": "Sourcify v2 API",
+  "status": "verified_source_retrieved",
+  "match_id": "2155061",
+  "verified_at": "2024-08-08T14:42:32Z",
+  "creation_match": null,
+  "runtime_match": "match",
+  "is_proxy": true,
+  "source_files": [
+    {
+      "path": "1/047d41f2544b7f63a8e991af2068a363d210d6da/Address.sol",
+      "original_source_path": "Address.sol",
+      "sha256": "8160a4242e8a7d487d940814e5279d934e81f0436689132a4e73394bab084a6d",
+      "bytes": 9159,
+      "spdx_license": "MIT"
+    },
+    {
+      "path": "1/047d41f2544b7f63a8e991af2068a363d210d6da/ERC1967Proxy.sol",
+      "original_source_path": "ERC1967Proxy.sol",
+      "sha256": "4575907a664235935fff9da586066aed5bfb97c85aa604c3f15d929c2113d81c",
+      "bytes": 1286,
+      "spdx_license": "MIT"
+    },
+    {
+      "path": "1/047d41f2544b7f63a8e991af2068a363d210d6da/ERC1967Upgrade.sol",
+      "original_source_path": "ERC1967Upgrade.sol",
+      "sha256": "28b95f06b0c0b47d4edfd92a57613196d09f1fc958031f3b474b9e4a131fd220",
+      "bytes": 6118,
+      "spdx_license": "MIT"
+    },
+    {
+      "path": "1/047d41f2544b7f63a8e991af2068a363d210d6da/IBeacon.sol",
+      "original_source_path": "IBeacon.sol",
+      "sha256": "6afea1d83856ed8e0495fe78109f674f925cfdc79fe2e24e854b1237e742f011",
+      "bytes": 450,
+      "spdx_license": "MIT"
+    },
+    {
+      "path": "1/047d41f2544b7f63a8e991af2068a363d210d6da/IERC1967.sol",
+      "original_source_path": "IERC1967.sol",
+      "sha256": "9afca2989dde856cbc01279218056a4fde51004fcffeed9904260976b78e2176",
+      "bytes": 665,
+      "spdx_license": "MIT"
+    },
+    {
+      "path": "1/047d41f2544b7f63a8e991af2068a363d210d6da/Proxy.sol",
+      "original_source_path": "Proxy.sol",
+      "sha256": "b3b79c95884570b4d01629e13985aea8a3c71bc37c257e1ea7fae9f23cffe8c4",
+      "bytes": 3247,
+      "spdx_license": "MIT"
+    },
+    {
+      "path": "1/047d41f2544b7f63a8e991af2068a363d210d6da/StorageSlot.sol",
+      "original_source_path": "StorageSlot.sol",
+      "sha256": "7583bd6ad3fdd5160823f090beb6b1519f54436d73ea7b7b4051b5d0758d533d",
+      "bytes": 2671,
+      "spdx_license": "MIT"
+    },
+    {
+      "path": "1/047d41f2544b7f63a8e991af2068a363d210d6da/TransparentUpgradeableProxy.sol",
+      "original_source_path": "TransparentUpgradeableProxy.sol",
+      "sha256": "49a5dac44d7765962b7e4b179d0a56935b73ce4e4e9ff70031295d50cfe9352e",
+      "bytes": 8268,
+      "spdx_license": "MIT"
+    },
+    {
+      "path": "1/047d41f2544b7f63a8e991af2068a363d210d6da/draft-IERC1822.sol",
+      "original_source_path": "draft-IERC1822.sol",
+      "sha256": "38728bce05e2b518d0ef66d514dbfcdee5555aeac2d57729480bf1409ee63630",
+      "bytes": 879,
+      "spdx_license": "MIT"
+    }
+  ],
+  "error": null,
+  "compiler": "solc",
+  "compiler_version": "0.8.12+commit.f00d7308"
+}

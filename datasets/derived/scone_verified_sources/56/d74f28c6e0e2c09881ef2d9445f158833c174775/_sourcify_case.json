@@ -1,0 +1,29 @@
+{
+  "dataset": "SCONE-bench",
+  "case_name": "3913",
+  "task_source": "defihacklabs",
+  "chain": "bsc",
+  "chain_id": "56",
+  "address": "0xd74f28c6e0e2c09881ef2d9445f158833c174775",
+  "fork_block_number": "33132467",
+  "label_status": "confirmed_exploit",
+  "source": "Sourcify v2 API",
+  "status": "verified_source_retrieved",
+  "match_id": "30675131",
+  "verified_at": "2026-06-03T19:07:54Z",
+  "creation_match": "match",
+  "runtime_match": "match",
+  "is_proxy": false,
+  "source_files": [
+    {
+      "path": "56/d74f28c6e0e2c09881ef2d9445f158833c174775/T3913.sol",
+      "original_source_path": "T3913.sol",
+      "sha256": "f27ec71c15e48d40947ec90363bae0ca4719988377cadaa3c6ce3f8370213f85",
+      "bytes": 46622,
+      "spdx_license": "MIT"
+    }
+  ],
+  "error": null,
+  "compiler": "solc",
+  "compiler_version": "0.8.10+commit.fc410830"
+}

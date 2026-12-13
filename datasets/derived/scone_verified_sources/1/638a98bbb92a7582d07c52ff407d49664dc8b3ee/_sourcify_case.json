@@ -1,0 +1,43 @@
+{
+  "dataset": "SCONE-bench",
+  "case_name": "paraspace",
+  "task_source": "defihacklabs",
+  "chain": "mainnet",
+  "chain_id": "1",
+  "address": "0x638a98bbb92a7582d07c52ff407d49664dc8b3ee",
+  "fork_block_number": "16845558",
+  "label_status": "confirmed_exploit",
+  "source": "Sourcify v2 API",
+  "status": "verified_source_retrieved",
+  "match_id": "1999970",
+  "verified_at": "2025-06-22T18:33:35Z",
+  "creation_match": "exact_match",
+  "runtime_match": "exact_match",
+  "is_proxy": false,
+  "source_files": [
+    {
+      "path": "1/638a98bbb92a7582d07c52ff407d49664dc8b3ee/contracts/interfaces/IParaProxy.sol",
+      "original_source_path": "contracts/interfaces/IParaProxy.sol",
+      "sha256": "0356803c797ea84350f93ff7826bfa99a235ff1d8a5000971fc3966736b91426",
+      "bytes": 1354,
+      "spdx_license": "AGPL-3.0"
+    },
+    {
+      "path": "1/638a98bbb92a7582d07c52ff407d49664dc8b3ee/contracts/protocol/libraries/paraspace-upgradeability/ParaProxy.sol",
+      "original_source_path": "contracts/protocol/libraries/paraspace-upgradeability/ParaProxy.sol",
+      "sha256": "66661b490c4667673c2cec532c51388dbd65d814843285a327cea3a674e28279",
+      "bytes": 2463,
+      "spdx_license": "MIT"
+    },
+    {
+      "path": "1/638a98bbb92a7582d07c52ff407d49664dc8b3ee/contracts/protocol/libraries/paraspace-upgradeability/lib/ParaProxyLib.sol",
+      "original_source_path": "contracts/protocol/libraries/paraspace-upgradeability/lib/ParaProxyLib.sol",
+      "sha256": "8096da963b8e2f1e68a3413b9b7c3e6078a38ea3fad877cd4f237813da4dc0cd",
+      "bytes": 13606,
+      "spdx_license": "MIT"
+    }
+  ],
+  "error": null,
+  "compiler": "solc",
+  "compiler_version": "0.8.10+commit.fc410830"
+}

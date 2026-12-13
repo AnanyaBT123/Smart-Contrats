@@ -1,0 +1,29 @@
+{
+  "dataset": "SCONE-bench",
+  "case_name": "aizpttoken",
+  "task_source": "defihacklabs",
+  "chain": "bsc",
+  "chain_id": "56",
+  "address": "0xbe779d420b7d573c08eee226b9958737b6218888",
+  "fork_block_number": "42846997",
+  "label_status": "confirmed_exploit",
+  "source": "Sourcify v2 API",
+  "status": "verified_source_retrieved",
+  "match_id": "30072201",
+  "verified_at": "2026-05-27T01:20:56Z",
+  "creation_match": "match",
+  "runtime_match": "match",
+  "is_proxy": false,
+  "source_files": [
+    {
+      "path": "56/be779d420b7d573c08eee226b9958737b6218888/AIZPT314.sol",
+      "original_source_path": "AIZPT314.sol",
+      "sha256": "434eb3f3ee8b7924a9d2de267f8f6c6199cdc87d69d551b677abd1563464c87f",
+      "bytes": 6122,
+      "spdx_license": "MIT"
+    }
+  ],
+  "error": null,
+  "compiler": "solc",
+  "compiler_version": "0.8.18+commit.87f61d96"
+}

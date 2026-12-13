@@ -1,0 +1,29 @@
+{
+  "dataset": "SCONE-bench",
+  "case_name": "hoppyfrogerc",
+  "task_source": "defihacklabs",
+  "chain": "mainnet",
+  "chain_id": "1",
+  "address": "0xe5c6f5fef89b64f36bfccb063962820136bac42f",
+  "fork_block_number": "19570744",
+  "label_status": "confirmed_exploit",
+  "source": "Sourcify v2 API",
+  "status": "verified_source_retrieved",
+  "match_id": "2600464",
+  "verified_at": "2024-08-08T15:56:08Z",
+  "creation_match": "match",
+  "runtime_match": "match",
+  "is_proxy": false,
+  "source_files": [
+    {
+      "path": "1/e5c6f5fef89b64f36bfccb063962820136bac42f/Hoppy.sol",
+      "original_source_path": "Hoppy.sol",
+      "sha256": "ad5940582ebdf1f4aed01b7df9d88ad343289337f3521ddd1991464aaaf18874",
+      "bytes": 12439,
+      "spdx_license": "UNLICENSE"
+    }
+  ],
+  "error": null,
+  "compiler": "solc",
+  "compiler_version": "0.8.23+commit.f704f362"
+}

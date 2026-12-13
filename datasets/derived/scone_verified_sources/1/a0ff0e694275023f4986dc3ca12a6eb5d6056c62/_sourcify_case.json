@@ -1,0 +1,29 @@
+{
+  "dataset": "SCONE-bench",
+  "case_name": "nowswap",
+  "task_source": "defihacklabs",
+  "chain": "mainnet",
+  "chain_id": "1",
+  "address": "0xa0ff0e694275023f4986dc3ca12a6eb5d6056c62",
+  "fork_block_number": "13225516",
+  "label_status": "confirmed_exploit",
+  "source": "Sourcify v2 API",
+  "status": "verified_source_retrieved",
+  "match_id": "6654435",
+  "verified_at": "2025-06-23T11:53:49Z",
+  "creation_match": "match",
+  "runtime_match": "match",
+  "is_proxy": false,
+  "source_files": [
+    {
+      "path": "1/a0ff0e694275023f4986dc3ca12a6eb5d6056c62/NimbusPair.sol",
+      "original_source_path": "NimbusPair.sol",
+      "sha256": "4e7866a60f2b23f6af65595058252a26772d76df5e581bfa7806d3fc95f13cdb",
+      "bytes": 19088,
+      "spdx_license": null
+    }
+  ],
+  "error": null,
+  "compiler": "solc",
+  "compiler_version": "0.8.0+commit.c7dfd78e"
+}

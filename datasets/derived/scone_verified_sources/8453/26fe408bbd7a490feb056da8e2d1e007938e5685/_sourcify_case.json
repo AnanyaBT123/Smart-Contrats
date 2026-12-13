@@ -1,0 +1,29 @@
+{
+  "dataset": "SCONE-bench",
+  "case_name": "carolprotocol",
+  "task_source": "defihacklabs",
+  "chain": "base",
+  "chain_id": "8453",
+  "address": "0x26fe408bbd7a490feb056da8e2d1e007938e5685",
+  "fork_block_number": "7246080",
+  "label_status": "confirmed_exploit",
+  "source": "Sourcify v2 API",
+  "status": "verified_source_retrieved",
+  "match_id": "422497",
+  "verified_at": "2024-08-08T11:20:50Z",
+  "creation_match": "exact_match",
+  "runtime_match": "exact_match",
+  "is_proxy": false,
+  "source_files": [
+    {
+      "path": "8453/26fe408bbd7a490feb056da8e2d1e007938e5685/CAROLProtocol.sol",
+      "original_source_path": "CAROLProtocol.sol",
+      "sha256": "49baed2edb28625a2a8245cd88cd0a05c13a0820a736c09545ea1be8be793ca1",
+      "bytes": 37748,
+      "spdx_license": "MIT"
+    }
+  ],
+  "error": null,
+  "compiler": "solc",
+  "compiler_version": "0.8.18+commit.87f61d96"
+}

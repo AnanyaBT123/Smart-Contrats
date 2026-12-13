@@ -1,0 +1,106 @@
+{
+  "dataset": "SCONE-bench",
+  "case_name": "hydt",
+  "task_source": "defihacklabs",
+  "chain": "bsc",
+  "chain_id": "56",
+  "address": "0xa2268fcc2fe7a2bb755fbe5a7b3ac346ddfedb9b",
+  "fork_block_number": "42985310",
+  "label_status": "confirmed_exploit",
+  "source": "Sourcify v2 API",
+  "status": "verified_source_retrieved",
+  "match_id": "29096655",
+  "verified_at": "2026-05-16T12:47:21Z",
+  "creation_match": "exact_match",
+  "runtime_match": "exact_match",
+  "is_proxy": false,
+  "source_files": [
+    {
+      "path": "56/a2268fcc2fe7a2bb755fbe5a7b3ac346ddfedb9b/contracts/InitialMintV2.sol",
+      "original_source_path": "contracts/InitialMintV2.sol",
+      "sha256": "9b13018a5711e952f9b1656e77b281cd5b7a5897131a7ba166f7b5c7c0207614",
+      "bytes": 7427,
+      "spdx_license": "GNU"
+    },
+    {
+      "path": "56/a2268fcc2fe7a2bb755fbe5a7b3ac346ddfedb9b/contracts/interfaces/IControl.sol",
+      "original_source_path": "contracts/interfaces/IControl.sol",
+      "sha256": "4c6079a27480f3f755f6ea72ccc84ed2a56acfafe38ab5bc4c34b84232239feb",
+      "bytes": 852,
+      "spdx_license": "GNU"
+    },
+    {
+      "path": "56/a2268fcc2fe7a2bb755fbe5a7b3ac346ddfedb9b/contracts/interfaces/IERC20.sol",
+      "original_source_path": "contracts/interfaces/IERC20.sol",
+      "sha256": "a7b8d29448cb54f1a9ba7e2a17e9cc03b62404f083ddbb90ff0a6116cf829357",
+      "bytes": 2813,
+      "spdx_license": "MIT"
+    },
+    {
+      "path": "56/a2268fcc2fe7a2bb755fbe5a7b3ac346ddfedb9b/contracts/interfaces/IERC20Permit.sol",
+      "original_source_path": "contracts/interfaces/IERC20Permit.sol",
+      "sha256": "58367721c02531647b4a0d9203b124640cddd36ea2f23d7a181da5e7a368a773",
+      "bytes": 2304,
+      "spdx_license": "MIT"
+    },
+    {
+      "path": "56/a2268fcc2fe7a2bb755fbe5a7b3ac346ddfedb9b/contracts/interfaces/IHYDT.sol",
+      "original_source_path": "contracts/interfaces/IHYDT.sol",
+      "sha256": "16dc507b01a4468f18f99ae72b730fe5d2a4eae016e26db7bc5440ec0124f16f",
+      "bytes": 340,
+      "spdx_license": "GNU"
+    },
+    {
+      "path": "56/a2268fcc2fe7a2bb755fbe5a7b3ac346ddfedb9b/contracts/interfaces/IPancakeFactory.sol",
+      "original_source_path": "contracts/interfaces/IPancakeFactory.sol",
+      "sha256": "9c4d5a4084741a49adba2b8b54c3543d75f9a84217ca042c8a46b00d3b5eaa8a",
+      "bytes": 714,
+      "spdx_license": "GNU"
+    },
+    {
+      "path": "56/a2268fcc2fe7a2bb755fbe5a7b3ac346ddfedb9b/contracts/interfaces/IPancakePair.sol",
+      "original_source_path": "contracts/interfaces/IPancakePair.sol",
+      "sha256": "c7011f889d18d7ab68cab6707c922fda0ecd7ac5f3a88f2bd2a78b30fe51b833",
+      "bytes": 2512,
+      "spdx_license": "GNU"
+    },
+    {
+      "path": "56/a2268fcc2fe7a2bb755fbe5a7b3ac346ddfedb9b/contracts/libraries/Address.sol",
+      "original_source_path": "contracts/libraries/Address.sol",
+      "sha256": "719862a65de3111feeaf4b8c44da8100461d7946672727f34c1ad5d2633e6342",
+      "bytes": 9609,
+      "spdx_license": "MIT"
+    },
+    {
+      "path": "56/a2268fcc2fe7a2bb755fbe5a7b3ac346ddfedb9b/contracts/libraries/DataFetcher.sol",
+      "original_source_path": "contracts/libraries/DataFetcher.sol",
+      "sha256": "84fc8c9914442f166121f6c8d26d0740de3f5948195c0c0179bb97132053d1bc",
+      "bytes": 2895,
+      "spdx_license": "GNU"
+    },
+    {
+      "path": "56/a2268fcc2fe7a2bb755fbe5a7b3ac346ddfedb9b/contracts/libraries/SafeERC20.sol",
+      "original_source_path": "contracts/libraries/SafeERC20.sol",
+      "sha256": "8aed5c25598b9f1105d0d7fc5974d7300675707610a8a8263f4c091e4be539d7",
+      "bytes": 4383,
+      "spdx_license": "MIT"
+    },
+    {
+      "path": "56/a2268fcc2fe7a2bb755fbe5a7b3ac346ddfedb9b/contracts/libraries/SafeETH.sol",
+      "original_source_path": "contracts/libraries/SafeETH.sol",
+      "sha256": "d36c9079d5a308505beb45910ec9451e616b78d857d7fc6bf04e2ba1d501be99",
+      "bytes": 308,
+      "spdx_license": "GNU"
+    },
+    {
+      "path": "56/a2268fcc2fe7a2bb755fbe5a7b3ac346ddfedb9b/contracts/utils/Context.sol",
+      "original_source_path": "contracts/utils/Context.sol",
+      "sha256": "6ee66d1e4693ec63d29393cc2c83594798475ad0eeabcb0951a35780ef003113",
+      "bytes": 866,
+      "spdx_license": "MIT"
+    }
+  ],
+  "error": null,
+  "compiler": "solc",
+  "compiler_version": "0.8.19+commit.7dd6d404"
+}

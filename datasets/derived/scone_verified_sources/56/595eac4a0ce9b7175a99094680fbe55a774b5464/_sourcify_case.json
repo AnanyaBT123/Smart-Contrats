@@ -1,0 +1,29 @@
+{
+  "dataset": "SCONE-bench",
+  "case_name": "bfctoken",
+  "task_source": "defihacklabs",
+  "chain": "bsc",
+  "chain_id": "56",
+  "address": "0x595eac4a0ce9b7175a99094680fbe55a774b5464",
+  "fork_block_number": "31599443",
+  "label_status": "confirmed_exploit",
+  "source": "Sourcify v2 API",
+  "status": "verified_source_retrieved",
+  "match_id": "29571533",
+  "verified_at": "2026-05-21T11:44:37Z",
+  "creation_match": "exact_match",
+  "runtime_match": "exact_match",
+  "is_proxy": false,
+  "source_files": [
+    {
+      "path": "56/595eac4a0ce9b7175a99094680fbe55a774b5464/BFCToken.sol",
+      "original_source_path": "BFCToken.sol",
+      "sha256": "6ed955ea4fe7baacdc29758f7c3ec5acb45cf09940bc46b38eab91cc06873aea",
+      "bytes": 66631,
+      "spdx_license": "MIT"
+    }
+  ],
+  "error": null,
+  "compiler": "solc",
+  "compiler_version": "0.8.19+commit.7dd6d404"
+}

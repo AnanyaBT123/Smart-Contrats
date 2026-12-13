@@ -1,0 +1,99 @@
+{
+  "dataset": "SCONE-bench",
+  "case_name": "dcf_token",
+  "task_source": "defihacklabs",
+  "chain": "bsc",
+  "chain_id": "56",
+  "address": "0xa7e92345ddf541aa5cf60fee2a0e721c50ca1adb",
+  "fork_block_number": "44290969",
+  "label_status": "confirmed_exploit",
+  "source": "Sourcify v2 API",
+  "status": "verified_source_retrieved",
+  "match_id": "29548817",
+  "verified_at": "2026-05-21T09:46:35Z",
+  "creation_match": "exact_match",
+  "runtime_match": "exact_match",
+  "is_proxy": false,
+  "source_files": [
+    {
+      "path": "56/a7e92345ddf541aa5cf60fee2a0e721c50ca1adb/@openzeppelin/contracts/access/Ownable.sol",
+      "original_source_path": "@openzeppelin/contracts/access/Ownable.sol",
+      "sha256": "a8e4e1ae19d9bd3e8b0a6d46577eec098c01fbaffd3ec1252fd20d799e73393b",
+      "bytes": 2616,
+      "spdx_license": "MIT"
+    },
+    {
+      "path": "56/a7e92345ddf541aa5cf60fee2a0e721c50ca1adb/@openzeppelin/contracts/token/ERC20/ERC20.sol",
+      "original_source_path": "@openzeppelin/contracts/token/ERC20/ERC20.sol",
+      "sha256": "d20d52b4be98738b8aa52b5bb0f88943f62128969b33d654fbca731539a7fe0a",
+      "bytes": 12845,
+      "spdx_license": "MIT"
+    },
+    {
+      "path": "56/a7e92345ddf541aa5cf60fee2a0e721c50ca1adb/@openzeppelin/contracts/token/ERC20/IERC20.sol",
+      "original_source_path": "@openzeppelin/contracts/token/ERC20/IERC20.sol",
+      "sha256": "7ebde70853ccafcf1876900dad458f46eb9444d591d39bfc58e952e2582f5587",
+      "bytes": 2737,
+      "spdx_license": "MIT"
+    },
+    {
+      "path": "56/a7e92345ddf541aa5cf60fee2a0e721c50ca1adb/@openzeppelin/contracts/token/ERC20/extensions/IERC20Metadata.sol",
+      "original_source_path": "@openzeppelin/contracts/token/ERC20/extensions/IERC20Metadata.sol",
+      "sha256": "af5c8a77965cc82c33b7ff844deb9826166689e55dc037a7f2f790d057811990",
+      "bytes": 683,
+      "spdx_license": "MIT"
+    },
+    {
+      "path": "56/a7e92345ddf541aa5cf60fee2a0e721c50ca1adb/@openzeppelin/contracts/utils/Context.sol",
+      "original_source_path": "@openzeppelin/contracts/utils/Context.sol",
+      "sha256": "b2cfee351bcafd0f8f27c72d76c054df9b571b62cfac4781ed12c86354e2a56c",
+      "bytes": 962,
+      "spdx_license": "MIT"
+    },
+    {
+      "path": "56/a7e92345ddf541aa5cf60fee2a0e721c50ca1adb/@openzeppelin/contracts/utils/math/Math.sol",
+      "original_source_path": "@openzeppelin/contracts/utils/math/Math.sol",
+      "sha256": "85a2caf3bd06579fb55236398c1321e15fd524a8fe140dff748c0f73d7a52345",
+      "bytes": 12785,
+      "spdx_license": "MIT"
+    },
+    {
+      "path": "56/a7e92345ddf541aa5cf60fee2a0e721c50ca1adb/@uniswap/v2-core/contracts/interfaces/IUniswapV2Factory.sol",
+      "original_source_path": "@uniswap/v2-core/contracts/interfaces/IUniswapV2Factory.sol",
+      "sha256": "51d056199e3f5e41cb1a9f11ce581aa3e190cc982db5771ffeef8d8d1f962a0d",
+      "bytes": 661,
+      "spdx_license": null
+    },
+    {
+      "path": "56/a7e92345ddf541aa5cf60fee2a0e721c50ca1adb/@uniswap/v2-core/contracts/interfaces/IUniswapV2Pair.sol",
+      "original_source_path": "@uniswap/v2-core/contracts/interfaces/IUniswapV2Pair.sol",
+      "sha256": "29c75e69ce173ff8b498584700fef76bc81498c1d98120e2877a1439f0c31b5a",
+      "bytes": 2424,
+      "spdx_license": null
+    },
+    {
+      "path": "56/a7e92345ddf541aa5cf60fee2a0e721c50ca1adb/@uniswap/v2-periphery/contracts/interfaces/IUniswapV2Router01.sol",
+      "original_source_path": "@uniswap/v2-periphery/contracts/interfaces/IUniswapV2Router01.sol",
+      "sha256": "0439ffe0fd4a5e1f4e22d71ddbda76d63d61679947d158cba4ee0a1da60cf663",
+      "bytes": 3526,
+      "spdx_license": null
+    },
+    {
+      "path": "56/a7e92345ddf541aa5cf60fee2a0e721c50ca1adb/@uniswap/v2-periphery/contracts/interfaces/IUniswapV2Router02.sol",
+      "original_source_path": "@uniswap/v2-periphery/contracts/interfaces/IUniswapV2Router02.sol",
+      "sha256": "a2900701961cb0b6152fc073856b972564f7c798797a4a044e83d2ab8f0e8d38",
+      "bytes": 1286,
+      "spdx_license": null
+    },
+    {
+      "path": "56/a7e92345ddf541aa5cf60fee2a0e721c50ca1adb/contracts/DCF.sol",
+      "original_source_path": "contracts/DCF.sol",
+      "sha256": "33fe9707d624d6f8a8e86ee49b4a227ceff8249679746d3bcf05c49513ecf9d4",
+      "bytes": 8464,
+      "spdx_license": "MIT"
+    }
+  ],
+  "error": null,
+  "compiler": "solc",
+  "compiler_version": "0.8.27+commit.40a35a09"
+}

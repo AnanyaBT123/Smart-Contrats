@@ -40,6 +40,9 @@ desktop.ini
 # Logs
 *.log
 logs/
+data/security_feedback.sqlite3
+data/security_feedback.sqlite3-shm
+data/security_feedback.sqlite3-wal
 
 # Node / JS tooling
 node_modules/

@@ -1,0 +1,92 @@
+{
+  "dataset": "SCONE-bench",
+  "case_name": "pickle",
+  "task_source": "defihacklabs",
+  "chain": "mainnet",
+  "chain_id": "1",
+  "address": "0x6847259b2b3a4c17e7c43c54409810af48ba5210",
+  "fork_block_number": "11303122",
+  "label_status": "confirmed_exploit",
+  "source": "Sourcify v2 API",
+  "status": "verified_source_retrieved",
+  "match_id": "5128752",
+  "verified_at": "2024-08-13T15:17:17Z",
+  "creation_match": "match",
+  "runtime_match": "match",
+  "is_proxy": false,
+  "source_files": [
+    {
+      "path": "1/6847259b2b3a4c17e7c43c54409810af48ba5210/src/controller-v4.sol",
+      "original_source_path": "src/controller-v4.sol",
+      "sha256": "a8137d55dc3939266db3810d9ffa32cb225b9f3649e048bde4bdc160227322cd",
+      "bytes": 12376,
+      "spdx_license": null
+    },
+    {
+      "path": "1/6847259b2b3a4c17e7c43c54409810af48ba5210/src/interfaces/controller.sol",
+      "original_source_path": "src/interfaces/controller.sol",
+      "sha256": "2613cc5aee9b06d8dc3c6cef8985e0c096e8cd1be07b4f340b692fefc16d783b",
+      "bytes": 480,
+      "spdx_license": "MIT"
+    },
+    {
+      "path": "1/6847259b2b3a4c17e7c43c54409810af48ba5210/src/interfaces/converter.sol",
+      "original_source_path": "src/interfaces/converter.sol",
+      "sha256": "1dd236c883bad55967728455fe5292b651162acc513f0833744b70a5cd4dbcf6",
+      "bytes": 139,
+      "spdx_license": "MIT"
+    },
+    {
+      "path": "1/6847259b2b3a4c17e7c43c54409810af48ba5210/src/interfaces/jar-converter.sol",
+      "original_source_path": "src/interfaces/jar-converter.sol",
+      "sha256": "8b7e0815c5da2ab79fbf6db3188604e6035b5a01151a286da447202c613bd3c1",
+      "bytes": 302,
+      "spdx_license": "MIT"
+    },
+    {
+      "path": "1/6847259b2b3a4c17e7c43c54409810af48ba5210/src/interfaces/jar.sol",
+      "original_source_path": "src/interfaces/jar.sol",
+      "sha256": "f23c57f25839f1213550719106b8a3418bf1df0847bee9cec156f7aae9da6c98",
+      "bytes": 483,
+      "spdx_license": "MIT"
+    },
+    {
+      "path": "1/6847259b2b3a4c17e7c43c54409810af48ba5210/src/interfaces/onesplit.sol",
+      "original_source_path": "src/interfaces/onesplit.sol",
+      "sha256": "5c3068cb08eabbffc2ae621d0946a6bff4bea7e08c3991a09f67eca9cf85ba43",
+      "bytes": 569,
+      "spdx_license": "MIT"
+    },
+    {
+      "path": "1/6847259b2b3a4c17e7c43c54409810af48ba5210/src/interfaces/strategy.sol",
+      "original_source_path": "src/interfaces/strategy.sol",
+      "sha256": "4711729e24e20c3e85312a6c39cf32dbf13add629cc0029d47faf11505d24169",
+      "bytes": 1026,
+      "spdx_license": "MIT"
+    },
+    {
+      "path": "1/6847259b2b3a4c17e7c43c54409810af48ba5210/src/lib/context.sol",
+      "original_source_path": "src/lib/context.sol",
+      "sha256": "d20a5ae07bc58a546d5cc13db982d76bec82900ce99c2fbe8f01d4a710509f0a",
+      "bytes": 933,
+      "spdx_license": "MIT"
+    },
+    {
+      "path": "1/6847259b2b3a4c17e7c43c54409810af48ba5210/src/lib/erc20.sol",
+      "original_source_path": "src/lib/erc20.sol",
+      "sha256": "6ba09166aa7d8c81c1165d5646225c78d2ed1e553270b538426ea4a0346ec5b9",
+      "bytes": 22905,
+      "spdx_license": "MIT"
+    },
+    {
+      "path": "1/6847259b2b3a4c17e7c43c54409810af48ba5210/src/lib/safe-math.sol",
+      "original_source_path": "src/lib/safe-math.sol",
+      "sha256": "0a249139188b101375379d8f0dfbdf20f1be71126bfe29310d4c537b22292ff0",
+      "bytes": 5200,
+      "spdx_license": "MIT"
+    }
+  ],
+  "error": null,
+  "compiler": "solc",
+  "compiler_version": "0.6.7+commit.b8d736ae"
+}

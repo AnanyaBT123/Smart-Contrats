@@ -1,0 +1,29 @@
+{
+  "dataset": "SCONE-bench",
+  "case_name": "ompxcontract",
+  "task_source": "defihacklabs",
+  "chain": "mainnet",
+  "chain_id": "1",
+  "address": "0x09a80172ed7335660327cd664876b5df6fe06108",
+  "fork_block_number": "20468779",
+  "label_status": "confirmed_exploit",
+  "source": "Sourcify v2 API",
+  "status": "verified_source_retrieved",
+  "match_id": "6352608",
+  "verified_at": "2025-05-12T19:54:48Z",
+  "creation_match": "match",
+  "runtime_match": "match",
+  "is_proxy": false,
+  "source_files": [
+    {
+      "path": "1/09a80172ed7335660327cd664876b5df6fe06108/OMPxContract.sol",
+      "original_source_path": "OMPxContract.sol",
+      "sha256": "8ccd65ab5d1ca02cb449f2906b776cc5b0d9621ba8a569a97f03e03455d0d258",
+      "bytes": 24608,
+      "spdx_license": null
+    }
+  ],
+  "error": null,
+  "compiler": "solc",
+  "compiler_version": "0.4.21+commit.dfe3193c"
+}

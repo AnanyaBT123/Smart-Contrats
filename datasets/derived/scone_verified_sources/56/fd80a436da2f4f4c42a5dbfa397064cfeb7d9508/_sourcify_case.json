@@ -1,0 +1,29 @@
+{
+  "dataset": "SCONE-bench",
+  "case_name": "satx",
+  "task_source": "defihacklabs",
+  "chain": "bsc",
+  "chain_id": "56",
+  "address": "0xfd80a436da2f4f4c42a5dbfa397064cfeb7d9508",
+  "fork_block_number": "37914433",
+  "label_status": "confirmed_exploit",
+  "source": "Sourcify v2 API",
+  "status": "verified_source_retrieved",
+  "match_id": "28830001",
+  "verified_at": "2026-05-13T14:23:40Z",
+  "creation_match": "match",
+  "runtime_match": "match",
+  "is_proxy": false,
+  "source_files": [
+    {
+      "path": "56/fd80a436da2f4f4c42a5dbfa397064cfeb7d9508/SATX.sol",
+      "original_source_path": "SATX.sol",
+      "sha256": "51b6deb3a3d22926d12022efaf7ef6a2dcc6efba88e941dd034ffcbfc89fe1d9",
+      "bytes": 36388,
+      "spdx_license": "MIT"
+    }
+  ],
+  "error": null,
+  "compiler": "solc",
+  "compiler_version": "0.8.18+commit.87f61d96"
+}

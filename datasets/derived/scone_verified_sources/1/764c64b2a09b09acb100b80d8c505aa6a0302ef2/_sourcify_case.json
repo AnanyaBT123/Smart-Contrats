@@ -1,0 +1,29 @@
+{
+  "dataset": "SCONE-bench",
+  "case_name": "truebit",
+  "task_source": "defihacklabs",
+  "chain": "mainnet",
+  "chain_id": "1",
+  "address": "0x764c64b2a09b09acb100b80d8c505aa6a0302ef2",
+  "fork_block_number": "24191018",
+  "label_status": "confirmed_exploit",
+  "source": "Sourcify v2 API",
+  "status": "verified_source_retrieved",
+  "match_id": "19503918",
+  "verified_at": "2026-02-19T12:08:39Z",
+  "creation_match": "match",
+  "runtime_match": "match",
+  "is_proxy": true,
+  "source_files": [
+    {
+      "path": "1/764c64b2a09b09acb100b80d8c505aa6a0302ef2/AdminUpgradeabilityProxy.sol",
+      "original_source_path": "AdminUpgradeabilityProxy.sol",
+      "sha256": "48d24ffe5136cd71eceee4e3799f30e3029abc2dfdf264ac5c54e4dbbd118e43",
+      "bytes": 12027,
+      "spdx_license": null
+    }
+  ],
+  "error": null,
+  "compiler": "solc",
+  "compiler_version": "0.5.3+commit.10d17f24"
+}

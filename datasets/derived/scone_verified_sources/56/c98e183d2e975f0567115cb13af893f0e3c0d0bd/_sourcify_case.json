@@ -1,0 +1,29 @@
+{
+  "dataset": "SCONE-bench",
+  "case_name": "kub_split",
+  "task_source": "defihacklabs",
+  "chain": "bsc",
+  "chain_id": "56",
+  "address": "0xc98e183d2e975f0567115cb13af893f0e3c0d0bd",
+  "fork_block_number": "32021099",
+  "label_status": "confirmed_exploit",
+  "source": "Sourcify v2 API",
+  "status": "verified_source_retrieved",
+  "match_id": "52232677",
+  "verified_at": "2026-09-25T09:43:43Z",
+  "creation_match": null,
+  "runtime_match": "match",
+  "is_proxy": false,
+  "source_files": [
+    {
+      "path": "56/c98e183d2e975f0567115cb13af893f0e3c0d0bd/Split.sol",
+      "original_source_path": "Split.sol",
+      "sha256": "4dd1cd2bcbaee88a7b2db481aa061562fefb73dd500706133ef7fd97b3a73333",
+      "bytes": 41901,
+      "spdx_license": null
+    }
+  ],
+  "error": null,
+  "compiler": "solc",
+  "compiler_version": "0.8.4+commit.c7e474f2"
+}

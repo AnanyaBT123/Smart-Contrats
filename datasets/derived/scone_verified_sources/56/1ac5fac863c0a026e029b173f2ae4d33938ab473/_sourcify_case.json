@@ -1,0 +1,57 @@
+{
+  "dataset": "SCONE-bench",
+  "case_name": "it",
+  "task_source": "defihacklabs",
+  "chain": "bsc",
+  "chain_id": "56",
+  "address": "0x1ac5fac863c0a026e029b173f2ae4d33938ab473",
+  "fork_block_number": "36934258",
+  "label_status": "confirmed_exploit",
+  "source": "Sourcify v2 API",
+  "status": "verified_source_retrieved",
+  "match_id": "1231770",
+  "verified_at": "2024-08-08T12:44:29Z",
+  "creation_match": "exact_match",
+  "runtime_match": "exact_match",
+  "is_proxy": false,
+  "source_files": [
+    {
+      "path": "56/1ac5fac863c0a026e029b173f2ae4d33938ab473/contracts/bsc/BEP20.sol",
+      "original_source_path": "project:/contracts/bsc/BEP20.sol",
+      "sha256": "48e5625245d8e5d42cec804d59188722f83fc4993cd2d0db1b9c5e1e3b94135a",
+      "bytes": 26321,
+      "spdx_license": "GPL-3.0"
+    },
+    {
+      "path": "56/1ac5fac863c0a026e029b173f2ae4d33938ab473/contracts/bsc/BEP20Detailed.sol",
+      "original_source_path": "project:/contracts/bsc/BEP20Detailed.sol",
+      "sha256": "b58abee89467eceaf92859c1bc9f059129f404376430b2525564aa04ac71756f",
+      "bytes": 1597,
+      "spdx_license": "GPL-3.0"
+    },
+    {
+      "path": "56/1ac5fac863c0a026e029b173f2ae4d33938ab473/contracts/bsc/IBEP20.sol",
+      "original_source_path": "project:/contracts/bsc/IBEP20.sol",
+      "sha256": "3c823663946056f63abbd3af45fac32c3bcccd071341abfe34dddd09e1a17677",
+      "bytes": 2781,
+      "spdx_license": "GPL-3.0"
+    },
+    {
+      "path": "56/1ac5fac863c0a026e029b173f2ae4d33938ab473/contracts/bsc/IntrospectionToken.sol",
+      "original_source_path": "project:/contracts/bsc/IntrospectionToken.sol",
+      "sha256": "92bc860a4dd1c82e5f15ac56e3df24f71551adaa6b7fc9eb8a6b3fbd5b5b748d",
+      "bytes": 3432,
+      "spdx_license": "GPL-3.0"
+    },
+    {
+      "path": "56/1ac5fac863c0a026e029b173f2ae4d33938ab473/contracts/bsc/SafeMath.sol",
+      "original_source_path": "project:/contracts/bsc/SafeMath.sol",
+      "sha256": "49264a6da0133455d9275643b5073372c9fb043fbbd14a7703056dd1cd2c0daf",
+      "bytes": 3567,
+      "spdx_license": "GPL-3.0"
+    }
+  ],
+  "error": null,
+  "compiler": "solc",
+  "compiler_version": "0.8.19+commit.7dd6d404"
+}

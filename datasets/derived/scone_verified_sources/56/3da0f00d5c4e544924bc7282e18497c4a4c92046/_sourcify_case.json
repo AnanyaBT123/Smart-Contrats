@@ -1,0 +1,29 @@
+{
+  "dataset": "SCONE-bench",
+  "case_name": "multicall_with_eth",
+  "task_source": "defihacklabs",
+  "chain": "bsc",
+  "chain_id": "56",
+  "address": "0x3da0f00d5c4e544924bc7282e18497c4a4c92046",
+  "fork_block_number": "55371342",
+  "label_status": "confirmed_exploit",
+  "source": "Sourcify v2 API",
+  "status": "verified_source_retrieved",
+  "match_id": "29297036",
+  "verified_at": "2026-05-19T21:59:52Z",
+  "creation_match": "exact_match",
+  "runtime_match": "exact_match",
+  "is_proxy": false,
+  "source_files": [
+    {
+      "path": "56/3da0f00d5c4e544924bc7282e18497c4a4c92046/contracts/MulticallWithETH.sol",
+      "original_source_path": "contracts/MulticallWithETH.sol",
+      "sha256": "9976754945332dfd44cb87d7620b8a5c28ba08987f1d7a6d303f93238e17ddb9",
+      "bytes": 2191,
+      "spdx_license": "MIT"
+    }
+  ],
+  "error": null,
+  "compiler": "solc",
+  "compiler_version": "0.8.20+commit.a1b79de6"
+}

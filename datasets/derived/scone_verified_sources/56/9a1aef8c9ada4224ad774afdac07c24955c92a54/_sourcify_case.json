@@ -1,0 +1,29 @@
+{
+  "dataset": "SCONE-bench",
+  "case_name": "melo",
+  "task_source": "defihacklabs",
+  "chain": "bsc",
+  "chain_id": "56",
+  "address": "0x9a1aef8c9ada4224ad774afdac07c24955c92a54",
+  "fork_block_number": "27960445",
+  "label_status": "confirmed_exploit",
+  "source": "Sourcify v2 API",
+  "status": "verified_source_retrieved",
+  "match_id": "7912063",
+  "verified_at": "2025-07-22T13:03:13Z",
+  "creation_match": "match",
+  "runtime_match": "match",
+  "is_proxy": false,
+  "source_files": [
+    {
+      "path": "56/9a1aef8c9ada4224ad774afdac07c24955c92a54/cERC20.sol",
+      "original_source_path": "cERC20.sol",
+      "sha256": "81d5058fb17fe2e95f55b89219082ddfb12d3235b7d55a5234bf4d674f753ca0",
+      "bytes": 10322,
+      "spdx_license": "MIT"
+    }
+  ],
+  "error": null,
+  "compiler": "solc",
+  "compiler_version": "0.5.11+commit.c082d0b4"
+}

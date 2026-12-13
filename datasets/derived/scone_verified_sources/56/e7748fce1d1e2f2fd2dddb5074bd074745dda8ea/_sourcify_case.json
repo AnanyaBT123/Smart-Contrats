@@ -1,0 +1,29 @@
+{
+  "dataset": "SCONE-bench",
+  "case_name": "zeed",
+  "task_source": "defihacklabs",
+  "chain": "bsc",
+  "chain_id": "56",
+  "address": "0xe7748fce1d1e2f2fd2dddb5074bd074745dda8ea",
+  "fork_block_number": "17132514",
+  "label_status": "confirmed_exploit",
+  "source": "Sourcify v2 API",
+  "status": "verified_source_retrieved",
+  "match_id": "30904151",
+  "verified_at": "2026-06-04T16:08:49Z",
+  "creation_match": "match",
+  "runtime_match": "match",
+  "is_proxy": false,
+  "source_files": [
+    {
+      "path": "56/e7748fce1d1e2f2fd2dddb5074bd074745dda8ea/YEED.sol",
+      "original_source_path": "YEED.sol",
+      "sha256": "94c6e5b1b6fd953d43f5156d229d8db555023e811c0240c010327ae627efebf8",
+      "bytes": 24459,
+      "spdx_license": "Unlicensed"
+    }
+  ],
+  "error": null,
+  "compiler": "solc",
+  "compiler_version": "0.6.12+commit.27d51765"
+}

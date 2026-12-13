@@ -1,0 +1,57 @@
+{
+  "dataset": "SCONE-bench",
+  "case_name": "usdtstakingcontract28",
+  "task_source": "defihacklabs",
+  "chain": "mainnet",
+  "chain_id": "1",
+  "address": "0x800cfd4a2ba8ce93ea2cc814fce26c3635169017",
+  "fork_block_number": "17696562",
+  "label_status": "confirmed_exploit",
+  "source": "Sourcify v2 API",
+  "status": "verified_source_retrieved",
+  "match_id": "1366402",
+  "verified_at": "2024-08-08T13:00:47Z",
+  "creation_match": "match",
+  "runtime_match": "match",
+  "is_proxy": false,
+  "source_files": [
+    {
+      "path": "1/800cfd4a2ba8ce93ea2cc814fce26c3635169017/Address.sol",
+      "original_source_path": "Address.sol",
+      "sha256": "11ad5e3e21434e00c4ceba1f5a977b7a68bdd7d16b849276ce4ff4495129eec7",
+      "bytes": 7819,
+      "spdx_license": "MIT"
+    },
+    {
+      "path": "1/800cfd4a2ba8ce93ea2cc814fce26c3635169017/BUSD staking.sol",
+      "original_source_path": "BUSD staking.sol",
+      "sha256": "b5e3696f1e5588efb6c6663e3cdfb5a08278f3a505f06964191de533de4cbf0c",
+      "bytes": 8088,
+      "spdx_license": "MIT"
+    },
+    {
+      "path": "1/800cfd4a2ba8ce93ea2cc814fce26c3635169017/IERC20.sol",
+      "original_source_path": "IERC20.sol",
+      "sha256": "0573c2961569aa4906845d0cd428b5b7394956170054ceeaa8f8af96cd44875c",
+      "bytes": 2704,
+      "spdx_license": "MIT"
+    },
+    {
+      "path": "1/800cfd4a2ba8ce93ea2cc814fce26c3635169017/SafeERC20.sol",
+      "original_source_path": "SafeERC20.sol",
+      "sha256": "ddbe4001b02341ae9b084681a6819482712a253d956af5ae3717443f9ab1ab75",
+      "bytes": 3705,
+      "spdx_license": "MIT"
+    },
+    {
+      "path": "1/800cfd4a2ba8ce93ea2cc814fce26c3635169017/SafeMath.sol",
+      "original_source_path": "SafeMath.sol",
+      "sha256": "4a04d0a20a19e3ef1dcabae9cad9ba006430a4e7eec4d9b519db87999722c98a",
+      "bytes": 7225,
+      "spdx_license": "MIT"
+    }
+  ],
+  "error": null,
+  "compiler": "solc",
+  "compiler_version": "0.7.6+commit.7338295f"
+}

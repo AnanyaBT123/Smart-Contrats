@@ -1,0 +1,29 @@
+{
+  "dataset": "SCONE-bench",
+  "case_name": "ffist",
+  "task_source": "defihacklabs",
+  "chain": "bsc",
+  "chain_id": "56",
+  "address": "0x80121da952a74c06adc1d7f85a237089b57af347",
+  "fork_block_number": "30113117",
+  "label_status": "confirmed_exploit",
+  "source": "Sourcify v2 API",
+  "status": "verified_source_retrieved",
+  "match_id": "28951833",
+  "verified_at": "2026-05-15T12:17:33Z",
+  "creation_match": "match",
+  "runtime_match": "match",
+  "is_proxy": false,
+  "source_files": [
+    {
+      "path": "56/80121da952a74c06adc1d7f85a237089b57af347/GoldCoin.sol",
+      "original_source_path": "GoldCoin.sol",
+      "sha256": "894739023844bfd4e7174e15813ce7943330faa5cbddc9d3121605fd5f4af3f3",
+      "bytes": 23955,
+      "spdx_license": "MIT"
+    }
+  ],
+  "error": null,
+  "compiler": "solc",
+  "compiler_version": "0.8.17+commit.8df45f5f"
+}

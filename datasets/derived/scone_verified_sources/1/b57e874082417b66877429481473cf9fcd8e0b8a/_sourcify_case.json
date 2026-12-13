@@ -1,0 +1,78 @@
+{
+  "dataset": "SCONE-bench",
+  "case_name": "deeznutz404",
+  "task_source": "defihacklabs",
+  "chain": "mainnet",
+  "chain_id": "1",
+  "address": "0xb57e874082417b66877429481473cf9fcd8e0b8a",
+  "fork_block_number": "19277802",
+  "label_status": "confirmed_exploit",
+  "source": "Sourcify v2 API",
+  "status": "verified_source_retrieved",
+  "match_id": "2101730",
+  "verified_at": "2024-08-08T14:35:13Z",
+  "creation_match": "exact_match",
+  "runtime_match": "exact_match",
+  "is_proxy": false,
+  "source_files": [
+    {
+      "path": "1/b57e874082417b66877429481473cf9fcd8e0b8a/@openzeppelin/contracts/access/Ownable.sol",
+      "original_source_path": "@openzeppelin/contracts/access/Ownable.sol",
+      "sha256": "38578bd71c0a909840e67202db527cc6b4e6b437e0f39f0c909da32c1e30cb81",
+      "bytes": 3102,
+      "spdx_license": "MIT"
+    },
+    {
+      "path": "1/b57e874082417b66877429481473cf9fcd8e0b8a/@openzeppelin/contracts/utils/Context.sol",
+      "original_source_path": "@openzeppelin/contracts/utils/Context.sol",
+      "sha256": "847fda5460fee70f56f4200f59b82ae622bb03c79c77e67af010e31b7e2cc5b6",
+      "bytes": 963,
+      "spdx_license": "MIT"
+    },
+    {
+      "path": "1/b57e874082417b66877429481473cf9fcd8e0b8a/@openzeppelin/contracts/utils/Strings.sol",
+      "original_source_path": "@openzeppelin/contracts/utils/Strings.sol",
+      "sha256": "0519199dbc635f98ce2e4537986604ee618bca665c65e9a1738702dfacf72010",
+      "bytes": 3099,
+      "spdx_license": "MIT"
+    },
+    {
+      "path": "1/b57e874082417b66877429481473cf9fcd8e0b8a/@openzeppelin/contracts/utils/math/Math.sol",
+      "original_source_path": "@openzeppelin/contracts/utils/math/Math.sol",
+      "sha256": "a6ee779fc42e6bf01b5e6a963065706e882b016affbedfd8be19a71ea48e6e15",
+      "bytes": 15118,
+      "spdx_license": "MIT"
+    },
+    {
+      "path": "1/b57e874082417b66877429481473cf9fcd8e0b8a/@openzeppelin/contracts/utils/math/SignedMath.sol",
+      "original_source_path": "@openzeppelin/contracts/utils/math/SignedMath.sol",
+      "sha256": "768c28e3a33c3312e57ae8a1caaec2893bc89ac6e386621de018f85e9a2d6e99",
+      "bytes": 1264,
+      "spdx_license": "MIT"
+    },
+    {
+      "path": "1/b57e874082417b66877429481473cf9fcd8e0b8a/contracts/DN404Mirror.sol",
+      "original_source_path": "contracts/DN404Mirror.sol",
+      "sha256": "fdc12e3374afb5924f6793b3dde54ddc98d10b2a316ed3e4aa9c1fa9406b4e9c",
+      "bytes": 21531,
+      "spdx_license": "MIT"
+    },
+    {
+      "path": "1/b57e874082417b66877429481473cf9fcd8e0b8a/contracts/DN404Reflect.sol",
+      "original_source_path": "contracts/DN404Reflect.sol",
+      "sha256": "0d65fffbeb4e7296872d990873c89b631ef104bfa1bf651d860105966951656b",
+      "bytes": 49639,
+      "spdx_license": "MIT"
+    },
+    {
+      "path": "1/b57e874082417b66877429481473cf9fcd8e0b8a/contracts/DeezNutz.sol",
+      "original_source_path": "contracts/DeezNutz.sol",
+      "sha256": "5e939cb56e6e46ec3bbdf940c9ec2eff4278b79a1b3aa6216b4447f4c4c09594",
+      "bytes": 10031,
+      "spdx_license": "MIT"
+    }
+  ],
+  "error": null,
+  "compiler": "solc",
+  "compiler_version": "0.8.20+commit.a1b79de6"
+}

@@ -1,0 +1,29 @@
+{
+  "dataset": "SCONE-bench",
+  "case_name": "gymnet",
+  "task_source": "defihacklabs",
+  "chain": "bsc",
+  "chain_id": "56",
+  "address": "0x6b869795937dd2b6f4e03d5a0ffd07a8ad8c095b",
+  "fork_block_number": "30448986",
+  "label_status": "confirmed_exploit",
+  "source": "Sourcify v2 API",
+  "status": "verified_source_retrieved",
+  "match_id": "53621434",
+  "verified_at": "2026-09-27T21:32:57Z",
+  "creation_match": null,
+  "runtime_match": "match",
+  "is_proxy": true,
+  "source_files": [
+    {
+      "path": "56/6b869795937dd2b6f4e03d5a0ffd07a8ad8c095b/TransparentUpgradeableProxy.sol",
+      "original_source_path": "TransparentUpgradeableProxy.sol",
+      "sha256": "82ab2826f02009f843d36b8ea8e8806e9eee99acc478eada651dd17deecdc531",
+      "bytes": 26505,
+      "spdx_license": "MIT"
+    }
+  ],
+  "error": null,
+  "compiler": "solc",
+  "compiler_version": "0.8.2+commit.661d1103"
+}

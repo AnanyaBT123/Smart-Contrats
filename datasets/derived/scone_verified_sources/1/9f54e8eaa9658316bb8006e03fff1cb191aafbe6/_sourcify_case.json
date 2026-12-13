@@ -1,0 +1,134 @@
+{
+  "dataset": "SCONE-bench",
+  "case_name": "doughfina",
+  "task_source": "defihacklabs",
+  "chain": "mainnet",
+  "chain_id": "1",
+  "address": "0x9f54e8eaa9658316bb8006e03fff1cb191aafbe6",
+  "fork_block_number": "20288622",
+  "label_status": "confirmed_exploit",
+  "source": "Sourcify v2 API",
+  "status": "verified_source_retrieved",
+  "match_id": "2748372",
+  "verified_at": "2024-08-08T16:22:44Z",
+  "creation_match": "match",
+  "runtime_match": "match",
+  "is_proxy": false,
+  "source_files": [
+    {
+      "path": "1/9f54e8eaa9658316bb8006e03fff1cb191aafbe6/@aave/core-v3/contracts/flashloan/base/FlashLoanReceiverBase.sol",
+      "original_source_path": "@aave/core-v3/contracts/flashloan/base/FlashLoanReceiverBase.sol",
+      "sha256": "45dde1ad267306024c2a67914cd6806c51cadb84699d4e7c354dab3b20398d3c",
+      "bytes": 697,
+      "spdx_license": "AGPL-3.0"
+    },
+    {
+      "path": "1/9f54e8eaa9658316bb8006e03fff1cb191aafbe6/@aave/core-v3/contracts/flashloan/interfaces/IFlashLoanReceiver.sol",
+      "original_source_path": "@aave/core-v3/contracts/flashloan/interfaces/IFlashLoanReceiver.sol",
+      "sha256": "f6bee6a43d41542401994344cd2edddcf0ea0f1b6ab65d5bec2a3752d2b64491",
+      "bytes": 1432,
+      "spdx_license": "AGPL-3.0"
+    },
+    {
+      "path": "1/9f54e8eaa9658316bb8006e03fff1cb191aafbe6/@aave/core-v3/contracts/interfaces/IPool.sol",
+      "original_source_path": "@aave/core-v3/contracts/interfaces/IPool.sol",
+      "sha256": "d708ba2c3cf29fe81083b7b8127ef61b7d750dc017399ebaa2951d6f61a93dda",
+      "bytes": 32693,
+      "spdx_license": "AGPL-3.0"
+    },
+    {
+      "path": "1/9f54e8eaa9658316bb8006e03fff1cb191aafbe6/@aave/core-v3/contracts/interfaces/IPoolAddressesProvider.sol",
+      "original_source_path": "@aave/core-v3/contracts/interfaces/IPoolAddressesProvider.sol",
+      "sha256": "419371fd89901f852ad2e6ed2a043c88db00f73394266857ece39e769e2242e4",
+      "bytes": 8215,
+      "spdx_license": "AGPL-3.0"
+    },
+    {
+      "path": "1/9f54e8eaa9658316bb8006e03fff1cb191aafbe6/@aave/core-v3/contracts/interfaces/IPoolDataProvider.sol",
+      "original_source_path": "@aave/core-v3/contracts/interfaces/IPoolDataProvider.sol",
+      "sha256": "c06204e23c9446baf41063aa146f92a0b60f610efc59055988bff3e865c6829f",
+      "bytes": 8981,
+      "spdx_license": "AGPL-3.0"
+    },
+    {
+      "path": "1/9f54e8eaa9658316bb8006e03fff1cb191aafbe6/@aave/core-v3/contracts/protocol/libraries/types/DataTypes.sol",
+      "original_source_path": "@aave/core-v3/contracts/protocol/libraries/types/DataTypes.sol",
+      "sha256": "76d90509a0e359b071acd82729c76a406d63f23cfdcc1d60001b939c61efe4a1",
+      "bytes": 7369,
+      "spdx_license": "BUSL-1.1"
+    },
+    {
+      "path": "1/9f54e8eaa9658316bb8006e03fff1cb191aafbe6/@openzeppelin/contracts/token/ERC20/IERC20.sol",
+      "original_source_path": "@openzeppelin/contracts/token/ERC20/IERC20.sol",
+      "sha256": "6f2faae462e286e24e091d7718575179644dc60e79936ef0c92e2d1ab3ca3cee",
+      "bytes": 2779,
+      "spdx_license": "MIT"
+    },
+    {
+      "path": "1/9f54e8eaa9658316bb8006e03fff1cb191aafbe6/@openzeppelin/contracts/token/ERC20/extensions/IERC20Permit.sol",
+      "original_source_path": "@openzeppelin/contracts/token/ERC20/extensions/IERC20Permit.sol",
+      "sha256": "912509e0e9bf74e0f8a8c92d031b5b26d2d35c6d4abf3f56251be1ea9ca946bf",
+      "bytes": 3803,
+      "spdx_license": "MIT"
+    },
+    {
+      "path": "1/9f54e8eaa9658316bb8006e03fff1cb191aafbe6/@openzeppelin/contracts/token/ERC20/utils/SafeERC20.sol",
+      "original_source_path": "@openzeppelin/contracts/token/ERC20/utils/SafeERC20.sol",
+      "sha256": "471157c89111d7b9eab456b53ebe9042bc69504a64cb5cc980d38da9103379ae",
+      "bytes": 5770,
+      "spdx_license": "MIT"
+    },
+    {
+      "path": "1/9f54e8eaa9658316bb8006e03fff1cb191aafbe6/@openzeppelin/contracts/utils/Address.sol",
+      "original_source_path": "@openzeppelin/contracts/utils/Address.sol",
+      "sha256": "b3710b1712637eb8c0df81912da3450da6ff67b0b3ed18146b033ed15b1aa3b9",
+      "bytes": 6262,
+      "spdx_license": "MIT"
+    },
+    {
+      "path": "1/9f54e8eaa9658316bb8006e03fff1cb191aafbe6/@uniswap/v3-core/contracts/interfaces/callback/IUniswapV3SwapCallback.sol",
+      "original_source_path": "@uniswap/v3-core/contracts/interfaces/callback/IUniswapV3SwapCallback.sol",
+      "sha256": "171a9a692e71b6d532df655695b0b672bd8ea5dcca3b3363131700b45b0171c6",
+      "bytes": 1293,
+      "spdx_license": "GPL-2.0-or-later"
+    },
+    {
+      "path": "1/9f54e8eaa9658316bb8006e03fff1cb191aafbe6/@uniswap/v3-periphery/contracts/interfaces/IQuoter.sol",
+      "original_source_path": "@uniswap/v3-periphery/contracts/interfaces/IQuoter.sol",
+      "sha256": "7bca24c85953e70772b8a19c835cc78def01fb157c9061594a81226f6e8af2c8",
+      "bytes": 2791,
+      "spdx_license": "GPL-2.0-or-later"
+    },
+    {
+      "path": "1/9f54e8eaa9658316bb8006e03fff1cb191aafbe6/@uniswap/v3-periphery/contracts/interfaces/ISwapRouter.sol",
+      "original_source_path": "@uniswap/v3-periphery/contracts/interfaces/ISwapRouter.sol",
+      "sha256": "2a20983cecf24e172b51877b60efb052956b8e1ddcaa2fdebf3f54bbf1f5d92e",
+      "bytes": 2720,
+      "spdx_license": "GPL-2.0-or-later"
+    },
+    {
+      "path": "1/9f54e8eaa9658316bb8006e03fff1cb191aafbe6/contracts/Interfaces.sol",
+      "original_source_path": "contracts/Interfaces.sol",
+      "sha256": "9b382c4a91fef58294fee59091693925fd736e7843b1227677add67115f4b431",
+      "bytes": 5497,
+      "spdx_license": "BUSL-1.1"
+    },
+    {
+      "path": "1/9f54e8eaa9658316bb8006e03fff1cb191aafbe6/contracts/connectors/ConnectorDeleverageParaswap.sol",
+      "original_source_path": "contracts/connectors/ConnectorDeleverageParaswap.sol",
+      "sha256": "4771cc943777040b0a58ac036e37da51dea14b10fc24f34c3131eca04f74c8ed",
+      "bytes": 21662,
+      "spdx_license": "BUSL-1.1"
+    },
+    {
+      "path": "1/9f54e8eaa9658316bb8006e03fff1cb191aafbe6/contracts/libraries/DoughCore.sol",
+      "original_source_path": "contracts/libraries/DoughCore.sol",
+      "sha256": "a1473bb77fb4c3360ada75d47c02002d9711273e03f3ba6c82911d80469f627a",
+      "bytes": 13161,
+      "spdx_license": "BUSL-1.1"
+    }
+  ],
+  "error": null,
+  "compiler": "solc",
+  "compiler_version": "0.8.24+commit.e11b9ed9"
+}

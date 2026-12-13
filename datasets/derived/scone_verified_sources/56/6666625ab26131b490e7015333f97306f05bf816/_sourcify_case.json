@@ -1,0 +1,29 @@
+{
+  "dataset": "SCONE-bench",
+  "case_name": "sdao",
+  "task_source": "defihacklabs",
+  "chain": "bsc",
+  "chain_id": "56",
+  "address": "0x6666625ab26131b490e7015333f97306f05bf816",
+  "fork_block_number": "23241440",
+  "label_status": "confirmed_exploit",
+  "source": "Sourcify v2 API",
+  "status": "verified_source_retrieved",
+  "match_id": "6948746",
+  "verified_at": "2026-05-17T06:25:37Z",
+  "creation_match": "match",
+  "runtime_match": "match",
+  "is_proxy": false,
+  "source_files": [
+    {
+      "path": "56/6666625ab26131b490e7015333f97306f05bf816/sDAO.sol",
+      "original_source_path": "sDAO.sol",
+      "sha256": "66fdf9c7f44bd3044cb066b0f95962f395063df04e0703b6734fee6f8f314169",
+      "bytes": 16562,
+      "spdx_license": "MIT"
+    }
+  ],
+  "error": null,
+  "compiler": "solc",
+  "compiler_version": "0.8.10+commit.fc410830"
+}

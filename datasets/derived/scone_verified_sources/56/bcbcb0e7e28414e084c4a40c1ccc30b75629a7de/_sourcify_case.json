@@ -1,0 +1,29 @@
+{
+  "dataset": "SCONE-bench",
+  "case_name": "gfa",
+  "task_source": "defihacklabs",
+  "chain": "bsc",
+  "chain_id": "56",
+  "address": "0xbcbcb0e7e28414e084c4a40c1ccc30b75629a7de",
+  "fork_block_number": "37857763",
+  "label_status": "confirmed_exploit",
+  "source": "Sourcify v2 API",
+  "status": "verified_source_retrieved",
+  "match_id": "29978893",
+  "verified_at": "2026-05-26T18:03:19Z",
+  "creation_match": null,
+  "runtime_match": "match",
+  "is_proxy": false,
+  "source_files": [
+    {
+      "path": "56/bcbcb0e7e28414e084c4a40c1ccc30b75629a7de/contracts/Reward.sol",
+      "original_source_path": "contracts/Reward.sol",
+      "sha256": "8107a09e76b7e9fb64ec973c0be688c97aee6eef1f4215cb0d37f738f1c9ae16",
+      "bytes": 7012,
+      "spdx_license": "MIT"
+    }
+  ],
+  "error": null,
+  "compiler": "solc",
+  "compiler_version": "0.8.18+commit.87f61d96"
+}

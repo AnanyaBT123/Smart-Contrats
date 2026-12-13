@@ -1,0 +1,106 @@
+{
+  "dataset": "SCONE-bench",
+  "case_name": "ufdao",
+  "task_source": "defihacklabs",
+  "chain": "bsc",
+  "chain_id": "56",
+  "address": "0xf887a2dac0dd432997c970bce597a94ead4a8c25",
+  "fork_block_number": "24705058",
+  "label_status": "confirmed_exploit",
+  "source": "Sourcify v2 API",
+  "status": "verified_source_retrieved",
+  "match_id": "30867839",
+  "verified_at": "2026-06-04T13:30:21Z",
+  "creation_match": "exact_match",
+  "runtime_match": "exact_match",
+  "is_proxy": false,
+  "source_files": [
+    {
+      "path": "56/f887a2dac0dd432997c970bce597a94ead4a8c25/@openzeppelin/contracts/security/ReentrancyGuard.sol",
+      "original_source_path": "@openzeppelin/contracts/security/ReentrancyGuard.sol",
+      "sha256": "399ae351c4edaac918ed1e966953c3f45fc78b062140122c3a57e96b4ffff8e7",
+      "bytes": 2594,
+      "spdx_license": "MIT"
+    },
+    {
+      "path": "56/f887a2dac0dd432997c970bce597a94ead4a8c25/@openzeppelin/contracts/token/ERC20/ERC20.sol",
+      "original_source_path": "@openzeppelin/contracts/token/ERC20/ERC20.sol",
+      "sha256": "045a7904337eca879d18f485d26ffa40fab899dd516cadee49358d1e55bd296f",
+      "bytes": 11738,
+      "spdx_license": "MIT"
+    },
+    {
+      "path": "56/f887a2dac0dd432997c970bce597a94ead4a8c25/@openzeppelin/contracts/token/ERC20/IERC20.sol",
+      "original_source_path": "@openzeppelin/contracts/token/ERC20/IERC20.sol",
+      "sha256": "b2565dec975f684ef0edfa505e212d0d0b602e1311afab782ea06ea8d3f49bb6",
+      "bytes": 2726,
+      "spdx_license": "MIT"
+    },
+    {
+      "path": "56/f887a2dac0dd432997c970bce597a94ead4a8c25/@openzeppelin/contracts/token/ERC20/extensions/IERC20Metadata.sol",
+      "original_source_path": "@openzeppelin/contracts/token/ERC20/extensions/IERC20Metadata.sol",
+      "sha256": "4e2ce556a0419415ec3b01a0fa0322c20d6d53de5a05728c068e90d5684486c1",
+      "bytes": 606,
+      "spdx_license": "MIT"
+    },
+    {
+      "path": "56/f887a2dac0dd432997c970bce597a94ead4a8c25/@openzeppelin/contracts/token/ERC20/extensions/draft-ERC20Permit.sol",
+      "original_source_path": "@openzeppelin/contracts/token/ERC20/extensions/draft-ERC20Permit.sol",
+      "sha256": "4caeef3716ac6c9bed65567dbc61169bc9740824e8791bfced2775dfd5a4f06b",
+      "bytes": 2876,
+      "spdx_license": "MIT"
+    },
+    {
+      "path": "56/f887a2dac0dd432997c970bce597a94ead4a8c25/@openzeppelin/contracts/token/ERC20/extensions/draft-IERC20Permit.sol",
+      "original_source_path": "@openzeppelin/contracts/token/ERC20/extensions/draft-IERC20Permit.sol",
+      "sha256": "0d1854245c9e46c351d403ccc3e5979582e8451a3c729dee7d0c0cddf3166cd8",
+      "bytes": 2171,
+      "spdx_license": "MIT"
+    },
+    {
+      "path": "56/f887a2dac0dd432997c970bce597a94ead4a8c25/@openzeppelin/contracts/utils/Context.sol",
+      "original_source_path": "@openzeppelin/contracts/utils/Context.sol",
+      "sha256": "810e94131350fcdbbed52a2a10523565ef98f4c9dda441495262923f251b0d12",
+      "bytes": 790,
+      "spdx_license": "MIT"
+    },
+    {
+      "path": "56/f887a2dac0dd432997c970bce597a94ead4a8c25/@openzeppelin/contracts/utils/Counters.sol",
+      "original_source_path": "@openzeppelin/contracts/utils/Counters.sol",
+      "sha256": "e664dd2b610b11a9a060e109027a2acdc8c8555de0b99b6071fddf719a27c8ac",
+      "bytes": 1342,
+      "spdx_license": "MIT"
+    },
+    {
+      "path": "56/f887a2dac0dd432997c970bce597a94ead4a8c25/@openzeppelin/contracts/utils/cryptography/ECDSA.sol",
+      "original_source_path": "@openzeppelin/contracts/utils/cryptography/ECDSA.sol",
+      "sha256": "3fa160c88e0c85d9493dfa9599223e96d77ecacfac338a2f3f2e411d779f48dd",
+      "bytes": 5842,
+      "spdx_license": "MIT"
+    },
+    {
+      "path": "56/f887a2dac0dd432997c970bce597a94ead4a8c25/@openzeppelin/contracts/utils/cryptography/draft-EIP712.sol",
+      "original_source_path": "@openzeppelin/contracts/utils/cryptography/draft-EIP712.sol",
+      "sha256": "60c2fd58640750c2f47472c5221cd99308260214ef1f2926ba3bc9daf0d3a2b9",
+      "bytes": 4321,
+      "spdx_license": "MIT"
+    },
+    {
+      "path": "56/f887a2dac0dd432997c970bce597a94ead4a8c25/contracts/core/LP.sol",
+      "original_source_path": "contracts/core/LP.sol",
+      "sha256": "ea22c429dad7e5219782defa1198219a2cb2d34fc9c3faafdb81ee2c86b0406d",
+      "bytes": 3206,
+      "spdx_license": "GPL-2.0-or-later"
+    },
+    {
+      "path": "56/f887a2dac0dd432997c970bce597a94ead4a8c25/contracts/interfaces/IDao.sol",
+      "original_source_path": "contracts/interfaces/IDao.sol",
+      "sha256": "9efeead7f4af30fd8349fd0f55ff261d47eca76257cceb67646b55e9694cd1b1",
+      "bytes": 882,
+      "spdx_license": "MIT"
+    }
+  ],
+  "error": null,
+  "compiler": "solc",
+  "compiler_version": "0.8.6+commit.11564f7e"
+}

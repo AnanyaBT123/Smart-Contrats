@@ -10,6 +10,7 @@ from pathlib import Path
 from typing import Dict, Any
 
 from feature_extraction.extractor import extract_features
+from ml.category_classifier import predict_categories
 from ml.predictor import MLPredictor
 
 _ROOT = Path(__file__).resolve().parent.parent
@@ -47,6 +48,9 @@ def predict(sol_file_path: str, model_name: str = "random_forest") -> Dict[str, 
     else:
         confidence = "low"
 
+    category_predictions = (predict_categories(Path(sol_file_path).read_text(
+        encoding="utf-8", errors="replace")) if pred_label == 1 else [])
+
     return {
         "contract": os.path.basename(sol_file_path),
         "model": model_name,
@@ -55,5 +59,7 @@ def predict(sol_file_path: str, model_name: str = "random_forest") -> Dict[str, 
         "probability_vulnerable": round(prob_vuln, 4),
         "probability_secure": round(prob_secure, 4),
         "confidence": confidence,
+        "predicted_vulnerability_categories": category_predictions,
+        "category_model": "category_model.pkl" if category_predictions else None,
         "features_used": features,
     }

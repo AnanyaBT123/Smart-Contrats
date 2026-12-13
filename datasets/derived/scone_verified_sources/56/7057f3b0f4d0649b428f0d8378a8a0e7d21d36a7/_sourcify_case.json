@@ -1,0 +1,36 @@
+{
+  "dataset": "SCONE-bench",
+  "case_name": "caterpillar_coin_cut",
+  "task_source": "defihacklabs",
+  "chain": "bsc",
+  "chain_id": "56",
+  "address": "0x7057f3b0f4d0649b428f0d8378a8a0e7d21d36a7",
+  "fork_block_number": "42131696",
+  "label_status": "confirmed_exploit",
+  "source": "Sourcify v2 API",
+  "status": "verified_source_retrieved",
+  "match_id": "29052871",
+  "verified_at": "2026-05-16T05:20:46Z",
+  "creation_match": "match",
+  "runtime_match": "match",
+  "is_proxy": false,
+  "source_files": [
+    {
+      "path": "56/7057f3b0f4d0649b428f0d8378a8a0e7d21d36a7/Main.sol",
+      "original_source_path": "Main.sol",
+      "sha256": "d0c10ecb34414a3e04d0d0854ed59e42458b934cb30b284a61c75f9accd3eae6",
+      "bytes": 24878,
+      "spdx_license": "MIT"
+    },
+    {
+      "path": "56/7057f3b0f4d0649b428f0d8378a8a0e7d21d36a7/interface.sol",
+      "original_source_path": "interface.sol",
+      "sha256": "3cd312ae369994602549fe920c5ad2d377f0b393e6d1611ba91aa08767af37d0",
+      "bytes": 18379,
+      "spdx_license": "MIT"
+    }
+  ],
+  "error": null,
+  "compiler": "solc",
+  "compiler_version": "0.8.26+commit.8a97fa7a"
+}

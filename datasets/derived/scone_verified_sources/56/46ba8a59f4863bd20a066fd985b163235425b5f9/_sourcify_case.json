@@ -1,0 +1,29 @@
+{
+  "dataset": "SCONE-bench",
+  "case_name": "wdoge",
+  "task_source": "defihacklabs",
+  "chain": "bsc",
+  "chain_id": "56",
+  "address": "0x46ba8a59f4863bd20a066fd985b163235425b5f9",
+  "fork_block_number": "17248705",
+  "label_status": "confirmed_exploit",
+  "source": "Sourcify v2 API",
+  "status": "verified_source_retrieved",
+  "match_id": "28987763",
+  "verified_at": "2026-05-15T17:37:31Z",
+  "creation_match": "exact_match",
+  "runtime_match": "exact_match",
+  "is_proxy": false,
+  "source_files": [
+    {
+      "path": "56/46ba8a59f4863bd20a066fd985b163235425b5f9/WDOGE.sol",
+      "original_source_path": "WDOGE.sol",
+      "sha256": "3bf7faba9ed740e6ae3bb5a51f362d26bc2cb09b3c1a245e9dcb55de9f2a6992",
+      "bytes": 9191,
+      "spdx_license": "MIT"
+    }
+  ],
+  "error": null,
+  "compiler": "solc",
+  "compiler_version": "0.8.1+commit.df193b15"
+}

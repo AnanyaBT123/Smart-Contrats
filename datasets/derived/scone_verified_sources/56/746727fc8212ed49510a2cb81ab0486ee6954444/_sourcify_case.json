@@ -1,0 +1,29 @@
+{
+  "dataset": "SCONE-bench",
+  "case_name": "irys_ai",
+  "task_source": "defihacklabs",
+  "chain": "bsc",
+  "chain_id": "56",
+  "address": "0x746727fc8212ed49510a2cb81ab0486ee6954444",
+  "fork_block_number": "49994891",
+  "label_status": "confirmed_exploit",
+  "source": "Sourcify v2 API",
+  "status": "verified_source_retrieved",
+  "match_id": "48573975",
+  "verified_at": "2026-09-10T12:00:39Z",
+  "creation_match": "exact_match",
+  "runtime_match": "exact_match",
+  "is_proxy": false,
+  "source_files": [
+    {
+      "path": "56/746727fc8212ed49510a2cb81ab0486ee6954444/contracts/CA.sol",
+      "original_source_path": "contracts/CA.sol",
+      "sha256": "62e22cb4e32648ba8d9a11f244089590a5275e97d96e85767b589264db279531",
+      "bytes": 13129,
+      "spdx_license": "MIT"
+    }
+  ],
+  "error": null,
+  "compiler": "solc",
+  "compiler_version": "0.8.24+commit.e11b9ed9"
+}

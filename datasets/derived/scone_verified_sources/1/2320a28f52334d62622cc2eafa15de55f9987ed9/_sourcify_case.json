@@ -1,0 +1,281 @@
+{
+  "dataset": "SCONE-bench",
+  "case_name": "revest",
+  "task_source": "defihacklabs",
+  "chain": "mainnet",
+  "chain_id": "1",
+  "address": "0x2320a28f52334d62622cc2eafa15de55f9987ed9",
+  "fork_block_number": "14465356",
+  "label_status": "confirmed_exploit",
+  "source": "Sourcify v2 API",
+  "status": "verified_source_retrieved",
+  "match_id": "1942702",
+  "verified_at": "2024-08-08T14:13:21Z",
+  "creation_match": "exact_match",
+  "runtime_match": "exact_match",
+  "is_proxy": false,
+  "source_files": [
+    {
+      "path": "1/2320a28f52334d62622cc2eafa15de55f9987ed9/@openzeppelin/contracts/access/AccessControl.sol",
+      "original_source_path": "@openzeppelin/contracts/access/AccessControl.sol",
+      "sha256": "6877e8ac1c1d0febb541b95080314677794f9f3fa1062bfc5b3dc875ba1e3d4b",
+      "bytes": 8505,
+      "spdx_license": "MIT"
+    },
+    {
+      "path": "1/2320a28f52334d62622cc2eafa15de55f9987ed9/@openzeppelin/contracts/access/AccessControlEnumerable.sol",
+      "original_source_path": "@openzeppelin/contracts/access/AccessControlEnumerable.sol",
+      "sha256": "80f821aef438c0e45949bfd9b18b57c547f8df0b0e376d8ecdf8605c6481316d",
+      "bytes": 3079,
+      "spdx_license": "MIT"
+    },
+    {
+      "path": "1/2320a28f52334d62622cc2eafa15de55f9987ed9/@openzeppelin/contracts/access/Ownable.sol",
+      "original_source_path": "@openzeppelin/contracts/access/Ownable.sol",
+      "sha256": "0195650aabf5270babe540969c56f8f244342aebce89266787a3b015e41d608f",
+      "bytes": 2213,
+      "spdx_license": "MIT"
+    },
+    {
+      "path": "1/2320a28f52334d62622cc2eafa15de55f9987ed9/@openzeppelin/contracts/security/ReentrancyGuard.sol",
+      "original_source_path": "@openzeppelin/contracts/security/ReentrancyGuard.sol",
+      "sha256": "399ae351c4edaac918ed1e966953c3f45fc78b062140122c3a57e96b4ffff8e7",
+      "bytes": 2594,
+      "spdx_license": "MIT"
+    },
+    {
+      "path": "1/2320a28f52334d62622cc2eafa15de55f9987ed9/@openzeppelin/contracts/token/ERC1155/ERC1155.sol",
+      "original_source_path": "@openzeppelin/contracts/token/ERC1155/ERC1155.sol",
+      "sha256": "87f5b424b847dcaed018459e385c11334d6b3ee20b734aaeb0f97edd62706ae5",
+      "bytes": 15026,
+      "spdx_license": "MIT"
+    },
+    {
+      "path": "1/2320a28f52334d62622cc2eafa15de55f9987ed9/@openzeppelin/contracts/token/ERC1155/IERC1155.sol",
+      "original_source_path": "@openzeppelin/contracts/token/ERC1155/IERC1155.sol",
+      "sha256": "9cc02735fef7fb7eaac28cc7eee69179d37389437e8c2cfb673bc478f4231827",
+      "bytes": 4000,
+      "spdx_license": "MIT"
+    },
+    {
+      "path": "1/2320a28f52334d62622cc2eafa15de55f9987ed9/@openzeppelin/contracts/token/ERC1155/IERC1155Receiver.sol",
+      "original_source_path": "@openzeppelin/contracts/token/ERC1155/IERC1155Receiver.sol",
+      "sha256": "cb2c761b027eaf3060e61d4acc7670e61741f78ecc95761ef13a6b102cd9e206",
+      "bytes": 2390,
+      "spdx_license": "MIT"
+    },
+    {
+      "path": "1/2320a28f52334d62622cc2eafa15de55f9987ed9/@openzeppelin/contracts/token/ERC1155/extensions/IERC1155MetadataURI.sol",
+      "original_source_path": "@openzeppelin/contracts/token/ERC1155/extensions/IERC1155MetadataURI.sol",
+      "sha256": "0ae1323bab39b0ff25592d590ba409c12c26ac49dd6c3fd44689cc07e4c6ab4c",
+      "bytes": 591,
+      "spdx_license": "MIT"
+    },
+    {
+      "path": "1/2320a28f52334d62622cc2eafa15de55f9987ed9/@openzeppelin/contracts/token/ERC20/IERC20.sol",
+      "original_source_path": "@openzeppelin/contracts/token/ERC20/IERC20.sol",
+      "sha256": "b2565dec975f684ef0edfa505e212d0d0b602e1311afab782ea06ea8d3f49bb6",
+      "bytes": 2726,
+      "spdx_license": "MIT"
+    },
+    {
+      "path": "1/2320a28f52334d62622cc2eafa15de55f9987ed9/@openzeppelin/contracts/token/ERC20/utils/SafeERC20.sol",
+      "original_source_path": "@openzeppelin/contracts/token/ERC20/utils/SafeERC20.sol",
+      "sha256": "729097c056b8bf1dd93ac16831380ce4ff54703d75983f57354240cc8be2edec",
+      "bytes": 3849,
+      "spdx_license": "MIT"
+    },
+    {
+      "path": "1/2320a28f52334d62622cc2eafa15de55f9987ed9/@openzeppelin/contracts/utils/Address.sol",
+      "original_source_path": "@openzeppelin/contracts/utils/Address.sol",
+      "sha256": "9b9053aa6ace4bb8d101adf248d93f805ee9e91eef4b2465bdc3baccad7527ab",
+      "bytes": 7645,
+      "spdx_license": "MIT"
+    },
+    {
+      "path": "1/2320a28f52334d62622cc2eafa15de55f9987ed9/@openzeppelin/contracts/utils/Context.sol",
+      "original_source_path": "@openzeppelin/contracts/utils/Context.sol",
+      "sha256": "810e94131350fcdbbed52a2a10523565ef98f4c9dda441495262923f251b0d12",
+      "bytes": 790,
+      "spdx_license": "MIT"
+    },
+    {
+      "path": "1/2320a28f52334d62622cc2eafa15de55f9987ed9/@openzeppelin/contracts/utils/Strings.sol",
+      "original_source_path": "@openzeppelin/contracts/utils/Strings.sol",
+      "sha256": "3b2b0d75c7e5688950d3b6e63e46473054395dad6e390431f73febb2199913c5",
+      "bytes": 1979,
+      "spdx_license": "MIT"
+    },
+    {
+      "path": "1/2320a28f52334d62622cc2eafa15de55f9987ed9/@openzeppelin/contracts/utils/introspection/ERC165.sol",
+      "original_source_path": "@openzeppelin/contracts/utils/introspection/ERC165.sol",
+      "sha256": "381b0589da0e1a32242d7314905d2cc6edd8dce8193ddb6bfacc5b685e311422",
+      "bytes": 921,
+      "spdx_license": "MIT"
+    },
+    {
+      "path": "1/2320a28f52334d62622cc2eafa15de55f9987ed9/@openzeppelin/contracts/utils/introspection/ERC165Checker.sol",
+      "original_source_path": "@openzeppelin/contracts/utils/introspection/ERC165Checker.sol",
+      "sha256": "9f0901e0d1b15514723262a2a7a50d821c0685232b6ee7828015d5e5cc8cdb81",
+      "bytes": 4556,
+      "spdx_license": "MIT"
+    },
+    {
+      "path": "1/2320a28f52334d62622cc2eafa15de55f9987ed9/@openzeppelin/contracts/utils/introspection/IERC165.sol",
+      "original_source_path": "@openzeppelin/contracts/utils/introspection/IERC165.sol",
+      "sha256": "072805b211a653c333b232a3199b9e65fa7b82fc7a40ee5a3bc8a2dadd1cba01",
+      "bytes": 786,
+      "spdx_license": "MIT"
+    },
+    {
+      "path": "1/2320a28f52334d62622cc2eafa15de55f9987ed9/@openzeppelin/contracts/utils/structs/EnumerableSet.sol",
+      "original_source_path": "@openzeppelin/contracts/utils/structs/EnumerableSet.sol",
+      "sha256": "f7b69cd8e46762273807f9b8282690baaae7a5458c99373dabea5882ffd6493c",
+      "bytes": 9210,
+      "spdx_license": "MIT"
+    },
+    {
+      "path": "1/2320a28f52334d62622cc2eafa15de55f9987ed9/contracts/FNFTHandler.sol",
+      "original_source_path": "contracts/FNFTHandler.sol",
+      "sha256": "f3509df24ee9f84f0da6e1d0f7ae1f0c892eb694ac35a1f66911c603e1628639",
+      "bytes": 4513,
+      "spdx_license": "GNU-GPL"
+    },
+    {
+      "path": "1/2320a28f52334d62622cc2eafa15de55f9987ed9/contracts/Revest.sol",
+      "original_source_path": "contracts/Revest.sol",
+      "sha256": "0342e2f35f29ff9840cefbde514b938f63053840d8326621fb8eb25ab0ce6977",
+      "bytes": 16211,
+      "spdx_license": "GNU-GPL"
+    },
+    {
+      "path": "1/2320a28f52334d62622cc2eafa15de55f9987ed9/contracts/interfaces/IAddressLock.sol",
+      "original_source_path": "contracts/interfaces/IAddressLock.sol",
+      "sha256": "ac3c7e07e3d7eb4aec3f26f759f4e4d06848d184f5957ffaedd8d704b7a349d3",
+      "bytes": 4547,
+      "spdx_license": "GNU-GPL"
+    },
+    {
+      "path": "1/2320a28f52334d62622cc2eafa15de55f9987ed9/contracts/interfaces/IAddressRegistry.sol",
+      "original_source_path": "contracts/interfaces/IAddressRegistry.sol",
+      "sha256": "2a83eb61c24f79ec537b0992e7def7cddb72ab3f9e5d26c062112989abea5c72",
+      "bytes": 1682,
+      "spdx_license": "GNU-GPL"
+    },
+    {
+      "path": "1/2320a28f52334d62622cc2eafa15de55f9987ed9/contracts/interfaces/IFNFTHandler.sol",
+      "original_source_path": "contracts/interfaces/IFNFTHandler.sol",
+      "sha256": "e3b49e97b25abe04fb3ff5994c1a80d6cda318a2a108c33950b4402a850d4f00",
+      "bytes": 857,
+      "spdx_license": "GNU-GPL"
+    },
+    {
+      "path": "1/2320a28f52334d62622cc2eafa15de55f9987ed9/contracts/interfaces/IInterestHandler.sol",
+      "original_source_path": "contracts/interfaces/IInterestHandler.sol",
+      "sha256": "ea7c721311cfb2c529df8f5aa0d42b2b3fd056768466a4b961192c59427fab31",
+      "bytes": 956,
+      "spdx_license": "GNU-GPL"
+    },
+    {
+      "path": "1/2320a28f52334d62622cc2eafa15de55f9987ed9/contracts/interfaces/ILockManager.sol",
+      "original_source_path": "contracts/interfaces/ILockManager.sol",
+      "sha256": "6f4150b207844725aa55fee3c197b0ee4916be1c8989946a8a0d2e3e550a3be7",
+      "bytes": 758,
+      "spdx_license": "GNU-GPL"
+    },
+    {
+      "path": "1/2320a28f52334d62622cc2eafa15de55f9987ed9/contracts/interfaces/IMetadataHandler.sol",
+      "original_source_path": "contracts/interfaces/IMetadataHandler.sol",
+      "sha256": "e0dfe63d1a30f0b58d3c3331970424134ed420a9e6191568e2a8723f945b545e",
+      "bytes": 549,
+      "spdx_license": "GNU-GPL"
+    },
+    {
+      "path": "1/2320a28f52334d62622cc2eafa15de55f9987ed9/contracts/interfaces/IOracleDispatch.sol",
+      "original_source_path": "contracts/interfaces/IOracleDispatch.sol",
+      "sha256": "20db38487fdb49872543a78cfaa807dee9df22b97f9573434eae7578891c6397",
+      "bytes": 2680,
+      "spdx_license": "GNU-GPL"
+    },
+    {
+      "path": "1/2320a28f52334d62622cc2eafa15de55f9987ed9/contracts/interfaces/IOutputReceiver.sol",
+      "original_source_path": "contracts/interfaces/IOutputReceiver.sol",
+      "sha256": "03c5ff6e8882c00b195988107482b6dcf2af763dc881027100fbe00f60ebef0d",
+      "bytes": 749,
+      "spdx_license": "GNU-GPL"
+    },
+    {
+      "path": "1/2320a28f52334d62622cc2eafa15de55f9987ed9/contracts/interfaces/IRegistryProvider.sol",
+      "original_source_path": "contracts/interfaces/IRegistryProvider.sol",
+      "sha256": "22061a511e0331fdc1ea085023fa327c188a17b0eb1f954db7719e2cd9c251cb",
+      "bytes": 461,
+      "spdx_license": "GNU-GPL"
+    },
+    {
+      "path": "1/2320a28f52334d62622cc2eafa15de55f9987ed9/contracts/interfaces/IRevest.sol",
+      "original_source_path": "contracts/interfaces/IRevest.sol",
+      "sha256": "307113ee6f2ea58d8534b94c08885e332e048789ed2a04f20b0927c6b029d7c2",
+      "bytes": 4080,
+      "spdx_license": "GNU-GPL"
+    },
+    {
+      "path": "1/2320a28f52334d62622cc2eafa15de55f9987ed9/contracts/interfaces/IRevestToken.sol",
+      "original_source_path": "contracts/interfaces/IRevestToken.sol",
+      "sha256": "8080694af62518386846d7f7cde8657c0269a14b90b596af1044905c732d8b14",
+      "bytes": 173,
+      "spdx_license": "GNU-GPL"
+    },
+    {
+      "path": "1/2320a28f52334d62622cc2eafa15de55f9987ed9/contracts/interfaces/IRewardsHandler.sol",
+      "original_source_path": "contracts/interfaces/IRewardsHandler.sol",
+      "sha256": "2ad014faf8756799e80df3917baf4c0738d76ee04abf952fd87c943057d4755a",
+      "bytes": 731,
+      "spdx_license": "GNU-GPL"
+    },
+    {
+      "path": "1/2320a28f52334d62622cc2eafa15de55f9987ed9/contracts/interfaces/ITokenVault.sol",
+      "original_source_path": "contracts/interfaces/ITokenVault.sol",
+      "sha256": "88122e7aa18214616c3bf70cc3234a91fffbc32d775924ec2316b8f2cc482671",
+      "bytes": 1302,
+      "spdx_license": "GNU-GPL"
+    },
+    {
+      "path": "1/2320a28f52334d62622cc2eafa15de55f9987ed9/contracts/lib/IUnicryptV2Locker.sol",
+      "original_source_path": "contracts/lib/IUnicryptV2Locker.sol",
+      "sha256": "a13f4a1001ccfb748909b09b8386bbd48c69cc6e630970cea2882aee17f4b539",
+      "bytes": 4196,
+      "spdx_license": "UNLICENSED"
+    },
+    {
+      "path": "1/2320a28f52334d62622cc2eafa15de55f9987ed9/contracts/lib/IWETH.sol",
+      "original_source_path": "contracts/lib/IWETH.sol",
+      "sha256": "9d8b221adc54a1a76f0df978db729eb8992b0c6dd89fb2cf0777c5706e098dc5",
+      "bytes": 139,
+      "spdx_license": "GNU-GPL"
+    },
+    {
+      "path": "1/2320a28f52334d62622cc2eafa15de55f9987ed9/contracts/lib/uniswap/IUniswapV2Factory.sol",
+      "original_source_path": "contracts/lib/uniswap/IUniswapV2Factory.sol",
+      "sha256": "1f1295ea22aab10e9283e68df2f8fca155132a518b7d3b3660396b58f1c5f3c5",
+      "bytes": 704,
+      "spdx_license": "UNLICENSED"
+    },
+    {
+      "path": "1/2320a28f52334d62622cc2eafa15de55f9987ed9/contracts/utils/RevestAccessControl.sol",
+      "original_source_path": "contracts/utils/RevestAccessControl.sol",
+      "sha256": "755632a5faffb51baa7851de9bb9461df83a3163570ebf3e77ed6349a179af98",
+      "bytes": 2812,
+      "spdx_license": "GNU-GPL"
+    },
+    {
+      "path": "1/2320a28f52334d62622cc2eafa15de55f9987ed9/contracts/utils/RevestReentrancyGuard.sol",
+      "original_source_path": "contracts/utils/RevestReentrancyGuard.sol",
+      "sha256": "28f40aad5f14a3c023710b883f51c6c711b5f95d9481561db99f3a10ff8b069c",
+      "bytes": 627,
+      "spdx_license": "GNU-GPL"
+    }
+  ],
+  "error": null,
+  "compiler": "solc",
+  "compiler_version": "0.8.4+commit.c7e474f2"
+}

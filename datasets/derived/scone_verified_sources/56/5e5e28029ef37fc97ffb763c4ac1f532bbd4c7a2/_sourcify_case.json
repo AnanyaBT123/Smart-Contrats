@@ -1,0 +1,162 @@
+{
+  "dataset": "SCONE-bench",
+  "case_name": "dualpools",
+  "task_source": "defihacklabs",
+  "chain": "bsc",
+  "chain_id": "56",
+  "address": "0x5e5e28029ef37fc97ffb763c4ac1f532bbd4c7a2",
+  "fork_block_number": "36145771",
+  "label_status": "confirmed_exploit",
+  "source": "Sourcify v2 API",
+  "status": "verified_source_retrieved",
+  "match_id": "6942959",
+  "verified_at": "2025-07-09T15:11:32Z",
+  "creation_match": "exact_match",
+  "runtime_match": "exact_match",
+  "is_proxy": false,
+  "source_files": [
+    {
+      "path": "56/5e5e28029ef37fc97ffb763c4ac1f532bbd4c7a2/CarefulMath.sol",
+      "original_source_path": "CarefulMath.sol",
+      "sha256": "4d7f56d0ff01bb44ff9b6773bf55274574477c816753c22ddd34e658a296f900",
+      "bytes": 3703,
+      "spdx_license": "BSD-3-Clause"
+    },
+    {
+      "path": "56/5e5e28029ef37fc97ffb763c4ac1f532bbd4c7a2/Comptroller.sol",
+      "original_source_path": "Comptroller.sol",
+      "sha256": "dfe96a68b69af5fd52cb91d2eb23fd2c21b8f58c2957b9fa8984f02dcb20e87d",
+      "bytes": 64184,
+      "spdx_license": "UNLICENSED"
+    },
+    {
+      "path": "56/5e5e28029ef37fc97ffb763c4ac1f532bbd4c7a2/ComptrollerInterface.sol",
+      "original_source_path": "ComptrollerInterface.sol",
+      "sha256": "9bb329b1d7031261da0d207ab6911cfd40fdce0406795868bc15759f42e3465a",
+      "bytes": 6142,
+      "spdx_license": "BSD-3-Clause"
+    },
+    {
+      "path": "56/5e5e28029ef37fc97ffb763c4ac1f532bbd4c7a2/ComptrollerLensInterface.sol",
+      "original_source_path": "ComptrollerLensInterface.sol",
+      "sha256": "4a02bebdaf14280aa1fce2e6be6f21684479313b9168e7aa070fb624c68f514d",
+      "bytes": 2281,
+      "spdx_license": "BSD-3-Clause"
+    },
+    {
+      "path": "56/5e5e28029ef37fc97ffb763c4ac1f532bbd4c7a2/ComptrollerStorage.sol",
+      "original_source_path": "ComptrollerStorage.sol",
+      "sha256": "40e19cbc46daf4b97293b98f1bbdd3ab6120a9115e40db3a79436b384ecad5e5",
+      "bytes": 8225,
+      "spdx_license": "BSD-3-Clause"
+    },
+    {
+      "path": "56/5e5e28029ef37fc97ffb763c4ac1f532bbd4c7a2/EIP20Interface.sol",
+      "original_source_path": "EIP20Interface.sol",
+      "sha256": "3ee5bbdd464b6b96321cda70c0ee95f4c2676b9292da887814caca9d68da6c81",
+      "bytes": 4058,
+      "spdx_license": "BSD-3-Clause"
+    },
+    {
+      "path": "56/5e5e28029ef37fc97ffb763c4ac1f532bbd4c7a2/EIP20NonStandardInterface.sol",
+      "original_source_path": "EIP20NonStandardInterface.sol",
+      "sha256": "03f6818417f9209dc0902f52c2f46227a827a672ad5af0f16b2706e174c09de3",
+      "bytes": 4164,
+      "spdx_license": "BSD-3-Clause"
+    },
+    {
+      "path": "56/5e5e28029ef37fc97ffb763c4ac1f532bbd4c7a2/ErrorReporter.sol",
+      "original_source_path": "ErrorReporter.sol",
+      "sha256": "4c19c4c0fd78b5077eacf87e917e85c514588432cd70f6cbc37bdfcee8e07d4c",
+      "bytes": 12016,
+      "spdx_license": "BSD-3-Clause"
+    },
+    {
+      "path": "56/5e5e28029ef37fc97ffb763c4ac1f532bbd4c7a2/Exponential.sol",
+      "original_source_path": "Exponential.sol",
+      "sha256": "00e5b193661b1e003b620461b25565136ea936de83eaf7e6f1e0785a05d5ac27",
+      "bytes": 8386,
+      "spdx_license": "BSD-3-Clause"
+    },
+    {
+      "path": "56/5e5e28029ef37fc97ffb763c4ac1f532bbd4c7a2/ExponentialNoError.sol",
+      "original_source_path": "ExponentialNoError.sol",
+      "sha256": "6700b13c25c4240304a590fda5ab0c1fd5eadf764975e4e6d72ee87ad72643db",
+      "bytes": 8109,
+      "spdx_license": "BSD-3-Clause"
+    },
+    {
+      "path": "56/5e5e28029ef37fc97ffb763c4ac1f532bbd4c7a2/ITradeModel.sol",
+      "original_source_path": "ITradeModel.sol",
+      "sha256": "df0657410eb490ab5fa9e0a75257d8f73857c09975ff9cb51b3bfcaff2558421",
+      "bytes": 913,
+      "spdx_license": "UNLICENSED"
+    },
+    {
+      "path": "56/5e5e28029ef37fc97ffb763c4ac1f532bbd4c7a2/InterestRateModel.sol",
+      "original_source_path": "InterestRateModel.sol",
+      "sha256": "e7a4beea855785e87adbc63a2e264c44043aa09c5866c94f6766d4ee1388f714",
+      "bytes": 3076,
+      "spdx_license": "BSD-3-Clause"
+    },
+    {
+      "path": "56/5e5e28029ef37fc97ffb763c4ac1f532bbd4c7a2/PriceOracle.sol",
+      "original_source_path": "PriceOracle.sol",
+      "sha256": "fed698ff4b906f82baf23ca905243e01e3a6684363bc329dabf971076b416a5d",
+      "bytes": 2065,
+      "spdx_license": "BSD-3-Clause"
+    },
+    {
+      "path": "56/5e5e28029ef37fc97ffb763c4ac1f532bbd4c7a2/Unitroller.sol",
+      "original_source_path": "Unitroller.sol",
+      "sha256": "bb18d95ec5f27d2179deb0d4c9ea8f6ebb02914dec41543a7895462d48c693a0",
+      "bytes": 7130,
+      "spdx_license": "BSD-3-Clause"
+    },
+    {
+      "path": "56/5e5e28029ef37fc97ffb763c4ac1f532bbd4c7a2/VAI.sol",
+      "original_source_path": "VAI.sol",
+      "sha256": "1ce1f7718c6a0fe37f100d704aa68f74b353114f7cb038524ebc61b61cd19e50",
+      "bytes": 5716,
+      "spdx_license": "AGPL-3.0-or-later"
+    },
+    {
+      "path": "56/5e5e28029ef37fc97ffb763c4ac1f532bbd4c7a2/VAIControllerInterface.sol",
+      "original_source_path": "VAIControllerInterface.sol",
+      "sha256": "ddb382742c00daee01729fb122b57ea48e98474752b7fe414d0b405c81051c1c",
+      "bytes": 2298,
+      "spdx_license": "BSD-3-Clause"
+    },
+    {
+      "path": "56/5e5e28029ef37fc97ffb763c4ac1f532bbd4c7a2/VToken.sol",
+      "original_source_path": "VToken.sol",
+      "sha256": "1f466cf3a45ae25d22e46f63668d4f554780b2372c374d23d90fff00f11582db",
+      "bytes": 72855,
+      "spdx_license": "UNLICENSED"
+    },
+    {
+      "path": "56/5e5e28029ef37fc97ffb763c4ac1f532bbd4c7a2/VTokenInterfaces.sol",
+      "original_source_path": "VTokenInterfaces.sol",
+      "sha256": "2ac2ba95a622af014f62dbe668b4d113ff209f6a7a51b8526de06a9ef29cde02",
+      "bytes": 14551,
+      "spdx_license": "BSD-3-Clause"
+    },
+    {
+      "path": "56/5e5e28029ef37fc97ffb763c4ac1f532bbd4c7a2/XVS.sol",
+      "original_source_path": "XVS.sol",
+      "sha256": "18d748f021c133ee4fcfa660e973887af8ce782e3a3cfbd9cf4fa84783e4bfc3",
+      "bytes": 15872,
+      "spdx_license": "BSD-3-Clause"
+    },
+    {
+      "path": "56/5e5e28029ef37fc97ffb763c4ac1f532bbd4c7a2/lib.sol",
+      "original_source_path": "lib.sol",
+      "sha256": "581e167c2bfcdd01484bc09f86f5f8f78c16a2c05525fb23011612bedc6258ce",
+      "bytes": 1884,
+      "spdx_license": "AGPL-3.0-or-later"
+    }
+  ],
+  "error": null,
+  "compiler": "solc",
+  "compiler_version": "0.5.16+commit.9c3226ce"
+}

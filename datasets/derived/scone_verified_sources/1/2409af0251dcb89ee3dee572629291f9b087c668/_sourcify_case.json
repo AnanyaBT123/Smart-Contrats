@@ -1,0 +1,820 @@
+{
+  "dataset": "SCONE-bench",
+  "case_name": "uwulend_second",
+  "task_source": "defihacklabs",
+  "chain": "mainnet",
+  "chain_id": "1",
+  "address": "0x2409af0251dcb89ee3dee572629291f9b087c668",
+  "fork_block_number": "20081503",
+  "label_status": "confirmed_exploit",
+  "source": "Sourcify v2 API",
+  "status": "verified_source_retrieved",
+  "match_id": "7353435",
+  "verified_at": "2025-07-14T02:27:13Z",
+  "creation_match": "exact_match",
+  "runtime_match": "exact_match",
+  "is_proxy": true,
+  "source_files": [
+    {
+      "path": "1/2409af0251dcb89ee3dee572629291f9b087c668/@openzeppelin/contracts/token/ERC20/IERC20.sol",
+      "original_source_path": "@openzeppelin/contracts/token/ERC20/IERC20.sol",
+      "sha256": "331d81d1058f809dc5b3cbae3438ed4e38cd1117778ca2ef2d207a8c46b4085c",
+      "bytes": 2696,
+      "spdx_license": "MIT"
+    },
+    {
+      "path": "1/2409af0251dcb89ee3dee572629291f9b087c668/contracts/adapters/BaseParaSwapAdapter.sol",
+      "original_source_path": "contracts/adapters/BaseParaSwapAdapter.sol",
+      "sha256": "db0144d59a971ad59661c3db2ae2efc5ff08eaa9b4003a49434fd5a7e88a0864",
+      "bytes": 4097,
+      "spdx_license": "agpl-3.0"
+    },
+    {
+      "path": "1/2409af0251dcb89ee3dee572629291f9b087c668/contracts/adapters/BaseParaSwapSellAdapter.sol",
+      "original_source_path": "contracts/adapters/BaseParaSwapSellAdapter.sol",
+      "sha256": "ad6d8c5f4adf128740b2c60ace563aaa49fab933a84bbab15996880c5fcf8085",
+      "bytes": 4632,
+      "spdx_license": "agpl-3.0"
+    },
+    {
+      "path": "1/2409af0251dcb89ee3dee572629291f9b087c668/contracts/adapters/BaseUniswapAdapter.sol",
+      "original_source_path": "contracts/adapters/BaseUniswapAdapter.sol",
+      "sha256": "2cca12b932f956813257859b6a320f6bf52d11be73fe42ad28fa8c913f9fc0ba",
+      "bytes": 19276,
+      "spdx_license": "agpl-3.0"
+    },
+    {
+      "path": "1/2409af0251dcb89ee3dee572629291f9b087c668/contracts/adapters/FlashLiquidationAdapter.sol",
+      "original_source_path": "contracts/adapters/FlashLiquidationAdapter.sol",
+      "sha256": "7041da7450c3852d69bd27ee0f1564344c2f5188cc08b51b80392ddfdf83c1c0",
+      "bytes": 7734,
+      "spdx_license": "agpl-3.0"
+    },
+    {
+      "path": "1/2409af0251dcb89ee3dee572629291f9b087c668/contracts/adapters/ParaSwapLiquiditySwapAdapter.sol",
+      "original_source_path": "contracts/adapters/ParaSwapLiquiditySwapAdapter.sol",
+      "sha256": "8829b1ed2fc9729e36e7d06d9d45ae8456c8b0fffdf08477848d328c757a4f61",
+      "bytes": 8459,
+      "spdx_license": "agpl-3.0"
+    },
+    {
+      "path": "1/2409af0251dcb89ee3dee572629291f9b087c668/contracts/adapters/UniswapLiquiditySwapAdapter.sol",
+      "original_source_path": "contracts/adapters/UniswapLiquiditySwapAdapter.sol",
+      "sha256": "372c3f6e62eaa27e201ee76a1f706938c26fc91cacee0d0ba5ff8923cac9debd",
+      "bytes": 10986,
+      "spdx_license": "agpl-3.0"
+    },
+    {
+      "path": "1/2409af0251dcb89ee3dee572629291f9b087c668/contracts/adapters/UniswapRepayAdapter.sol",
+      "original_source_path": "contracts/adapters/UniswapRepayAdapter.sol",
+      "sha256": "2bb2507e03a366d43b9d184b4a320780dcdbab0a5a4fd295080dfa1bf9e39d30",
+      "bytes": 9941,
+      "spdx_license": "agpl-3.0"
+    },
+    {
+      "path": "1/2409af0251dcb89ee3dee572629291f9b087c668/contracts/adapters/interfaces/IBaseUniswapAdapter.sol",
+      "original_source_path": "contracts/adapters/interfaces/IBaseUniswapAdapter.sol",
+      "sha256": "3b03656a5655aa3a259a9745f5d7c2f7e53f67ff3702612d41dfadb2ec52b638",
+      "bytes": 2733,
+      "spdx_license": "agpl-3.0"
+    },
+    {
+      "path": "1/2409af0251dcb89ee3dee572629291f9b087c668/contracts/dependencies/openzeppelin/contracts/Address.sol",
+      "original_source_path": "contracts/dependencies/openzeppelin/contracts/Address.sol",
+      "sha256": "084a79c320b8082a68a8d169937ea669aeeb1fe2d2c400ed9630f074b9201d4f",
+      "bytes": 2529,
+      "spdx_license": "agpl-3.0"
+    },
+    {
+      "path": "1/2409af0251dcb89ee3dee572629291f9b087c668/contracts/dependencies/openzeppelin/contracts/Context.sol",
+      "original_source_path": "contracts/dependencies/openzeppelin/contracts/Context.sol",
+      "sha256": "3505c57fbb7d5c1ed078bae3eae6e620435bcedab3601f6e2f4787e1d5c3db4b",
+      "bytes": 912,
+      "spdx_license": "MIT"
+    },
+    {
+      "path": "1/2409af0251dcb89ee3dee572629291f9b087c668/contracts/dependencies/openzeppelin/contracts/ERC20.sol",
+      "original_source_path": "contracts/dependencies/openzeppelin/contracts/ERC20.sol",
+      "sha256": "c5fa87d34412474c79296156846eb7c75d2fafecd55feb524882c124415a8a26",
+      "bytes": 10364,
+      "spdx_license": "MIT"
+    },
+    {
+      "path": "1/2409af0251dcb89ee3dee572629291f9b087c668/contracts/dependencies/openzeppelin/contracts/IERC20.sol",
+      "original_source_path": "contracts/dependencies/openzeppelin/contracts/IERC20.sol",
+      "sha256": "cbf23bb29da4ab66a8b0f3a38f3a2c08f6a74ed13a654ed3943ea418a32a4897",
+      "bytes": 2594,
+      "spdx_license": "agpl-3.0"
+    },
+    {
+      "path": "1/2409af0251dcb89ee3dee572629291f9b087c668/contracts/dependencies/openzeppelin/contracts/IERC20Detailed.sol",
+      "original_source_path": "contracts/dependencies/openzeppelin/contracts/IERC20Detailed.sol",
+      "sha256": "25f312fccf7eccd9f9302a1bd3155be4c6072cee3c4e8ef94c8fb6aba90d1ebe",
+      "bytes": 310,
+      "spdx_license": "agpl-3.0"
+    },
+    {
+      "path": "1/2409af0251dcb89ee3dee572629291f9b087c668/contracts/dependencies/openzeppelin/contracts/Ownable.sol",
+      "original_source_path": "contracts/dependencies/openzeppelin/contracts/Ownable.sol",
+      "sha256": "cb04add9cbfcebde26cd4d0060a9e9fd933fc7839081c78f5dc96aeb1fdec8e6",
+      "bytes": 2113,
+      "spdx_license": "MIT"
+    },
+    {
+      "path": "1/2409af0251dcb89ee3dee572629291f9b087c668/contracts/dependencies/openzeppelin/contracts/ReentrancyGuard.sol",
+      "original_source_path": "contracts/dependencies/openzeppelin/contracts/ReentrancyGuard.sol",
+      "sha256": "3fc7968f4a1937caf3c96dffbac350398f86faad96288502e02c3a2b9f245e39",
+      "bytes": 2612,
+      "spdx_license": "MIT"
+    },
+    {
+      "path": "1/2409af0251dcb89ee3dee572629291f9b087c668/contracts/dependencies/openzeppelin/contracts/SafeERC20.sol",
+      "original_source_path": "contracts/dependencies/openzeppelin/contracts/SafeERC20.sol",
+      "sha256": "b187fa735ed62d5a4078dc4247704d811cec2b130987d65273dff648d493c8e0",
+      "bytes": 2031,
+      "spdx_license": "MIT"
+    },
+    {
+      "path": "1/2409af0251dcb89ee3dee572629291f9b087c668/contracts/dependencies/openzeppelin/contracts/SafeMath.sol",
+      "original_source_path": "contracts/dependencies/openzeppelin/contracts/SafeMath.sol",
+      "sha256": "c3c781565b60a273d99a750e416a3790736a83281ac4b30c358dee6d7f31a426",
+      "bytes": 4969,
+      "spdx_license": "agpl-3.0"
+    },
+    {
+      "path": "1/2409af0251dcb89ee3dee572629291f9b087c668/contracts/dependencies/openzeppelin/upgradeability/AdminUpgradeabilityProxy.sol",
+      "original_source_path": "contracts/dependencies/openzeppelin/upgradeability/AdminUpgradeabilityProxy.sol",
+      "sha256": "112daacac30e892fe8bb15a6e5ba42bbfc74f654b6de3c570fba7603b25b358b",
+      "bytes": 1398,
+      "spdx_license": "agpl-3.0"
+    },
+    {
+      "path": "1/2409af0251dcb89ee3dee572629291f9b087c668/contracts/dependencies/openzeppelin/upgradeability/BaseAdminUpgradeabilityProxy.sol",
+      "original_source_path": "contracts/dependencies/openzeppelin/upgradeability/BaseAdminUpgradeabilityProxy.sol",
+      "sha256": "0b7356d4c5e6f54ca227ab9311156009e60ea28c210638378754e47f54422de5",
+      "bytes": 3849,
+      "spdx_license": "agpl-3.0"
+    },
+    {
+      "path": "1/2409af0251dcb89ee3dee572629291f9b087c668/contracts/dependencies/openzeppelin/upgradeability/BaseUpgradeabilityProxy.sol",
+      "original_source_path": "contracts/dependencies/openzeppelin/upgradeability/BaseUpgradeabilityProxy.sol",
+      "sha256": "636dfe18ddf3377a50e2c97d2e26df0db83a835a006564c0a6b1c431e1799f6e",
+      "bytes": 1955,
+      "spdx_license": "agpl-3.0"
+    },
+    {
+      "path": "1/2409af0251dcb89ee3dee572629291f9b087c668/contracts/dependencies/openzeppelin/upgradeability/InitializableAdminUpgradeabilityProxy.sol",
+      "original_source_path": "contracts/dependencies/openzeppelin/upgradeability/InitializableAdminUpgradeabilityProxy.sol",
+      "sha256": "9cd9b08540965cdcbd3a96616c6742b8d046cea6bfb6b19f702e2ac60e02b471",
+      "bytes": 1565,
+      "spdx_license": "agpl-3.0"
+    },
+    {
+      "path": "1/2409af0251dcb89ee3dee572629291f9b087c668/contracts/dependencies/openzeppelin/upgradeability/InitializableUpgradeabilityProxy.sol",
+      "original_source_path": "contracts/dependencies/openzeppelin/upgradeability/InitializableUpgradeabilityProxy.sol",
+      "sha256": "f6ce7f91f3194deac901457fb31aef5777b35d7947370c55064eaaa5e785ba7b",
+      "bytes": 1227,
+      "spdx_license": "agpl-3.0"
+    },
+    {
+      "path": "1/2409af0251dcb89ee3dee572629291f9b087c668/contracts/dependencies/openzeppelin/upgradeability/Proxy.sol",
+      "original_source_path": "contracts/dependencies/openzeppelin/upgradeability/Proxy.sol",
+      "sha256": "280985357d8577a76ccb10fe7cff56ae20189f2d14310c61f73058e0c1a7ed9c",
+      "bytes": 2188,
+      "spdx_license": "agpl-3.0"
+    },
+    {
+      "path": "1/2409af0251dcb89ee3dee572629291f9b087c668/contracts/dependencies/openzeppelin/upgradeability/UpgradeabilityProxy.sol",
+      "original_source_path": "contracts/dependencies/openzeppelin/upgradeability/UpgradeabilityProxy.sol",
+      "sha256": "76557743694a0a7fa2f6738021734171156c634e8adb1019cb60d64dfe4cb4be",
+      "bytes": 1146,
+      "spdx_license": "agpl-3.0"
+    },
+    {
+      "path": "1/2409af0251dcb89ee3dee572629291f9b087c668/contracts/deployments/ATokensAndRatesHelper.sol",
+      "original_source_path": "contracts/deployments/ATokensAndRatesHelper.sol",
+      "sha256": "b6afa79028610fbc3a0e36fe1d5312f49313493432aa74a0a041239d8f74d7a3",
+      "bytes": 2742,
+      "spdx_license": "agpl-3.0"
+    },
+    {
+      "path": "1/2409af0251dcb89ee3dee572629291f9b087c668/contracts/deployments/StableAndVariableTokensHelper.sol",
+      "original_source_path": "contracts/deployments/StableAndVariableTokensHelper.sol",
+      "sha256": "52a504f7a97375ea01a961ab96fbc884fbc90b8843eb0b31a31df9abb7bf3290",
+      "bytes": 1868,
+      "spdx_license": "agpl-3.0"
+    },
+    {
+      "path": "1/2409af0251dcb89ee3dee572629291f9b087c668/contracts/deployments/StringLib.sol",
+      "original_source_path": "contracts/deployments/StringLib.sol",
+      "sha256": "ecc4df8b2cf6cf2ca6ec1ac53004a2c6e407d4ad8c2ebe4e5c179e905e5d140b",
+      "bytes": 223,
+      "spdx_license": "agpl-3.0"
+    },
+    {
+      "path": "1/2409af0251dcb89ee3dee572629291f9b087c668/contracts/flashloan/base/FlashLoanReceiverBase.sol",
+      "original_source_path": "contracts/flashloan/base/FlashLoanReceiverBase.sol",
+      "sha256": "c28c29813496c43aa086ef79e4082f72faa9e0a7710935a29680c4e115db6b3c",
+      "bytes": 962,
+      "spdx_license": "agpl-3.0"
+    },
+    {
+      "path": "1/2409af0251dcb89ee3dee572629291f9b087c668/contracts/flashloan/interfaces/IFlashLoanReceiver.sol",
+      "original_source_path": "contracts/flashloan/interfaces/IFlashLoanReceiver.sol",
+      "sha256": "9be401d087ebebff627cce3fed168fb51ab55166de838bdc57e11d4e6441077e",
+      "bytes": 830,
+      "spdx_license": "agpl-3.0"
+    },
+    {
+      "path": "1/2409af0251dcb89ee3dee572629291f9b087c668/contracts/interfaces/IAToken.sol",
+      "original_source_path": "contracts/interfaces/IAToken.sol",
+      "sha256": "fca5fb324a8f29bd43a86074ac84a4df11308102eb4e46f9adc3b42eafcdc021",
+      "bytes": 3888,
+      "spdx_license": "agpl-3.0"
+    },
+    {
+      "path": "1/2409af0251dcb89ee3dee572629291f9b087c668/contracts/interfaces/IAaveIncentivesController.sol",
+      "original_source_path": "contracts/interfaces/IAaveIncentivesController.sol",
+      "sha256": "09ac7227adf6f62163403559eb504e9b585cca2b457785fdd20b51d3841a2d3b",
+      "bytes": 4097,
+      "spdx_license": "agpl-3.0"
+    },
+    {
+      "path": "1/2409af0251dcb89ee3dee572629291f9b087c668/contracts/interfaces/IChainlinkAggregator.sol",
+      "original_source_path": "contracts/interfaces/IChainlinkAggregator.sol",
+      "sha256": "ad2533431a07119a545dd5df8fc2470338674d9b6c42a93d936bbea5dfaa5a81",
+      "bytes": 585,
+      "spdx_license": "agpl-3.0"
+    },
+    {
+      "path": "1/2409af0251dcb89ee3dee572629291f9b087c668/contracts/interfaces/IChefIncentivesController.sol",
+      "original_source_path": "contracts/interfaces/IChefIncentivesController.sol",
+      "sha256": "ddcc25f6b1d59f7e87ebd37aa68f15b11b5d754453313d4a96cd3acd490fd5d2",
+      "bytes": 414,
+      "spdx_license": "MIT"
+    },
+    {
+      "path": "1/2409af0251dcb89ee3dee572629291f9b087c668/contracts/interfaces/ICreditDelegationToken.sol",
+      "original_source_path": "contracts/interfaces/ICreditDelegationToken.sol",
+      "sha256": "68b074f5751c42359fb81c6efc08ca04445ee9d80623572b3418eb82858f0fc8",
+      "bytes": 970,
+      "spdx_license": "agpl-3.0"
+    },
+    {
+      "path": "1/2409af0251dcb89ee3dee572629291f9b087c668/contracts/interfaces/IDelegationToken.sol",
+      "original_source_path": "contracts/interfaces/IDelegationToken.sol",
+      "sha256": "576bbd71bdb4b6115297a505afd5f7394308c2aec59a37dbf09b15dd5cdd6a24",
+      "bytes": 273,
+      "spdx_license": "agpl-3.0"
+    },
+    {
+      "path": "1/2409af0251dcb89ee3dee572629291f9b087c668/contracts/interfaces/IERC20WithPermit.sol",
+      "original_source_path": "contracts/interfaces/IERC20WithPermit.sol",
+      "sha256": "2490e6769278c88eea483b093d1c72891dc223060b74fd51ee605173b2e18547",
+      "bytes": 334,
+      "spdx_license": "agpl-3.0"
+    },
+    {
+      "path": "1/2409af0251dcb89ee3dee572629291f9b087c668/contracts/interfaces/IExchangeAdapter.sol",
+      "original_source_path": "contracts/interfaces/IExchangeAdapter.sol",
+      "sha256": "dd367e7c11bfc9344f7c7056cf342d9cd96d2c8e3f93b6ec1938fec649ca1e04",
+      "bytes": 512,
+      "spdx_license": "agpl-3.0"
+    },
+    {
+      "path": "1/2409af0251dcb89ee3dee572629291f9b087c668/contracts/interfaces/IInitializableAToken.sol",
+      "original_source_path": "contracts/interfaces/IInitializableAToken.sol",
+      "sha256": "53ff6934792e7f6820e1d28d3656ad4d77519636a322afffc2ac5297c7664844",
+      "bytes": 2002,
+      "spdx_license": "agpl-3.0"
+    },
+    {
+      "path": "1/2409af0251dcb89ee3dee572629291f9b087c668/contracts/interfaces/IInitializableDebtToken.sol",
+      "original_source_path": "contracts/interfaces/IInitializableDebtToken.sol",
+      "sha256": "3cadc123ca2cfe0d6fbb23387a5f43d34a01b24806be3bbed106c99352497568",
+      "bytes": 1892,
+      "spdx_license": "agpl-3.0"
+    },
+    {
+      "path": "1/2409af0251dcb89ee3dee572629291f9b087c668/contracts/interfaces/ILendingPool.sol",
+      "original_source_path": "contracts/interfaces/ILendingPool.sol",
+      "sha256": "37c69077c0ca06d708395260ad6f45317e12d54aade2ae97b9b0b11266d6ab74",
+      "bytes": 17358,
+      "spdx_license": "agpl-3.0"
+    },
+    {
+      "path": "1/2409af0251dcb89ee3dee572629291f9b087c668/contracts/interfaces/ILendingPoolAddressesProvider.sol",
+      "original_source_path": "contracts/interfaces/ILendingPoolAddressesProvider.sol",
+      "sha256": "1e346461754f7ed5d2a81af1a3b40bac6c10e467cb6fb0387589c14703b3c20d",
+      "bytes": 2261,
+      "spdx_license": "agpl-3.0"
+    },
+    {
+      "path": "1/2409af0251dcb89ee3dee572629291f9b087c668/contracts/interfaces/ILendingPoolAddressesProviderRegistry.sol",
+      "original_source_path": "contracts/interfaces/ILendingPoolAddressesProviderRegistry.sol",
+      "sha256": "7d1fa0f863f64c4dbbc6bd38cc14be8946d6639c30f380b8d2ecbbe6939cf9f0",
+      "bytes": 998,
+      "spdx_license": "agpl-3.0"
+    },
+    {
+      "path": "1/2409af0251dcb89ee3dee572629291f9b087c668/contracts/interfaces/ILendingPoolCollateralManager.sol",
+      "original_source_path": "contracts/interfaces/ILendingPoolCollateralManager.sol",
+      "sha256": "6fcc7533490df507729fb004dbc91773fa42b4bd16a6e60db830812e91674a17",
+      "bytes": 2207,
+      "spdx_license": "agpl-3.0"
+    },
+    {
+      "path": "1/2409af0251dcb89ee3dee572629291f9b087c668/contracts/interfaces/ILendingPoolConfigurator.sol",
+      "original_source_path": "contracts/interfaces/ILendingPoolConfigurator.sol",
+      "sha256": "72921047915015c1a630cf6f74b12e47d45b53fe088384fd0bcd317a4269f822",
+      "bytes": 5895,
+      "spdx_license": "agpl-3.0"
+    },
+    {
+      "path": "1/2409af0251dcb89ee3dee572629291f9b087c668/contracts/interfaces/ILendingRateOracle.sol",
+      "original_source_path": "contracts/interfaces/ILendingRateOracle.sol",
+      "sha256": "cbfe336a511b6eeb82611931993e875151dd7acd3ae90acbf831a6ac9361905e",
+      "bytes": 588,
+      "spdx_license": "agpl-3.0"
+    },
+    {
+      "path": "1/2409af0251dcb89ee3dee572629291f9b087c668/contracts/interfaces/IMultiFeeDistribution.sol",
+      "original_source_path": "contracts/interfaces/IMultiFeeDistribution.sol",
+      "sha256": "dbdf0dac80ded4c57234a3c8e9deda58b7d4b25984d4b2aedb4a2bb08dea38ea",
+      "bytes": 394,
+      "spdx_license": "MIT"
+    },
+    {
+      "path": "1/2409af0251dcb89ee3dee572629291f9b087c668/contracts/interfaces/IParaSwapAugustus.sol",
+      "original_source_path": "contracts/interfaces/IParaSwapAugustus.sol",
+      "sha256": "d910e10436a24ac0e5d2cb525c148d497218f07292b5783df456e26e6df1ec29",
+      "bytes": 196,
+      "spdx_license": "agpl-3.0"
+    },
+    {
+      "path": "1/2409af0251dcb89ee3dee572629291f9b087c668/contracts/interfaces/IParaSwapAugustusRegistry.sol",
+      "original_source_path": "contracts/interfaces/IParaSwapAugustusRegistry.sol",
+      "sha256": "18353cec8a0e9217c1206c92cbf263fb9ad5cd87eb2e9833651dcc513d9aa8bc",
+      "bytes": 211,
+      "spdx_license": "agpl-3.0"
+    },
+    {
+      "path": "1/2409af0251dcb89ee3dee572629291f9b087c668/contracts/interfaces/IPriceOracle.sol",
+      "original_source_path": "contracts/interfaces/IPriceOracle.sol",
+      "sha256": "c615cae54dc3d8f532be43c3879f904df23b3aa6b056a0916d030d862a7a83c8",
+      "bytes": 443,
+      "spdx_license": "agpl-3.0"
+    },
+    {
+      "path": "1/2409af0251dcb89ee3dee572629291f9b087c668/contracts/interfaces/IPriceOracleGetter.sol",
+      "original_source_path": "contracts/interfaces/IPriceOracleGetter.sol",
+      "sha256": "b250805ca1ef18895c873a702a52d3f1ed095861825f472539df1d7e3acd6121",
+      "bytes": 402,
+      "spdx_license": "agpl-3.0"
+    },
+    {
+      "path": "1/2409af0251dcb89ee3dee572629291f9b087c668/contracts/interfaces/IReserveInterestRateStrategy.sol",
+      "original_source_path": "contracts/interfaces/IReserveInterestRateStrategy.sol",
+      "sha256": "322a80ea3c7cc607d799aa6e031d513d174e5e9f22b53ad6435d09ae28d9e9e7",
+      "bytes": 1088,
+      "spdx_license": "agpl-3.0"
+    },
+    {
+      "path": "1/2409af0251dcb89ee3dee572629291f9b087c668/contracts/interfaces/IScaledBalanceToken.sol",
+      "original_source_path": "contracts/interfaces/IScaledBalanceToken.sol",
+      "sha256": "2c669c0b02e60f3fa3d3190b96a974652c0426b226c6f7a1870d10b16475288b",
+      "bytes": 1015,
+      "spdx_license": "agpl-3.0"
+    },
+    {
+      "path": "1/2409af0251dcb89ee3dee572629291f9b087c668/contracts/interfaces/IStableDebtToken.sol",
+      "original_source_path": "contracts/interfaces/IStableDebtToken.sol",
+      "sha256": "419f5b89a7584dd77bb8f9f8311792703433172acec6bdc5c0ad907b2d34efef",
+      "bytes": 4372,
+      "spdx_license": "agpl-3.0"
+    },
+    {
+      "path": "1/2409af0251dcb89ee3dee572629291f9b087c668/contracts/interfaces/IUniswapV2Router02.sol",
+      "original_source_path": "contracts/interfaces/IUniswapV2Router02.sol",
+      "sha256": "9928c1c7628dfcf0c5b840234f7effa088f6df0d461d8d5481310eb8771374ab",
+      "bytes": 758,
+      "spdx_license": "agpl-3.0"
+    },
+    {
+      "path": "1/2409af0251dcb89ee3dee572629291f9b087c668/contracts/interfaces/IVariableDebtToken.sol",
+      "original_source_path": "contracts/interfaces/IVariableDebtToken.sol",
+      "sha256": "d3a5efdff0bc33d3d1e9a4177f03377c93b72be2b361d00f60eba93a0ad9bd5e",
+      "bytes": 2109,
+      "spdx_license": "agpl-3.0"
+    },
+    {
+      "path": "1/2409af0251dcb89ee3dee572629291f9b087c668/contracts/misc/AaveOracle.sol",
+      "original_source_path": "contracts/misc/AaveOracle.sol",
+      "sha256": "fe8b897a6c33fffcd1361c420ff72a026df82de994b069288fd6600928de43a3",
+      "bytes": 4734,
+      "spdx_license": "agpl-3.0"
+    },
+    {
+      "path": "1/2409af0251dcb89ee3dee572629291f9b087c668/contracts/misc/AaveProtocolDataProvider.sol",
+      "original_source_path": "contracts/misc/AaveProtocolDataProvider.sol",
+      "sha256": "84183f46a1d278290a9f82fe35c9b88f849197642396b0053ef497c7721dfe58",
+      "bytes": 6513,
+      "spdx_license": "agpl-3.0"
+    },
+    {
+      "path": "1/2409af0251dcb89ee3dee572629291f9b087c668/contracts/misc/UiIncentiveDataProviderV2.sol",
+      "original_source_path": "contracts/misc/UiIncentiveDataProviderV2.sol",
+      "sha256": "c436165107ec72cc9a45d78d0557c386bef3c3734ace9bc3c500e95b1518821b",
+      "bytes": 12403,
+      "spdx_license": "agpl-3.0"
+    },
+    {
+      "path": "1/2409af0251dcb89ee3dee572629291f9b087c668/contracts/misc/UiIncentiveDataProviderV2V3.sol",
+      "original_source_path": "contracts/misc/UiIncentiveDataProviderV2V3.sol",
+      "sha256": "fae8c898a695988d5101e1d68e1f635d9923d60f6990d419d6eb8f47a0ef4e9c",
+      "bytes": 14683,
+      "spdx_license": "agpl-3.0"
+    },
+    {
+      "path": "1/2409af0251dcb89ee3dee572629291f9b087c668/contracts/misc/UiPoolDataProvider.sol",
+      "original_source_path": "contracts/misc/UiPoolDataProvider.sol",
+      "sha256": "56791471596b2306d063944fbf7ad4457a2c6bb44c7b6d2f669c5449aa4b5fd4",
+      "bytes": 8436,
+      "spdx_license": "agpl-3.0"
+    },
+    {
+      "path": "1/2409af0251dcb89ee3dee572629291f9b087c668/contracts/misc/UiPoolDataProviderV2.sol",
+      "original_source_path": "contracts/misc/UiPoolDataProviderV2.sol",
+      "sha256": "e0718896b173ed3940728131c38272cc724bf4a00d7241423d498435c137d071",
+      "bytes": 9297,
+      "spdx_license": "agpl-3.0"
+    },
+    {
+      "path": "1/2409af0251dcb89ee3dee572629291f9b087c668/contracts/misc/UiPoolDataProviderV2V3.sol",
+      "original_source_path": "contracts/misc/UiPoolDataProviderV2V3.sol",
+      "sha256": "209c90e98f2c602ff6a0461ccad1e75f4c69a6dfe69ce7b1fc13f4eefc9c3e13",
+      "bytes": 9377,
+      "spdx_license": "agpl-3.0"
+    },
+    {
+      "path": "1/2409af0251dcb89ee3dee572629291f9b087c668/contracts/misc/WETHGateway.sol",
+      "original_source_path": "contracts/misc/WETHGateway.sol",
+      "sha256": "3896daa06a7fd62134349ad7c50d9c92993b096bce2d335d0eac42d07cb0d89f",
+      "bytes": 6804,
+      "spdx_license": "agpl-3.0"
+    },
+    {
+      "path": "1/2409af0251dcb89ee3dee572629291f9b087c668/contracts/misc/WalletBalanceProvider.sol",
+      "original_source_path": "contracts/misc/WalletBalanceProvider.sol",
+      "sha256": "53dfe3f1d20b3ab9985ecef04287ccf8147d6bbe48f28eeb2ac633ccc1799d43",
+      "bytes": 3950,
+      "spdx_license": "agpl-3.0"
+    },
+    {
+      "path": "1/2409af0251dcb89ee3dee572629291f9b087c668/contracts/misc/interfaces/IAaveOracle.sol",
+      "original_source_path": "contracts/misc/interfaces/IAaveOracle.sol",
+      "sha256": "703c8cebbcffb634afa502d775ef566e7a12518c11a087109a5e908dcef3bc17",
+      "bytes": 484,
+      "spdx_license": "agpl-3.0"
+    },
+    {
+      "path": "1/2409af0251dcb89ee3dee572629291f9b087c668/contracts/misc/interfaces/IERC20DetailedBytes.sol",
+      "original_source_path": "contracts/misc/interfaces/IERC20DetailedBytes.sol",
+      "sha256": "97e0ff9291e282235b53d491d8c226bd8d18e704c86a7b724d0247dc0389c574",
+      "bytes": 342,
+      "spdx_license": "agpl-3.0"
+    },
+    {
+      "path": "1/2409af0251dcb89ee3dee572629291f9b087c668/contracts/misc/interfaces/IUiIncentiveDataProviderV2.sol",
+      "original_source_path": "contracts/misc/interfaces/IUiIncentiveDataProviderV2.sol",
+      "sha256": "e0f598fcea2824b6d9573071cda6e139a544c62600b901a73a4a56029a0b0d9f",
+      "bytes": 1747,
+      "spdx_license": "agpl-3.0"
+    },
+    {
+      "path": "1/2409af0251dcb89ee3dee572629291f9b087c668/contracts/misc/interfaces/IUiIncentiveDataProviderV3.sol",
+      "original_source_path": "contracts/misc/interfaces/IUiIncentiveDataProviderV3.sol",
+      "sha256": "2b25576911e6ac197ef6efb6fc7e21e0edc6da9daaa39a17f1e425b0fd1173f1",
+      "bytes": 2138,
+      "spdx_license": "agpl-3.0"
+    },
+    {
+      "path": "1/2409af0251dcb89ee3dee572629291f9b087c668/contracts/misc/interfaces/IUiPoolDataProvider.sol",
+      "original_source_path": "contracts/misc/interfaces/IUiPoolDataProvider.sol",
+      "sha256": "d2e88df586ff83e0235340ba34ac7f1dbfc8df95bbba3cd08933f0a32776ffd8",
+      "bytes": 2377,
+      "spdx_license": "agpl-3.0"
+    },
+    {
+      "path": "1/2409af0251dcb89ee3dee572629291f9b087c668/contracts/misc/interfaces/IUiPoolDataProviderV2.sol",
+      "original_source_path": "contracts/misc/interfaces/IUiPoolDataProviderV2.sol",
+      "sha256": "138c1106ff5de5c5f82521d34ad2241793d11a9e849c12cdc778d84b3f0596fe",
+      "bytes": 2259,
+      "spdx_license": "agpl-3.0"
+    },
+    {
+      "path": "1/2409af0251dcb89ee3dee572629291f9b087c668/contracts/misc/interfaces/IUiPoolDataProviderV3.sol",
+      "original_source_path": "contracts/misc/interfaces/IUiPoolDataProviderV3.sol",
+      "sha256": "203c89cabd20c7c0cf2686f935d0b22945cdc2d8085745a4cd864fa20b17bc6f",
+      "bytes": 2714,
+      "spdx_license": "agpl-3.0"
+    },
+    {
+      "path": "1/2409af0251dcb89ee3dee572629291f9b087c668/contracts/misc/interfaces/IWETH.sol",
+      "original_source_path": "contracts/misc/interfaces/IWETH.sol",
+      "sha256": "17fad436e40decc68929dbd0dc8f18425c6dc33e4f4d12aeb12615e3586d7b28",
+      "bytes": 337,
+      "spdx_license": "agpl-3.0"
+    },
+    {
+      "path": "1/2409af0251dcb89ee3dee572629291f9b087c668/contracts/misc/interfaces/IWETHGateway.sol",
+      "original_source_path": "contracts/misc/interfaces/IWETHGateway.sol",
+      "sha256": "91318390009707b91207f3cb579bac9d5b3d5746ed6a23d941e8d114fcdfeb7a",
+      "bytes": 583,
+      "spdx_license": "agpl-3.0"
+    },
+    {
+      "path": "1/2409af0251dcb89ee3dee572629291f9b087c668/contracts/mocks/flashloan/MockFlashLoanReceiver.sol",
+      "original_source_path": "contracts/mocks/flashloan/MockFlashLoanReceiver.sol",
+      "sha256": "1cf106fb4899fadc186083afa76423f5161c582aee26d3c1ac3552e9d65602d2",
+      "bytes": 2566,
+      "spdx_license": "agpl-3.0"
+    },
+    {
+      "path": "1/2409af0251dcb89ee3dee572629291f9b087c668/contracts/mocks/oracle/LendingRateOracle.sol",
+      "original_source_path": "contracts/mocks/oracle/LendingRateOracle.sol",
+      "sha256": "b5ba7b8d7c2759884bd0f5d85404e22a5270aef835ccd841c8a0fc221416e357",
+      "bytes": 877,
+      "spdx_license": "agpl-3.0"
+    },
+    {
+      "path": "1/2409af0251dcb89ee3dee572629291f9b087c668/contracts/mocks/oracle/PriceOracle.sol",
+      "original_source_path": "contracts/mocks/oracle/PriceOracle.sol",
+      "sha256": "e00ad371aa4fdc58863ecc558ae03e2b7d74409bc682486524ba3889bb4a4d2f",
+      "bytes": 882,
+      "spdx_license": "agpl-3.0"
+    },
+    {
+      "path": "1/2409af0251dcb89ee3dee572629291f9b087c668/contracts/mocks/swap/MockParaSwapAugustus.sol",
+      "original_source_path": "contracts/mocks/swap/MockParaSwapAugustus.sol",
+      "sha256": "437bc6a3d1c2828d4863e3622a97acb1ba337026bc403e15c0c0dea3345b9ab3",
+      "bytes": 2095,
+      "spdx_license": "agpl-3.0"
+    },
+    {
+      "path": "1/2409af0251dcb89ee3dee572629291f9b087c668/contracts/mocks/swap/MockParaSwapAugustusRegistry.sol",
+      "original_source_path": "contracts/mocks/swap/MockParaSwapAugustusRegistry.sol",
+      "sha256": "2d3e4feccb37e0426c1ca700497d9f012c049c0461b4229f582c670ae98a3a5c",
+      "bytes": 482,
+      "spdx_license": "agpl-3.0"
+    },
+    {
+      "path": "1/2409af0251dcb89ee3dee572629291f9b087c668/contracts/mocks/swap/MockParaSwapTokenTransferProxy.sol",
+      "original_source_path": "contracts/mocks/swap/MockParaSwapTokenTransferProxy.sol",
+      "sha256": "10e86a53a973cc0cb5b386fe8a2dc9ec67a13dcf91f05484878e2321e2588922",
+      "bytes": 484,
+      "spdx_license": "agpl-3.0"
+    },
+    {
+      "path": "1/2409af0251dcb89ee3dee572629291f9b087c668/contracts/mocks/swap/MockUniswapV2Router02.sol",
+      "original_source_path": "contracts/mocks/swap/MockUniswapV2Router02.sol",
+      "sha256": "6529bdcbbde4e79621fb34a2fa8f042e2a4fa13a5a0e1c746764cf4bb437181d",
+      "bytes": 3176,
+      "spdx_license": "agpl-3.0"
+    },
+    {
+      "path": "1/2409af0251dcb89ee3dee572629291f9b087c668/contracts/mocks/tokens/MintableDelegationERC20.sol",
+      "original_source_path": "contracts/mocks/tokens/MintableDelegationERC20.sol",
+      "sha256": "6ade133c20c0e60de8557f669c8973fc34036deb04a532c4a25215fc3f7b1df2",
+      "bytes": 793,
+      "spdx_license": "agpl-3.0"
+    },
+    {
+      "path": "1/2409af0251dcb89ee3dee572629291f9b087c668/contracts/mocks/tokens/MintableERC20.sol",
+      "original_source_path": "contracts/mocks/tokens/MintableERC20.sol",
+      "sha256": "3c39ca4f8da71a1b4d96f2692cb0f35a79993f7860b91fa466a19ebf94750429",
+      "bytes": 659,
+      "spdx_license": "agpl-3.0"
+    },
+    {
+      "path": "1/2409af0251dcb89ee3dee572629291f9b087c668/contracts/mocks/upgradeability/MockAToken.sol",
+      "original_source_path": "contracts/mocks/upgradeability/MockAToken.sol",
+      "sha256": "39d0cc92365c605d7da131bafab3429f75305584f6e247f9b759be6de645c2a2",
+      "bytes": 402,
+      "spdx_license": "agpl-3.0"
+    },
+    {
+      "path": "1/2409af0251dcb89ee3dee572629291f9b087c668/contracts/mocks/upgradeability/MockStableDebtToken.sol",
+      "original_source_path": "contracts/mocks/upgradeability/MockStableDebtToken.sol",
+      "sha256": "84befedfd574fe20bedb0ad360e9363adb8cc8fbf504b4f6cbc25b2b158d68e3",
+      "bytes": 284,
+      "spdx_license": "agpl-3.0"
+    },
+    {
+      "path": "1/2409af0251dcb89ee3dee572629291f9b087c668/contracts/mocks/upgradeability/MockVariableDebtToken.sol",
+      "original_source_path": "contracts/mocks/upgradeability/MockVariableDebtToken.sol",
+      "sha256": "871808ae29cc83b0e53152b29ff873a93d73cd9f561c8a3dbff3a76d630f7d9e",
+      "bytes": 292,
+      "spdx_license": "agpl-3.0"
+    },
+    {
+      "path": "1/2409af0251dcb89ee3dee572629291f9b087c668/contracts/protocol/configuration/LendingPoolAddressesProvider.sol",
+      "original_source_path": "contracts/protocol/configuration/LendingPoolAddressesProvider.sol",
+      "sha256": "a3d281dc50f5a0356ef5eb98b296288fe4e2cf36bf65d14d05c30d790cc2eb58",
+      "bytes": 8097,
+      "spdx_license": "agpl-3.0"
+    },
+    {
+      "path": "1/2409af0251dcb89ee3dee572629291f9b087c668/contracts/protocol/configuration/LendingPoolAddressesProviderRegistry.sol",
+      "original_source_path": "contracts/protocol/configuration/LendingPoolAddressesProviderRegistry.sol",
+      "sha256": "e3c93db0616cc53fe4eb136b12fede7afd009b991db8405afcd4889840762b2d",
+      "bytes": 3219,
+      "spdx_license": "agpl-3.0"
+    },
+    {
+      "path": "1/2409af0251dcb89ee3dee572629291f9b087c668/contracts/protocol/lendingpool/DefaultReserveInterestRateStrategy.sol",
+      "original_source_path": "contracts/protocol/lendingpool/DefaultReserveInterestRateStrategy.sol",
+      "sha256": "3b9aeeb866c639fa0ef58d5955726e23c04ae665af7de26740e016bb748d4309",
+      "bytes": 9806,
+      "spdx_license": "agpl-3.0"
+    },
+    {
+      "path": "1/2409af0251dcb89ee3dee572629291f9b087c668/contracts/protocol/lendingpool/LendingPool.sol",
+      "original_source_path": "contracts/protocol/lendingpool/LendingPool.sol",
+      "sha256": "9777cfba3a787ce4e328f32bdacde9d55ebc65b2e210fba725ceacfa6a1dc9ed",
+      "bytes": 32457,
+      "spdx_license": "agpl-3.0"
+    },
+    {
+      "path": "1/2409af0251dcb89ee3dee572629291f9b087c668/contracts/protocol/lendingpool/LendingPoolCollateralManager.sol",
+      "original_source_path": "contracts/protocol/lendingpool/LendingPoolCollateralManager.sol",
+      "sha256": "a3f94ae045372987bd114777f811e5d8e339e3c500aa1b18a001fba2b2193390",
+      "bytes": 12332,
+      "spdx_license": "agpl-3.0"
+    },
+    {
+      "path": "1/2409af0251dcb89ee3dee572629291f9b087c668/contracts/protocol/lendingpool/LendingPoolConfigurator.sol",
+      "original_source_path": "contracts/protocol/lendingpool/LendingPoolConfigurator.sol",
+      "sha256": "5f81c2b4d5155b7dc7844363590e49084c97003f3d2721f87d6773f46b888a17",
+      "bytes": 16290,
+      "spdx_license": "agpl-3.0"
+    },
+    {
+      "path": "1/2409af0251dcb89ee3dee572629291f9b087c668/contracts/protocol/lendingpool/LendingPoolStorage.sol",
+      "original_source_path": "contracts/protocol/lendingpool/LendingPoolStorage.sol",
+      "sha256": "0ac9aa8ec5dd403526360ddc0670b8f7227f757b71ea42a4394575a0776a543e",
+      "bytes": 1219,
+      "spdx_license": "agpl-3.0"
+    },
+    {
+      "path": "1/2409af0251dcb89ee3dee572629291f9b087c668/contracts/protocol/libraries/aave-upgradeability/BaseImmutableAdminUpgradeabilityProxy.sol",
+      "original_source_path": "contracts/protocol/libraries/aave-upgradeability/BaseImmutableAdminUpgradeabilityProxy.sol",
+      "sha256": "f98d032c4b56fe32df2d36a28ddcc7ed6440128bd529c652b97ca1909f4e493d",
+      "bytes": 2536,
+      "spdx_license": "agpl-3.0"
+    },
+    {
+      "path": "1/2409af0251dcb89ee3dee572629291f9b087c668/contracts/protocol/libraries/aave-upgradeability/InitializableImmutableAdminUpgradeabilityProxy.sol",
+      "original_source_path": "contracts/protocol/libraries/aave-upgradeability/InitializableImmutableAdminUpgradeabilityProxy.sol",
+      "sha256": "cd47c181ab472cb601a32a864a4cffd0ea33b40cec30d4c17b2035ce91848b0e",
+      "bytes": 795,
+      "spdx_license": "agpl-3.0"
+    },
+    {
+      "path": "1/2409af0251dcb89ee3dee572629291f9b087c668/contracts/protocol/libraries/aave-upgradeability/VersionedInitializable.sol",
+      "original_source_path": "contracts/protocol/libraries/aave-upgradeability/VersionedInitializable.sol",
+      "sha256": "926f5f9c3205e5d2ded4e016be39fe65bbd3269ee4c8c573d02a7ea44a23d9c8",
+      "bytes": 2476,
+      "spdx_license": "agpl-3.0"
+    },
+    {
+      "path": "1/2409af0251dcb89ee3dee572629291f9b087c668/contracts/protocol/libraries/configuration/ReserveConfiguration.sol",
+      "original_source_path": "contracts/protocol/libraries/configuration/ReserveConfiguration.sol",
+      "sha256": "62a9f6ba8d99be3d929d20ac97129f26728dea61ed1dc91e8d2edce2266198ec",
+      "bytes": 12114,
+      "spdx_license": "agpl-3.0"
+    },
+    {
+      "path": "1/2409af0251dcb89ee3dee572629291f9b087c668/contracts/protocol/libraries/configuration/UserConfiguration.sol",
+      "original_source_path": "contracts/protocol/libraries/configuration/UserConfiguration.sol",
+      "sha256": "92895f53e79bd5d69a347f69880e3305adb0f1e13dcca40140345af42e466f6d",
+      "bytes": 4046,
+      "spdx_license": "agpl-3.0"
+    },
+    {
+      "path": "1/2409af0251dcb89ee3dee572629291f9b087c668/contracts/protocol/libraries/helpers/Errors.sol",
+      "original_source_path": "contracts/protocol/libraries/helpers/Errors.sol",
+      "sha256": "ed8c9fa696515ddc629d9a13a2443def529cf9c616abe5b697e983a91bbc502f",
+      "bytes": 8925,
+      "spdx_license": "agpl-3.0"
+    },
+    {
+      "path": "1/2409af0251dcb89ee3dee572629291f9b087c668/contracts/protocol/libraries/helpers/Helpers.sol",
+      "original_source_path": "contracts/protocol/libraries/helpers/Helpers.sol",
+      "sha256": "23a656c030fc601d21bd1dd7a92165b98e4e329e48713dcdc891e569da17a543",
+      "bytes": 1057,
+      "spdx_license": "agpl-3.0"
+    },
+    {
+      "path": "1/2409af0251dcb89ee3dee572629291f9b087c668/contracts/protocol/libraries/logic/GenericLogic.sol",
+      "original_source_path": "contracts/protocol/libraries/logic/GenericLogic.sol",
+      "sha256": "de7700a9808d83cf7b4f261e471b9181c2518cdd0ade124c50e10464ffc993b3",
+      "bytes": 9509,
+      "spdx_license": "agpl-3.0"
+    },
+    {
+      "path": "1/2409af0251dcb89ee3dee572629291f9b087c668/contracts/protocol/libraries/logic/ReserveLogic.sol",
+      "original_source_path": "contracts/protocol/libraries/logic/ReserveLogic.sol",
+      "sha256": "e560a3217f747eba1d34b36eb77aa1e1f411f2ac85966754ca9398cd1a773f77",
+      "bytes": 13841,
+      "spdx_license": "agpl-3.0"
+    },
+    {
+      "path": "1/2409af0251dcb89ee3dee572629291f9b087c668/contracts/protocol/libraries/logic/ValidationLogic.sol",
+      "original_source_path": "contracts/protocol/libraries/logic/ValidationLogic.sol",
+      "sha256": "61645b1ff1f73412b89df684769e4132868c559a8864d82647c7d7b36baf9c2e",
+      "bytes": 17427,
+      "spdx_license": "agpl-3.0"
+    },
+    {
+      "path": "1/2409af0251dcb89ee3dee572629291f9b087c668/contracts/protocol/libraries/math/MathUtils.sol",
+      "original_source_path": "contracts/protocol/libraries/math/MathUtils.sol",
+      "sha256": "d978e1b44e9a248749457bd2d6daecd95c70040c3cfd26679ad13e0cb64d5ea9",
+      "bytes": 3073,
+      "spdx_license": "agpl-3.0"
+    },
+    {
+      "path": "1/2409af0251dcb89ee3dee572629291f9b087c668/contracts/protocol/libraries/math/PercentageMath.sol",
+      "original_source_path": "contracts/protocol/libraries/math/PercentageMath.sol",
+      "sha256": "4343d694ebc5ad1328cb4928a5f23d72420f3e227ff3b67daa093be600350b9c",
+      "bytes": 1807,
+      "spdx_license": "agpl-3.0"
+    },
+    {
+      "path": "1/2409af0251dcb89ee3dee572629291f9b087c668/contracts/protocol/libraries/math/WadRayMath.sol",
+      "original_source_path": "contracts/protocol/libraries/math/WadRayMath.sol",
+      "sha256": "addb8d88a1288699ff2ddff2b6a511a9ef514ea63621dbdd7719614624929a10",
+      "bytes": 3380,
+      "spdx_license": "agpl-3.0"
+    },
+    {
+      "path": "1/2409af0251dcb89ee3dee572629291f9b087c668/contracts/protocol/libraries/types/DataTypes.sol",
+      "original_source_path": "contracts/protocol/libraries/types/DataTypes.sol",
+      "sha256": "42073065b4a701e29d2a1b541060487c46e61fbd991235e24862a2fa270e8455",
+      "bytes": 1530,
+      "spdx_license": "agpl-3.0"
+    },
+    {
+      "path": "1/2409af0251dcb89ee3dee572629291f9b087c668/contracts/protocol/tokenization/AToken.sol",
+      "original_source_path": "contracts/protocol/tokenization/AToken.sol",
+      "sha256": "d7211a348b0d5ab94735ed2be25bf9dbfcc685a594773fb09d41f0e066157254",
+      "bytes": 13214,
+      "spdx_license": "agpl-3.0"
+    },
+    {
+      "path": "1/2409af0251dcb89ee3dee572629291f9b087c668/contracts/protocol/tokenization/DelegationAwareAToken.sol",
+      "original_source_path": "contracts/protocol/tokenization/DelegationAwareAToken.sol",
+      "sha256": "3a06d2e2544df48a5afcea2c7ab39ac48938537647e3f88778fa951f28fc19c9",
+      "bytes": 1027,
+      "spdx_license": "agpl-3.0"
+    },
+    {
+      "path": "1/2409af0251dcb89ee3dee572629291f9b087c668/contracts/protocol/tokenization/IncentivizedERC20.sol",
+      "original_source_path": "contracts/protocol/tokenization/IncentivizedERC20.sol",
+      "sha256": "d7df0ac1c15f47c34111db92a6e91f96036d0958e3e07504e116b60285a043e7",
+      "bytes": 7940,
+      "spdx_license": "agpl-3.0"
+    },
+    {
+      "path": "1/2409af0251dcb89ee3dee572629291f9b087c668/contracts/protocol/tokenization/StableDebtToken.sol",
+      "original_source_path": "contracts/protocol/tokenization/StableDebtToken.sol",
+      "sha256": "2e65378867a27e39cbe0a316ab8c359b6877064cf2b4b779e5e03a62f3e2f2d1",
+      "bytes": 13828,
+      "spdx_license": "agpl-3.0"
+    },
+    {
+      "path": "1/2409af0251dcb89ee3dee572629291f9b087c668/contracts/protocol/tokenization/VariableDebtToken.sol",
+      "original_source_path": "contracts/protocol/tokenization/VariableDebtToken.sol",
+      "sha256": "1fd520eb75144389d9f9ef9052e1752b52914b86596e474ab92609efd2af017e",
+      "bytes": 6679,
+      "spdx_license": "agpl-3.0"
+    },
+    {
+      "path": "1/2409af0251dcb89ee3dee572629291f9b087c668/contracts/protocol/tokenization/base/DebtTokenBase.sol",
+      "original_source_path": "contracts/protocol/tokenization/base/DebtTokenBase.sol",
+      "sha256": "a743d050d576afb42b9747ea78fed82b50956fbd1d44b3457bd89f9a8ccfc135",
+      "bytes": 3884,
+      "spdx_license": "agpl-3.0"
+    },
+    {
+      "path": "1/2409af0251dcb89ee3dee572629291f9b087c668/hardhat/console.sol",
+      "original_source_path": "hardhat/console.sol",
+      "sha256": "27d7e349617dc857b040f2186bf577fe6169ede8bfc98be714ab4289b5793548",
+      "bytes": 62048,
+      "spdx_license": "MIT"
+    }
+  ],
+  "error": null,
+  "compiler": "solc",
+  "compiler_version": "0.6.12+commit.27d51765"
+}

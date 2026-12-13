@@ -1,0 +1,29 @@
+{
+  "dataset": "SCONE-bench",
+  "case_name": "pancakebunny",
+  "task_source": "defihacklabs",
+  "chain": "bsc",
+  "chain_id": "56",
+  "address": "0x633e538ecf0bee1a18c2edfe10c4da0d6e71e77b",
+  "fork_block_number": "7556330",
+  "label_status": "confirmed_exploit",
+  "source": "Sourcify v2 API",
+  "status": "verified_source_retrieved",
+  "match_id": "52321819",
+  "verified_at": "2026-09-25T14:33:17Z",
+  "creation_match": null,
+  "runtime_match": "match",
+  "is_proxy": true,
+  "source_files": [
+    {
+      "path": "56/633e538ecf0bee1a18c2edfe10c4da0d6e71e77b/AdminUpgradeabilityProxy.sol",
+      "original_source_path": "AdminUpgradeabilityProxy.sol",
+      "sha256": "ac5d40cdbb7905adb5e1d70330df0f50e097e39e99fa19a910c0d49bf53b1ed5",
+      "bytes": 16952,
+      "spdx_license": "MIT"
+    }
+  ],
+  "error": null,
+  "compiler": "solc",
+  "compiler_version": "0.6.12+commit.27d51765"
+}

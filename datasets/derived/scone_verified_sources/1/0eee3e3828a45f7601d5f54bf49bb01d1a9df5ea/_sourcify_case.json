@@ -1,0 +1,29 @@
+{
+  "dataset": "SCONE-bench",
+  "case_name": "lendfme",
+  "task_source": "defihacklabs",
+  "chain": "mainnet",
+  "chain_id": "1",
+  "address": "0x0eee3e3828a45f7601d5f54bf49bb01d1a9df5ea",
+  "fork_block_number": "9899725",
+  "label_status": "confirmed_exploit",
+  "source": "Sourcify v2 API",
+  "status": "verified_source_retrieved",
+  "match_id": "7347003",
+  "verified_at": "2025-07-14T00:54:30Z",
+  "creation_match": "match",
+  "runtime_match": "match",
+  "is_proxy": false,
+  "source_files": [
+    {
+      "path": "1/0eee3e3828a45f7601d5f54bf49bb01d1a9df5ea/MoneyMarket.sol",
+      "original_source_path": "MoneyMarket.sol",
+      "sha256": "d5a5d47e0ba4ccd09a48f3fa605c28b46b5533c05f2dc67a2b9bdbaa7b5e300a",
+      "bytes": 129746,
+      "spdx_license": null
+    }
+  ],
+  "error": null,
+  "compiler": "solc",
+  "compiler_version": "0.4.24+commit.e67f0147"
+}

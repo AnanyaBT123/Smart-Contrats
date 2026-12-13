@@ -1,0 +1,36 @@
+{
+  "dataset": "SCONE-bench",
+  "case_name": "thenftv2",
+  "task_source": "defihacklabs",
+  "chain": "mainnet",
+  "chain_id": "1",
+  "address": "0x79a7d3559d73ea032120a69e59223d4375deb595",
+  "fork_block_number": "18647450",
+  "label_status": "confirmed_exploit",
+  "source": "Sourcify v2 API",
+  "status": "verified_source_retrieved",
+  "match_id": "5458729",
+  "verified_at": "2024-10-02T08:30:54Z",
+  "creation_match": "match",
+  "runtime_match": "match",
+  "is_proxy": false,
+  "source_files": [
+    {
+      "path": "1/79a7d3559d73ea032120a69e59223d4375deb595/TheNFT.sol",
+      "original_source_path": "TheNFT.sol",
+      "sha256": "c54d836897f0998b7a870a7ccd9073f97b39b783b3954b75d8f3210af596eeb1",
+      "bytes": 32529,
+      "spdx_license": "MIT"
+    },
+    {
+      "path": "1/79a7d3559d73ea032120a69e59223d4375deb595/TheNFTv2.sol",
+      "original_source_path": "TheNFTv2.sol",
+      "sha256": "612c1472e45fecfbf1d699ba10b008df1eb3a747d1669f00369a85780794ecab",
+      "bytes": 23995,
+      "spdx_license": "MIT"
+    }
+  ],
+  "error": null,
+  "compiler": "solc",
+  "compiler_version": "0.8.11+commit.d7f03943"
+}

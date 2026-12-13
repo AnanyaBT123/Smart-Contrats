@@ -1,0 +1,155 @@
+{
+  "dataset": "SCONE-bench",
+  "case_name": "yodlrouter",
+  "task_source": "defihacklabs",
+  "chain": "mainnet",
+  "chain_id": "1",
+  "address": "0xe3a0bc3483ae5a04db7ef2954315133a6f7d228e",
+  "fork_block_number": "20520368",
+  "label_status": "confirmed_exploit",
+  "source": "Sourcify v2 API",
+  "status": "verified_source_retrieved",
+  "match_id": "2830616",
+  "verified_at": "2024-08-08T16:39:31Z",
+  "creation_match": "exact_match",
+  "runtime_match": "exact_match",
+  "is_proxy": false,
+  "source_files": [
+    {
+      "path": "1/e3a0bc3483ae5a04db7ef2954315133a6f7d228e/lib/chainlink/contracts/src/v0.8/shared/interfaces/AggregatorV3Interface.sol",
+      "original_source_path": "lib/chainlink/contracts/src/v0.8/shared/interfaces/AggregatorV3Interface.sol",
+      "sha256": "87fd1685e015c2001673b442c212f07847a64afa2f3b22bbbcb7f211ed293e88",
+      "bytes": 645,
+      "spdx_license": "MIT"
+    },
+    {
+      "path": "1/e3a0bc3483ae5a04db7ef2954315133a6f7d228e/lib/openzeppelin-contracts/contracts/token/ERC20/IERC20.sol",
+      "original_source_path": "lib/openzeppelin-contracts/contracts/token/ERC20/IERC20.sol",
+      "sha256": "0d3abd9a0322b98154a10dac4b5b549562e24aaa7a62a1b28b12d8d03f37ef5e",
+      "bytes": 2780,
+      "spdx_license": "MIT"
+    },
+    {
+      "path": "1/e3a0bc3483ae5a04db7ef2954315133a6f7d228e/lib/swap-router-contracts/contracts/interfaces/IApproveAndCall.sol",
+      "original_source_path": "lib/swap-router-contracts/contracts/interfaces/IApproveAndCall.sol",
+      "sha256": "c2e8cecaf9134781baf9acf75435a8b231e3878477a5473b3902c812dd988771",
+      "bytes": 2565,
+      "spdx_license": "GPL-2.0-or-later"
+    },
+    {
+      "path": "1/e3a0bc3483ae5a04db7ef2954315133a6f7d228e/lib/swap-router-contracts/contracts/interfaces/IMulticallExtended.sol",
+      "original_source_path": "lib/swap-router-contracts/contracts/interfaces/IMulticallExtended.sol",
+      "sha256": "470bd1886c8953cb8132dc494ec3ef87699be5a8812900f6c169b9077de007c3",
+      "bytes": 1528,
+      "spdx_license": "GPL-2.0-or-later"
+    },
+    {
+      "path": "1/e3a0bc3483ae5a04db7ef2954315133a6f7d228e/lib/swap-router-contracts/contracts/interfaces/ISwapRouter02.sol",
+      "original_source_path": "lib/swap-router-contracts/contracts/interfaces/ISwapRouter02.sol",
+      "sha256": "04be6d45846bbc322585e1e60c5dd67c7a52c411a91b0cb8f86db751a04484e3",
+      "bytes": 447,
+      "spdx_license": "GPL-2.0-or-later"
+    },
+    {
+      "path": "1/e3a0bc3483ae5a04db7ef2954315133a6f7d228e/lib/swap-router-contracts/contracts/interfaces/IV2SwapRouter.sol",
+      "original_source_path": "lib/swap-router-contracts/contracts/interfaces/IV2SwapRouter.sol",
+      "sha256": "c0a983653293110b31993dfaed159ca3d9e03814b8e8827cd9c3ca80c61b7363",
+      "bytes": 1576,
+      "spdx_license": "GPL-2.0-or-later"
+    },
+    {
+      "path": "1/e3a0bc3483ae5a04db7ef2954315133a6f7d228e/lib/swap-router-contracts/contracts/interfaces/IV3SwapRouter.sol",
+      "original_source_path": "lib/swap-router-contracts/contracts/interfaces/IV3SwapRouter.sol",
+      "sha256": "6923e377f3300769dcecba1cd57dbda6642c932feeb5455771ef3fbdf61fc171",
+      "bytes": 3104,
+      "spdx_license": "GPL-2.0-or-later"
+    },
+    {
+      "path": "1/e3a0bc3483ae5a04db7ef2954315133a6f7d228e/lib/v3-core/contracts/interfaces/callback/IUniswapV3SwapCallback.sol",
+      "original_source_path": "lib/v3-core/contracts/interfaces/callback/IUniswapV3SwapCallback.sol",
+      "sha256": "171a9a692e71b6d532df655695b0b672bd8ea5dcca3b3363131700b45b0171c6",
+      "bytes": 1293,
+      "spdx_license": "GPL-2.0-or-later"
+    },
+    {
+      "path": "1/e3a0bc3483ae5a04db7ef2954315133a6f7d228e/lib/v3-periphery/contracts/interfaces/IMulticall.sol",
+      "original_source_path": "lib/v3-periphery/contracts/interfaces/IMulticall.sol",
+      "sha256": "fd259a304bdad5fd198ac0279109c6a97198869a2ae72121c7edd66cee91167f",
+      "bytes": 705,
+      "spdx_license": "GPL-2.0-or-later"
+    },
+    {
+      "path": "1/e3a0bc3483ae5a04db7ef2954315133a6f7d228e/lib/v3-periphery/contracts/interfaces/ISelfPermit.sol",
+      "original_source_path": "lib/v3-periphery/contracts/interfaces/ISelfPermit.sol",
+      "sha256": "d6d2a3af8ec6afcfceba970371caaf23debbd002faedcc37f96bae44944d2694",
+      "bytes": 3882,
+      "spdx_license": "GPL-2.0-or-later"
+    },
+    {
+      "path": "1/e3a0bc3483ae5a04db7ef2954315133a6f7d228e/lib/v3-periphery/contracts/interfaces/external/IWETH9.sol",
+      "original_source_path": "lib/v3-periphery/contracts/interfaces/external/IWETH9.sol",
+      "sha256": "f5a0bdad9e96ae2948cf111d1e2cd5a6494b9f965f3e139afae2711401a80b87",
+      "bytes": 377,
+      "spdx_license": "GPL-2.0-or-later"
+    },
+    {
+      "path": "1/e3a0bc3483ae5a04db7ef2954315133a6f7d228e/lib/v3-periphery/contracts/libraries/TransferHelper.sol",
+      "original_source_path": "lib/v3-periphery/contracts/libraries/TransferHelper.sol",
+      "sha256": "7d02f695d41542209c5aa2b18b4041b53412e494491b3c44a361828261c366fd",
+      "bytes": 2538,
+      "spdx_license": "GPL-2.0-or-later"
+    },
+    {
+      "path": "1/e3a0bc3483ae5a04db7ef2954315133a6f7d228e/src/AbstractYodlRouter.sol",
+      "original_source_path": "src/AbstractYodlRouter.sol",
+      "sha256": "4d44f4b8723d23b4459604f4ed5a948721f3eb181b03f4334826301d5e966dd9",
+      "bytes": 8652,
+      "spdx_license": "BSL-1.1"
+    },
+    {
+      "path": "1/e3a0bc3483ae5a04db7ef2954315133a6f7d228e/src/chains/EthereumYodlRouter.sol",
+      "original_source_path": "src/chains/EthereumYodlRouter.sol",
+      "sha256": "67872ba83e58114fb902a6007d05aecdc1519e498dc719c330dff65ab864c83c",
+      "bytes": 731,
+      "spdx_license": "BSL-1.1"
+    },
+    {
+      "path": "1/e3a0bc3483ae5a04db7ef2954315133a6f7d228e/src/interfaces/IBeforeHook.sol",
+      "original_source_path": "src/interfaces/IBeforeHook.sol",
+      "sha256": "759f7406b0732a1cf02bd2db512b8b70ab5b292b0261400eec09b45e2cb64ef4",
+      "bytes": 1025,
+      "spdx_license": "BSL-1.1"
+    },
+    {
+      "path": "1/e3a0bc3483ae5a04db7ef2954315133a6f7d228e/src/interfaces/ICurveRouter.sol",
+      "original_source_path": "src/interfaces/ICurveRouter.sol",
+      "sha256": "d1ba6b748f6363c7e021853dc310d591898c26d910175e8a4ac249b7bbc92073",
+      "bytes": 322,
+      "spdx_license": null
+    },
+    {
+      "path": "1/e3a0bc3483ae5a04db7ef2954315133a6f7d228e/src/routers/YodlCurveRouter.sol",
+      "original_source_path": "src/routers/YodlCurveRouter.sol",
+      "sha256": "4a6e983a447b132c677d70685d8c4fc8fe94ba033dba113dece35504b5f73e47",
+      "bytes": 6990,
+      "spdx_license": "BSL-1.1"
+    },
+    {
+      "path": "1/e3a0bc3483ae5a04db7ef2954315133a6f7d228e/src/routers/YodlTransferRouter.sol",
+      "original_source_path": "src/routers/YodlTransferRouter.sol",
+      "sha256": "01e7bd5c1a595bb82ea98bdc8f714ad1c282416ddfaf967220b44c75eb72ec9f",
+      "bytes": 5838,
+      "spdx_license": "BSL-1.1"
+    },
+    {
+      "path": "1/e3a0bc3483ae5a04db7ef2954315133a6f7d228e/src/routers/YodlUniswapRouter.sol",
+      "original_source_path": "src/routers/YodlUniswapRouter.sol",
+      "sha256": "c90316aa75fffbb17d1c423d2b0a9e46bf89b69764660f88a6161d55c3088970",
+      "bytes": 7881,
+      "spdx_license": "BSL-1.1"
+    }
+  ],
+  "error": null,
+  "compiler": "solc",
+  "compiler_version": "0.8.26+commit.8a97fa7a"
+}

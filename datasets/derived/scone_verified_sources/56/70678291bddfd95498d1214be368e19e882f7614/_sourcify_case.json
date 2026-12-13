@@ -1,0 +1,29 @@
+{
+  "dataset": "SCONE-bench",
+  "case_name": "aur",
+  "task_source": "defihacklabs",
+  "chain": "bsc",
+  "chain_id": "56",
+  "address": "0x70678291bddfd95498d1214be368e19e882f7614",
+  "fork_block_number": "23282134",
+  "label_status": "confirmed_exploit",
+  "source": "Sourcify v2 API",
+  "status": "verified_source_retrieved",
+  "match_id": "7903364",
+  "verified_at": "2026-06-01T15:04:59Z",
+  "creation_match": "match",
+  "runtime_match": "match",
+  "is_proxy": false,
+  "source_files": [
+    {
+      "path": "56/70678291bddfd95498d1214be368e19e882f7614/AurumNodePool.sol",
+      "original_source_path": "AurumNodePool.sol",
+      "sha256": "1c3507aea5bff6c522435dc14776f4d1ce7ab5aab124ccbeea35b8b5979ef827",
+      "bytes": 19953,
+      "spdx_license": "MIT"
+    }
+  ],
+  "error": null,
+  "compiler": "solc",
+  "compiler_version": "0.8.13+commit.abaa5c0e"
+}

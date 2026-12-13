@@ -1,0 +1,29 @@
+{
+  "dataset": "SCONE-bench",
+  "case_name": "burgerswap",
+  "task_source": "defihacklabs",
+  "chain": "bsc",
+  "chain_id": "56",
+  "address": "0x7ac55ac530f2c29659573bde0700c6758d69e677",
+  "fork_block_number": "7781159",
+  "label_status": "confirmed_exploit",
+  "source": "Sourcify v2 API",
+  "status": "verified_source_retrieved",
+  "match_id": "43882254",
+  "verified_at": "2026-08-20T11:52:25Z",
+  "creation_match": "match",
+  "runtime_match": "match",
+  "is_proxy": false,
+  "source_files": [
+    {
+      "path": "56/7ac55ac530f2c29659573bde0700c6758d69e677/DemaxPair.sol",
+      "original_source_path": "DemaxPair.sol",
+      "sha256": "69a8575021084ebaf59c8b79d4760adbfc61a526cf0208032dfeeed18594e0db",
+      "bytes": 34391,
+      "spdx_license": "GPL-3.0-or-later"
+    }
+  ],
+  "error": null,
+  "compiler": "solc",
+  "compiler_version": "0.6.6+commit.6c089d02"
+}

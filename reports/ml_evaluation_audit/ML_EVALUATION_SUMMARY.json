@@ -1,0 +1,1246 @@
+{
+  "generated_utc": "2026-12-01T18:49:43.043407+00:00",
+  "scope": "Investigation/evaluation only; no training, dataset, model, application, or synthetic-suite changes.",
+  "environment": {
+    "python": "3.13.1",
+    "pandas": "2.3.0",
+    "scikit_learn": "1.7.0"
+  },
+  "model": {
+    "target": "vulnerability-related condition reported by a source dataset",
+    "target_is_exploitability": false,
+    "features": [
+      "state_update_after_external_call",
+      "reentrancy_guard_present",
+      "external_call_present",
+      "uses_transfer_or_send",
+      "has_withdraw_function",
+      "has_modifier",
+      "function_count",
+      "loc"
+    ],
+    "recommended_model": "random_forest",
+    "saved_model_sha256": {
+      "random_forest.pkl": "66eff843ce88f3ef843c044069bcebc8f78f93526d187101208aa6c6901c20c9",
+      "logistic_regression.pkl": "932704367b03820370a96ff31965b54f65a6670d3b3b3129db20d80db3e8ab35"
+    },
+    "metadata_created_at": "2026-11-26T18:20:28.791342+00:00",
+    "training_csv_sha256": "733669a142a4540c17815844cdcb3b9f0d182de84e88f3e9fa4fd7acc86252ee",
+    "metadata_training_csv_sha256": "733669a142a4540c17815844cdcb3b9f0d182de84e88f3e9fa4fd7acc86252ee",
+    "saved_artifacts_match_metadata_eval": true
+  },
+  "split": {
+    "strategy": "deterministic content_sha256 group hash: int(SHA256(split_group) first 8 hex, 16) % 10 < 2 => test, else train",
+    "train_size": 2700,
+    "test_size": 699,
+    "train_class_counts": {
+      "1": 2219,
+      "0": 481
+    },
+    "test_class_counts": {
+      "1": 583,
+      "0": 116
+    },
+    "random_state_metadata": 42,
+    "random_state_used_for_split": false,
+    "exact_hash_overlap_groups": 0,
+    "split_group_overlap": 0,
+    "source_code_hash_mismatches": 0,
+    "source_rows_retrieved": 3382,
+    "source_read_failures": {
+      "DAppSCAN": 17
+    }
+  },
+  "leakage": {
+    "normalized_token_exact_duplicate_cross_split_groups": 6,
+    "normalized_duplicate_cross_split_contracts": 12,
+    "dappscan_project_folder_groups": 606,
+    "dappscan_project_folders_crossing_splits": 90,
+    "source_original_split_group_crossings": {
+      "paper1-annotated": 0,
+      "DAppSCAN": 0,
+      "SolidiFI-benchmark": 0,
+      "smartbugs-curated": 0
+    },
+    "unique_contracts_with_multiple_dataset_memberships": 142,
+    "near_duplicate_similarity_candidates": {
+      "candidate_pairs": 113,
+      "threshold": 0.95,
+      "method": "character 5-gram TF-IDF cosine nearest-neighbor screen on 3,382 retrievable holdout/train contracts",
+      "pairs_not_normalized_exact": 110,
+      "same_source_membership_pairs": 112,
+      "interpretation": "Screening candidates only; shared libraries/templates may dominate similarity. These are not counted as confirmed duplicate leakage without manual source-family verification."
+    },
+    "impact": "Mixed-split scores are not independent-source or project-generalization estimates. Confirmed normalized-source and same-project cross-split overlap can make results optimistic; quantify effect only with grouped re-evaluation, not an untrained counterfactual.",
+    "normalized_duplicate_examples": [
+      {
+        "contracts": [
+          {
+            "content_sha256": "d262eca649bfa1680f1b2c50b260d7d0b33eb15b8e37d2b659da46e32fd1819b",
+            "split": "train",
+            "source_records": [
+              {
+                "dataset": "paper1-annotated",
+                "path": "csvs/sample_of_interest_with_code.csv#row=225",
+                "label": 1,
+                "split": "train"
+              }
+            ]
+          },
+          {
+            "content_sha256": "e67df2f8a87eb117647cc30044f4f04bc294896d75ab022c7918c3bedab45acb",
+            "split": "test",
+            "source_records": [
+              {
+                "dataset": "paper1-annotated",
+                "path": "csvs/sample_of_interest_with_code.csv#row=1737",
+                "label": 1,
+                "split": "test"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "contracts": [
+          {
+            "content_sha256": "67fc9d0a9626d0ef95750893b88416eb92a6c0f9559de4ec1b605ece7d1e78a4",
+            "split": "train",
+            "source_records": [
+              {
+                "dataset": "paper1-annotated",
+                "path": "csvs/sample_of_interest_with_code.csv#row=1757",
+                "label": 1,
+                "split": "train"
+              }
+            ]
+          },
+          {
+            "content_sha256": "6da0c94c76ea179ea733d158ec2a07afa13267d8fd516c554953bb0932fc46fb",
+            "split": "test",
+            "source_records": [
+              {
+                "dataset": "paper1-annotated",
+                "path": "csvs/sample_of_interest_with_code.csv#row=1768",
+                "label": 1,
+                "split": "test"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "contracts": [
+          {
+            "content_sha256": "295dba1924e8d40f718aa97197ce45871ecae2cec07d13f1bc8ce4b887c06a19",
+            "split": "train",
+            "source_records": [
+              {
+                "dataset": "smartbugs-curated",
+                "path": "dataset/reentrancy/0x627fa62ccbb1c1b04ffaecd72a53e37fc0e17839.sol",
+                "label": 1,
+                "split": "train"
+              }
+            ]
+          },
+          {
+            "content_sha256": "db71d5e85c2a1b799885afdca80dfed9cfbe3f20b3e2851b8b1cc3c6a73913e7",
+            "split": "test",
+            "source_records": [
+              {
+                "dataset": "paper1-annotated",
+                "path": "csvs/sample_of_interest_with_code.csv#row=1562",
+                "label": 1,
+                "split": "test"
+              },
+              {
+                "dataset": "paper1-annotated",
+                "path": "csvs/sample_of_interest_with_code.csv#row=1609",
+                "label": 1,
+                "split": "test"
+              },
+              {
+                "dataset": "smartbugs-curated",
+                "path": "dataset/unchecked_low_level_calls/0x627fa62ccbb1c1b04ffaecd72a53e37fc0e17839.sol",
+                "label": 1,
+                "split": "test"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "contracts": [
+          {
+            "content_sha256": "5f627ece8c3996a2d1f1829fdebff24546d83ed58dc390148d0b89a384698848",
+            "split": "train",
+            "source_records": [
+              {
+                "dataset": "DAppSCAN",
+                "path": "DAppSCAN-source/contracts/Hacken-RedFox-V4/eth-bridge-contract-12b635b1a4425ee3cecd642b37423ddfadf8087b/ETHWAXBRIDGE.sol",
+                "label": 1,
+                "split": "train"
+              }
+            ]
+          },
+          {
+            "content_sha256": "e2acb0305a66c9d3551b993786f34688e9d581ccc2446625f8a497bdafcdfd02",
+            "split": "test",
+            "source_records": [
+              {
+                "dataset": "DAppSCAN",
+                "path": "DAppSCAN-source/contracts/Hacken-RedFox-V5/eth-bridge-contract-f0486c5e158bd29bc6280bc3844f7d689d4b7b19/contracts/ETHWAXBRIDGE.sol",
+                "label": 1,
+                "split": "test"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "contracts": [
+          {
+            "content_sha256": "f3190907e6aab14565ac2271f13c336bb7222700aa35e350c95d22de8c0fc8eb",
+            "split": "train",
+            "source_records": [
+              {
+                "dataset": "DAppSCAN",
+                "path": "DAppSCAN-source/contracts/ImmuneBytes-Aqar Chain-Final Audit Report/code/aq.sol",
+                "label": 1,
+                "split": "train"
+              }
+            ]
+          },
+          {
+            "content_sha256": "2365667dd59caadf02f19b2d8777d96ed1fcfed1889de7c3ba5d9939e27fc982",
+            "split": "test",
+            "source_records": [
+              {
+                "dataset": "DAppSCAN",
+                "path": "DAppSCAN-source/contracts/ImmuneBytes-Aqar Chain-Audit Report/code/aq.sol",
+                "label": 1,
+                "split": "test"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "contracts": [
+          {
+            "content_sha256": "4ea68747760bc20054d420828f797988b7cc74f4976aec7dddd35f928ca3957d",
+            "split": "train",
+            "source_records": [
+              {
+                "dataset": "DAppSCAN",
+                "path": "DAppSCAN-source/contracts/QuillAudits-BigDog Smart Contract/code/StandardToken.sol",
+                "label": 1,
+                "split": "train"
+              }
+            ]
+          },
+          {
+            "content_sha256": "249b781242a8918a9e28e06d49da55ee97ffa4afd85a1d501e32805fb17da50c",
+            "split": "test",
+            "source_records": [
+              {
+                "dataset": "DAppSCAN",
+                "path": "DAppSCAN-source/contracts/QuillAudits-Big League Smart Contract/code/StandardToken.sol",
+                "label": 1,
+                "split": "test"
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "sample_counts_by_source": {
+    "paper1-annotated": {
+      "train": {
+        "samples": 1699,
+        "positive": 1218,
+        "negative": 481
+      },
+      "test": {
+        "samples": 420,
+        "positive": 304,
+        "negative": 116
+      }
+    },
+    "DAppSCAN": {
+      "train": {
+        "samples": 731,
+        "positive": 731,
+        "negative": 0
+      },
+      "test": {
+        "samples": 205,
+        "positive": 205,
+        "negative": 0
+      }
+    },
+    "SolidiFI-benchmark": {
+      "train": {
+        "samples": 269,
+        "positive": 269,
+        "negative": 0
+      },
+      "test": {
+        "samples": 74,
+        "positive": 74,
+        "negative": 0
+      }
+    },
+    "smartbugs-curated": {
+      "train": {
+        "samples": 111,
+        "positive": 111,
+        "negative": 0
+      },
+      "test": {
+        "samples": 32,
+        "positive": 32,
+        "negative": 0
+      }
+    }
+  },
+  "saved_model_metrics": {
+    "random_forest": {
+      "n": 699,
+      "positive": 583,
+      "negative": 116,
+      "accuracy": 0.8354792560801144,
+      "precision": 0.8887043189368771,
+      "recall": 0.9176672384219554,
+      "f1": 0.9029535864978903,
+      "false_positive_rate": 0.5775862068965517,
+      "roc_auc": 0.8078828295972083,
+      "confusion_matrix": {
+        "tn": 49,
+        "fp": 67,
+        "fn": 48,
+        "tp": 535
+      }
+    },
+    "logistic_regression": {
+      "n": 699,
+      "positive": 583,
+      "negative": 116,
+      "accuracy": 0.6723891273247496,
+      "precision": 0.9154929577464789,
+      "recall": 0.6689536878216124,
+      "f1": 0.7730426164519326,
+      "false_positive_rate": 0.3103448275862069,
+      "roc_auc": 0.7278568048737211,
+      "confusion_matrix": {
+        "tn": 80,
+        "fp": 36,
+        "fn": 193,
+        "tp": 390
+      }
+    }
+  },
+  "source_wise_saved_model_metrics": {
+    "paper1-annotated": {
+      "random_forest": {
+        "n": 420,
+        "positive": 304,
+        "negative": 116,
+        "accuracy": 0.7833333333333333,
+        "precision": 0.8069164265129684,
+        "recall": 0.9210526315789473,
+        "f1": 0.8602150537634409,
+        "false_positive_rate": 0.5775862068965517,
+        "roc_auc": 0.8061053765880217,
+        "confusion_matrix": {
+          "tn": 49,
+          "fp": 67,
+          "fn": 24,
+          "tp": 280
+        }
+      },
+      "logistic_regression": {
+        "n": 420,
+        "positive": 304,
+        "negative": 116,
+        "accuracy": 0.7023809523809523,
+        "precision": 0.8565737051792829,
+        "recall": 0.7072368421052632,
+        "f1": 0.7747747747747747,
+        "false_positive_rate": 0.3103448275862069,
+        "roc_auc": 0.731695213248639,
+        "confusion_matrix": {
+          "tn": 80,
+          "fp": 36,
+          "fn": 89,
+          "tp": 215
+        }
+      }
+    },
+    "DAppSCAN": {
+      "random_forest": {
+        "n": 205,
+        "positive": 205,
+        "negative": 0,
+        "accuracy": 0.8829268292682927,
+        "precision": 1.0,
+        "recall": 0.8829268292682927,
+        "f1": 0.9378238341968912,
+        "false_positive_rate": null,
+        "roc_auc": null,
+        "confusion_matrix": {
+          "tn": 0,
+          "fp": 0,
+          "fn": 24,
+          "tp": 181
+        }
+      },
+      "logistic_regression": {
+        "n": 205,
+        "positive": 205,
+        "negative": 0,
+        "accuracy": 0.4926829268292683,
+        "precision": 1.0,
+        "recall": 0.4926829268292683,
+        "f1": 0.6601307189542484,
+        "false_positive_rate": null,
+        "roc_auc": null,
+        "confusion_matrix": {
+          "tn": 0,
+          "fp": 0,
+          "fn": 104,
+          "tp": 101
+        }
+      }
+    },
+    "SolidiFI-benchmark": {
+      "random_forest": {
+        "n": 74,
+        "positive": 74,
+        "negative": 0,
+        "accuracy": 1.0,
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0,
+        "false_positive_rate": null,
+        "roc_auc": null,
+        "confusion_matrix": {
+          "tn": 0,
+          "fp": 0,
+          "fn": 0,
+          "tp": 74
+        }
+      },
+      "logistic_regression": {
+        "n": 74,
+        "positive": 74,
+        "negative": 0,
+        "accuracy": 1.0,
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0,
+        "false_positive_rate": null,
+        "roc_auc": null,
+        "confusion_matrix": {
+          "tn": 0,
+          "fp": 0,
+          "fn": 0,
+          "tp": 74
+        }
+      }
+    },
+    "smartbugs-curated": {
+      "random_forest": {
+        "n": 32,
+        "positive": 32,
+        "negative": 0,
+        "accuracy": 0.84375,
+        "precision": 1.0,
+        "recall": 0.84375,
+        "f1": 0.9152542372881356,
+        "false_positive_rate": null,
+        "roc_auc": null,
+        "confusion_matrix": {
+          "tn": 0,
+          "fp": 0,
+          "fn": 5,
+          "tp": 27
+        }
+      },
+      "logistic_regression": {
+        "n": 32,
+        "positive": 32,
+        "negative": 0,
+        "accuracy": 0.625,
+        "precision": 1.0,
+        "recall": 0.625,
+        "f1": 0.7692307692307693,
+        "false_positive_rate": null,
+        "roc_auc": null,
+        "confusion_matrix": {
+          "tn": 0,
+          "fp": 0,
+          "fn": 12,
+          "tp": 20
+        }
+      }
+    }
+  },
+  "category_wise_binary_detection": [
+    {
+      "dataset_category": "DAppSCAN::SWC-100-Function Default Visibility",
+      "train_category_samples": 36,
+      "test_category_samples": 7,
+      "binary_positive_predictions": 5,
+      "binary_negative_predictions": 2,
+      "tp": 5,
+      "fn": 2,
+      "binary_recall": 0.7142857142857143,
+      "precision_f1_category_valid": false,
+      "note": "Binary model emits no category label; category-specific precision/F1 are not defined."
+    },
+    {
+      "dataset_category": "DAppSCAN::SWC-101-Integer Overflow and Underflow",
+      "train_category_samples": 104,
+      "test_category_samples": 34,
+      "binary_positive_predictions": 29,
+      "binary_negative_predictions": 5,
+      "tp": 29,
+      "fn": 5,
+      "binary_recall": 0.8529411764705882,
+      "precision_f1_category_valid": false,
+      "note": "Binary model emits no category label; category-specific precision/F1 are not defined."
+    },
+    {
+      "dataset_category": "DAppSCAN::SWC-102-Outdated Compiler Version",
+      "train_category_samples": 94,
+      "test_category_samples": 19,
+      "binary_positive_predictions": 18,
+      "binary_negative_predictions": 1,
+      "tp": 18,
+      "fn": 1,
+      "binary_recall": 0.9473684210526315,
+      "precision_f1_category_valid": false,
+      "note": "Binary model emits no category label; category-specific precision/F1 are not defined."
+    },
+    {
+      "dataset_category": "DAppSCAN::SWC-103-Floating Pragma",
+      "train_category_samples": 73,
+      "test_category_samples": 26,
+      "binary_positive_predictions": 24,
+      "binary_negative_predictions": 2,
+      "tp": 24,
+      "fn": 2,
+      "binary_recall": 0.9230769230769231,
+      "precision_f1_category_valid": false,
+      "note": "Binary model emits no category label; category-specific precision/F1 are not defined."
+    },
+    {
+      "dataset_category": "DAppSCAN::SWC-104-Unchecked Call Return Value",
+      "train_category_samples": 59,
+      "test_category_samples": 15,
+      "binary_positive_predictions": 15,
+      "binary_negative_predictions": 0,
+      "tp": 15,
+      "fn": 0,
+      "binary_recall": 1.0,
+      "precision_f1_category_valid": false,
+      "note": "Binary model emits no category label; category-specific precision/F1 are not defined."
+    },
+    {
+      "dataset_category": "DAppSCAN::SWC-105-Unprotected Ether Withdrawal",
+      "train_category_samples": 28,
+      "test_category_samples": 10,
+      "binary_positive_predictions": 10,
+      "binary_negative_predictions": 0,
+      "tp": 10,
+      "fn": 0,
+      "binary_recall": 1.0,
+      "precision_f1_category_valid": false,
+      "note": "Binary model emits no category label; category-specific precision/F1 are not defined."
+    },
+    {
+      "dataset_category": "DAppSCAN::SWC-106-Unprotected SELFDESTRUCT Instruction",
+      "train_category_samples": 1,
+      "test_category_samples": 2,
+      "binary_positive_predictions": 2,
+      "binary_negative_predictions": 0,
+      "tp": 2,
+      "fn": 0,
+      "binary_recall": 1.0,
+      "precision_f1_category_valid": false,
+      "note": "Binary model emits no category label; category-specific precision/F1 are not defined."
+    },
+    {
+      "dataset_category": "DAppSCAN::SWC-107-Reentrancy",
+      "train_category_samples": 91,
+      "test_category_samples": 23,
+      "binary_positive_predictions": 21,
+      "binary_negative_predictions": 2,
+      "tp": 21,
+      "fn": 2,
+      "binary_recall": 0.9130434782608695,
+      "precision_f1_category_valid": false,
+      "note": "Binary model emits no category label; category-specific precision/F1 are not defined."
+    },
+    {
+      "dataset_category": "DAppSCAN::SWC-108-State Variable Default Visibility",
+      "train_category_samples": 22,
+      "test_category_samples": 9,
+      "binary_positive_predictions": 8,
+      "binary_negative_predictions": 1,
+      "tp": 8,
+      "fn": 1,
+      "binary_recall": 0.8888888888888888,
+      "precision_f1_category_valid": false,
+      "note": "Binary model emits no category label; category-specific precision/F1 are not defined."
+    },
+    {
+      "dataset_category": "DAppSCAN::SWC-109-Uninitialized Storage Pointer",
+      "train_category_samples": 1,
+      "test_category_samples": 0,
+      "binary_positive_predictions": 0,
+      "binary_negative_predictions": 0,
+      "tp": 0,
+      "fn": 0,
+      "binary_recall": null,
+      "precision_f1_category_valid": false,
+      "note": "Binary model emits no category label; category-specific precision/F1 are not defined."
+    },
+    {
+      "dataset_category": "DAppSCAN::SWC-110-Assert Violation",
+      "train_category_samples": 6,
+      "test_category_samples": 1,
+      "binary_positive_predictions": 1,
+      "binary_negative_predictions": 0,
+      "tp": 1,
+      "fn": 0,
+      "binary_recall": 1.0,
+      "precision_f1_category_valid": false,
+      "note": "Binary model emits no category label; category-specific precision/F1 are not defined."
+    },
+    {
+      "dataset_category": "DAppSCAN::SWC-111-Use of Deprecated Solidity Functions",
+      "train_category_samples": 4,
+      "test_category_samples": 3,
+      "binary_positive_predictions": 3,
+      "binary_negative_predictions": 0,
+      "tp": 3,
+      "fn": 0,
+      "binary_recall": 1.0,
+      "precision_f1_category_valid": false,
+      "note": "Binary model emits no category label; category-specific precision/F1 are not defined."
+    },
+    {
+      "dataset_category": "DAppSCAN::SWC-112-Delegatecall to Untrusted Callee",
+      "train_category_samples": 5,
+      "test_category_samples": 3,
+      "binary_positive_predictions": 2,
+      "binary_negative_predictions": 1,
+      "tp": 2,
+      "fn": 1,
+      "binary_recall": 0.6666666666666666,
+      "precision_f1_category_valid": false,
+      "note": "Binary model emits no category label; category-specific precision/F1 are not defined."
+    },
+    {
+      "dataset_category": "DAppSCAN::SWC-113-DoS with Failed Call",
+      "train_category_samples": 19,
+      "test_category_samples": 5,
+      "binary_positive_predictions": 5,
+      "binary_negative_predictions": 0,
+      "tp": 5,
+      "fn": 0,
+      "binary_recall": 1.0,
+      "precision_f1_category_valid": false,
+      "note": "Binary model emits no category label; category-specific precision/F1 are not defined."
+    },
+    {
+      "dataset_category": "DAppSCAN::SWC-114-Transaction Order Dependence",
+      "train_category_samples": 58,
+      "test_category_samples": 18,
+      "binary_positive_predictions": 15,
+      "binary_negative_predictions": 3,
+      "tp": 15,
+      "fn": 3,
+      "binary_recall": 0.8333333333333334,
+      "precision_f1_category_valid": false,
+      "note": "Binary model emits no category label; category-specific precision/F1 are not defined."
+    },
+    {
+      "dataset_category": "DAppSCAN::SWC-115-Authorization through tx.origin",
+      "train_category_samples": 5,
+      "test_category_samples": 2,
+      "binary_positive_predictions": 1,
+      "binary_negative_predictions": 1,
+      "tp": 1,
+      "fn": 1,
+      "binary_recall": 0.5,
+      "precision_f1_category_valid": false,
+      "note": "Binary model emits no category label; category-specific precision/F1 are not defined."
+    },
+    {
+      "dataset_category": "DAppSCAN::SWC-116-Block values as a proxy for time",
+      "train_category_samples": 28,
+      "test_category_samples": 8,
+      "binary_positive_predictions": 8,
+      "binary_negative_predictions": 0,
+      "tp": 8,
+      "fn": 0,
+      "binary_recall": 1.0,
+      "precision_f1_category_valid": false,
+      "note": "Binary model emits no category label; category-specific precision/F1 are not defined."
+    },
+    {
+      "dataset_category": "DAppSCAN::SWC-117-Signature Malleability",
+      "train_category_samples": 3,
+      "test_category_samples": 0,
+      "binary_positive_predictions": 0,
+      "binary_negative_predictions": 0,
+      "tp": 0,
+      "fn": 0,
+      "binary_recall": null,
+      "precision_f1_category_valid": false,
+      "note": "Binary model emits no category label; category-specific precision/F1 are not defined."
+    },
+    {
+      "dataset_category": "DAppSCAN::SWC-118-Incorrect Constructor Name",
+      "train_category_samples": 0,
+      "test_category_samples": 3,
+      "binary_positive_predictions": 3,
+      "binary_negative_predictions": 0,
+      "tp": 3,
+      "fn": 0,
+      "binary_recall": 1.0,
+      "precision_f1_category_valid": false,
+      "note": "Binary model emits no category label; category-specific precision/F1 are not defined."
+    },
+    {
+      "dataset_category": "DAppSCAN::SWC-119-Shadowing State Variables",
+      "train_category_samples": 16,
+      "test_category_samples": 6,
+      "binary_positive_predictions": 5,
+      "binary_negative_predictions": 1,
+      "tp": 5,
+      "fn": 1,
+      "binary_recall": 0.8333333333333334,
+      "precision_f1_category_valid": false,
+      "note": "Binary model emits no category label; category-specific precision/F1 are not defined."
+    },
+    {
+      "dataset_category": "DAppSCAN::SWC-120-Weak Sources of Randomness from Chain Attributes",
+      "train_category_samples": 11,
+      "test_category_samples": 2,
+      "binary_positive_predictions": 2,
+      "binary_negative_predictions": 0,
+      "tp": 2,
+      "fn": 0,
+      "binary_recall": 1.0,
+      "precision_f1_category_valid": false,
+      "note": "Binary model emits no category label; category-specific precision/F1 are not defined."
+    },
+    {
+      "dataset_category": "DAppSCAN::SWC-121-Missing Protection against Signature Replay Attacks",
+      "train_category_samples": 3,
+      "test_category_samples": 0,
+      "binary_positive_predictions": 0,
+      "binary_negative_predictions": 0,
+      "tp": 0,
+      "fn": 0,
+      "binary_recall": null,
+      "precision_f1_category_valid": false,
+      "note": "Binary model emits no category label; category-specific precision/F1 are not defined."
+    },
+    {
+      "dataset_category": "DAppSCAN::SWC-122-Lack of Proper Signature Verification",
+      "train_category_samples": 4,
+      "test_category_samples": 1,
+      "binary_positive_predictions": 1,
+      "binary_negative_predictions": 0,
+      "tp": 1,
+      "fn": 0,
+      "binary_recall": 1.0,
+      "precision_f1_category_valid": false,
+      "note": "Binary model emits no category label; category-specific precision/F1 are not defined."
+    },
+    {
+      "dataset_category": "DAppSCAN::SWC-123-Requirement Violation",
+      "train_category_samples": 9,
+      "test_category_samples": 4,
+      "binary_positive_predictions": 3,
+      "binary_negative_predictions": 1,
+      "tp": 3,
+      "fn": 1,
+      "binary_recall": 0.75,
+      "precision_f1_category_valid": false,
+      "note": "Binary model emits no category label; category-specific precision/F1 are not defined."
+    },
+    {
+      "dataset_category": "DAppSCAN::SWC-124-Write to Arbitrary Storage Location",
+      "train_category_samples": 5,
+      "test_category_samples": 0,
+      "binary_positive_predictions": 0,
+      "binary_negative_predictions": 0,
+      "tp": 0,
+      "fn": 0,
+      "binary_recall": null,
+      "precision_f1_category_valid": false,
+      "note": "Binary model emits no category label; category-specific precision/F1 are not defined."
+    },
+    {
+      "dataset_category": "DAppSCAN::SWC-125-Incorrect Inheritance Order",
+      "train_category_samples": 2,
+      "test_category_samples": 2,
+      "binary_positive_predictions": 1,
+      "binary_negative_predictions": 1,
+      "tp": 1,
+      "fn": 1,
+      "binary_recall": 0.5,
+      "precision_f1_category_valid": false,
+      "note": "Binary model emits no category label; category-specific precision/F1 are not defined."
+    },
+    {
+      "dataset_category": "DAppSCAN::SWC-126-Insufficient Gas Griefing",
+      "train_category_samples": 7,
+      "test_category_samples": 2,
+      "binary_positive_predictions": 2,
+      "binary_negative_predictions": 0,
+      "tp": 2,
+      "fn": 0,
+      "binary_recall": 1.0,
+      "precision_f1_category_valid": false,
+      "note": "Binary model emits no category label; category-specific precision/F1 are not defined."
+    },
+    {
+      "dataset_category": "DAppSCAN::SWC-128-DoS With Block Gas Limit",
+      "train_category_samples": 63,
+      "test_category_samples": 13,
+      "binary_positive_predictions": 13,
+      "binary_negative_predictions": 0,
+      "tp": 13,
+      "fn": 0,
+      "binary_recall": 1.0,
+      "precision_f1_category_valid": false,
+      "note": "Binary model emits no category label; category-specific precision/F1 are not defined."
+    },
+    {
+      "dataset_category": "DAppSCAN::SWC-129-Typographical Error",
+      "train_category_samples": 7,
+      "test_category_samples": 4,
+      "binary_positive_predictions": 4,
+      "binary_negative_predictions": 0,
+      "tp": 4,
+      "fn": 0,
+      "binary_recall": 1.0,
+      "precision_f1_category_valid": false,
+      "note": "Binary model emits no category label; category-specific precision/F1 are not defined."
+    },
+    {
+      "dataset_category": "DAppSCAN::SWC-131-Presence of unused variables",
+      "train_category_samples": 31,
+      "test_category_samples": 10,
+      "binary_positive_predictions": 8,
+      "binary_negative_predictions": 2,
+      "tp": 8,
+      "fn": 2,
+      "binary_recall": 0.8,
+      "precision_f1_category_valid": false,
+      "note": "Binary model emits no category label; category-specific precision/F1 are not defined."
+    },
+    {
+      "dataset_category": "DAppSCAN::SWC-132-Unexpected Ether balance",
+      "train_category_samples": 2,
+      "test_category_samples": 0,
+      "binary_positive_predictions": 0,
+      "binary_negative_predictions": 0,
+      "tp": 0,
+      "fn": 0,
+      "binary_recall": null,
+      "precision_f1_category_valid": false,
+      "note": "Binary model emits no category label; category-specific precision/F1 are not defined."
+    },
+    {
+      "dataset_category": "DAppSCAN::SWC-133-Hash Collisions With Multiple Variable Length Arguments",
+      "train_category_samples": 3,
+      "test_category_samples": 0,
+      "binary_positive_predictions": 0,
+      "binary_negative_predictions": 0,
+      "tp": 0,
+      "fn": 0,
+      "binary_recall": null,
+      "precision_f1_category_valid": false,
+      "note": "Binary model emits no category label; category-specific precision/F1 are not defined."
+    },
+    {
+      "dataset_category": "DAppSCAN::SWC-134-Message call with hardcoded gas amount",
+      "train_category_samples": 6,
+      "test_category_samples": 1,
+      "binary_positive_predictions": 1,
+      "binary_negative_predictions": 0,
+      "tp": 1,
+      "fn": 0,
+      "binary_recall": 1.0,
+      "precision_f1_category_valid": false,
+      "note": "Binary model emits no category label; category-specific precision/F1 are not defined."
+    },
+    {
+      "dataset_category": "DAppSCAN::SWC-135-Code With No Effects",
+      "train_category_samples": 164,
+      "test_category_samples": 43,
+      "binary_positive_predictions": 36,
+      "binary_negative_predictions": 7,
+      "tp": 36,
+      "fn": 7,
+      "binary_recall": 0.8372093023255814,
+      "precision_f1_category_valid": false,
+      "note": "Binary model emits no category label; category-specific precision/F1 are not defined."
+    },
+    {
+      "dataset_category": "SolidiFI-benchmark::Overflow-Underflow",
+      "train_category_samples": 40,
+      "test_category_samples": 9,
+      "binary_positive_predictions": 9,
+      "binary_negative_predictions": 0,
+      "tp": 9,
+      "fn": 0,
+      "binary_recall": 1.0,
+      "precision_f1_category_valid": false,
+      "note": "Binary model emits no category label; category-specific precision/F1 are not defined."
+    },
+    {
+      "dataset_category": "SolidiFI-benchmark::Re+AC0-erntrancy",
+      "train_category_samples": 5,
+      "test_category_samples": 0,
+      "binary_positive_predictions": 0,
+      "binary_negative_predictions": 0,
+      "tp": 0,
+      "fn": 0,
+      "binary_recall": null,
+      "precision_f1_category_valid": false,
+      "note": "Binary model emits no category label; category-specific precision/F1 are not defined."
+    },
+    {
+      "dataset_category": "SolidiFI-benchmark::Re-erntrancy",
+      "train_category_samples": 35,
+      "test_category_samples": 9,
+      "binary_positive_predictions": 9,
+      "binary_negative_predictions": 0,
+      "tp": 9,
+      "fn": 0,
+      "binary_recall": 1.0,
+      "precision_f1_category_valid": false,
+      "note": "Binary model emits no category label; category-specific precision/F1 are not defined."
+    },
+    {
+      "dataset_category": "SolidiFI-benchmark::TOD",
+      "train_category_samples": 39,
+      "test_category_samples": 10,
+      "binary_positive_predictions": 10,
+      "binary_negative_predictions": 0,
+      "tp": 10,
+      "fn": 0,
+      "binary_recall": 1.0,
+      "precision_f1_category_valid": false,
+      "note": "Binary model emits no category label; category-specific precision/F1 are not defined."
+    },
+    {
+      "dataset_category": "SolidiFI-benchmark::Timestamp-Dependency",
+      "train_category_samples": 38,
+      "test_category_samples": 11,
+      "binary_positive_predictions": 11,
+      "binary_negative_predictions": 0,
+      "tp": 11,
+      "fn": 0,
+      "binary_recall": 1.0,
+      "precision_f1_category_valid": false,
+      "note": "Binary model emits no category label; category-specific precision/F1 are not defined."
+    },
+    {
+      "dataset_category": "SolidiFI-benchmark::Unchecked-Send",
+      "train_category_samples": 41,
+      "test_category_samples": 8,
+      "binary_positive_predictions": 8,
+      "binary_negative_predictions": 0,
+      "tp": 8,
+      "fn": 0,
+      "binary_recall": 1.0,
+      "precision_f1_category_valid": false,
+      "note": "Binary model emits no category label; category-specific precision/F1 are not defined."
+    },
+    {
+      "dataset_category": "SolidiFI-benchmark::Unhandled+AC0-Exceptions",
+      "train_category_samples": 1,
+      "test_category_samples": 1,
+      "binary_positive_predictions": 1,
+      "binary_negative_predictions": 0,
+      "tp": 1,
+      "fn": 0,
+      "binary_recall": 1.0,
+      "precision_f1_category_valid": false,
+      "note": "Binary model emits no category label; category-specific precision/F1 are not defined."
+    },
+    {
+      "dataset_category": "SolidiFI-benchmark::Unhandled-Exceptions",
+      "train_category_samples": 36,
+      "test_category_samples": 11,
+      "binary_positive_predictions": 11,
+      "binary_negative_predictions": 0,
+      "tp": 11,
+      "fn": 0,
+      "binary_recall": 1.0,
+      "precision_f1_category_valid": false,
+      "note": "Binary model emits no category label; category-specific precision/F1 are not defined."
+    },
+    {
+      "dataset_category": "SolidiFI-benchmark::tx.origin",
+      "train_category_samples": 34,
+      "test_category_samples": 15,
+      "binary_positive_predictions": 15,
+      "binary_negative_predictions": 0,
+      "tp": 15,
+      "fn": 0,
+      "binary_recall": 1.0,
+      "precision_f1_category_valid": false,
+      "note": "Binary model emits no category label; category-specific precision/F1 are not defined."
+    },
+    {
+      "dataset_category": "paper1-annotated::access_control",
+      "train_category_samples": 64,
+      "test_category_samples": 18,
+      "binary_positive_predictions": 14,
+      "binary_negative_predictions": 4,
+      "tp": 14,
+      "fn": 4,
+      "binary_recall": 0.7777777777777778,
+      "precision_f1_category_valid": false,
+      "note": "Binary model emits no category label; category-specific precision/F1 are not defined."
+    },
+    {
+      "dataset_category": "paper1-annotated::arithmetic",
+      "train_category_samples": 563,
+      "test_category_samples": 139,
+      "binary_positive_predictions": 128,
+      "binary_negative_predictions": 11,
+      "tp": 128,
+      "fn": 11,
+      "binary_recall": 0.920863309352518,
+      "precision_f1_category_valid": false,
+      "note": "Binary model emits no category label; category-specific precision/F1 are not defined."
+    },
+    {
+      "dataset_category": "paper1-annotated::bad_randomness",
+      "train_category_samples": 12,
+      "test_category_samples": 3,
+      "binary_positive_predictions": 3,
+      "binary_negative_predictions": 0,
+      "tp": 3,
+      "fn": 0,
+      "binary_recall": 1.0,
+      "precision_f1_category_valid": false,
+      "note": "Binary model emits no category label; category-specific precision/F1 are not defined."
+    },
+    {
+      "dataset_category": "paper1-annotated::denial_service",
+      "train_category_samples": 118,
+      "test_category_samples": 35,
+      "binary_positive_predictions": 32,
+      "binary_negative_predictions": 3,
+      "tp": 32,
+      "fn": 3,
+      "binary_recall": 0.9142857142857143,
+      "precision_f1_category_valid": false,
+      "note": "Binary model emits no category label; category-specific precision/F1 are not defined."
+    },
+    {
+      "dataset_category": "paper1-annotated::front_running",
+      "train_category_samples": 9,
+      "test_category_samples": 4,
+      "binary_positive_predictions": 3,
+      "binary_negative_predictions": 1,
+      "tp": 3,
+      "fn": 1,
+      "binary_recall": 0.75,
+      "precision_f1_category_valid": false,
+      "note": "Binary model emits no category label; category-specific precision/F1 are not defined."
+    },
+    {
+      "dataset_category": "paper1-annotated::reentrancy",
+      "train_category_samples": 60,
+      "test_category_samples": 17,
+      "binary_positive_predictions": 17,
+      "binary_negative_predictions": 0,
+      "tp": 17,
+      "fn": 0,
+      "binary_recall": 1.0,
+      "precision_f1_category_valid": false,
+      "note": "Binary model emits no category label; category-specific precision/F1 are not defined."
+    },
+    {
+      "dataset_category": "paper1-annotated::short_addresses",
+      "train_category_samples": 1,
+      "test_category_samples": 0,
+      "binary_positive_predictions": 0,
+      "binary_negative_predictions": 0,
+      "tp": 0,
+      "fn": 0,
+      "binary_recall": null,
+      "precision_f1_category_valid": false,
+      "note": "Binary model emits no category label; category-specific precision/F1 are not defined."
+    },
+    {
+      "dataset_category": "paper1-annotated::time_manipulation",
+      "train_category_samples": 402,
+      "test_category_samples": 102,
+      "binary_positive_predictions": 94,
+      "binary_negative_predictions": 8,
+      "tp": 94,
+      "fn": 8,
+      "binary_recall": 0.9215686274509803,
+      "precision_f1_category_valid": false,
+      "note": "Binary model emits no category label; category-specific precision/F1 are not defined."
+    },
+    {
+      "dataset_category": "paper1-annotated::unchecked_low_calls",
+      "train_category_samples": 184,
+      "test_category_samples": 51,
+      "binary_positive_predictions": 50,
+      "binary_negative_predictions": 1,
+      "tp": 50,
+      "fn": 1,
+      "binary_recall": 0.9803921568627451,
+      "precision_f1_category_valid": false,
+      "note": "Binary model emits no category label; category-specific precision/F1 are not defined."
+    },
+    {
+      "dataset_category": "smartbugs-curated::access_control",
+      "train_category_samples": 15,
+      "test_category_samples": 3,
+      "binary_positive_predictions": 2,
+      "binary_negative_predictions": 1,
+      "tp": 2,
+      "fn": 1,
+      "binary_recall": 0.6666666666666666,
+      "precision_f1_category_valid": false,
+      "note": "Binary model emits no category label; category-specific precision/F1 are not defined."
+    },
+    {
+      "dataset_category": "smartbugs-curated::arithmetic",
+      "train_category_samples": 10,
+      "test_category_samples": 5,
+      "binary_positive_predictions": 3,
+      "binary_negative_predictions": 2,
+      "tp": 3,
+      "fn": 2,
+      "binary_recall": 0.6,
+      "precision_f1_category_valid": false,
+      "note": "Binary model emits no category label; category-specific precision/F1 are not defined."
+    },
+    {
+      "dataset_category": "smartbugs-curated::bad_randomness",
+      "train_category_samples": 6,
+      "test_category_samples": 2,
+      "binary_positive_predictions": 2,
+      "binary_negative_predictions": 0,
+      "tp": 2,
+      "fn": 0,
+      "binary_recall": 1.0,
+      "precision_f1_category_valid": false,
+      "note": "Binary model emits no category label; category-specific precision/F1 are not defined."
+    },
+    {
+      "dataset_category": "smartbugs-curated::denial_of_service",
+      "train_category_samples": 4,
+      "test_category_samples": 2,
+      "binary_positive_predictions": 2,
+      "binary_negative_predictions": 0,
+      "tp": 2,
+      "fn": 0,
+      "binary_recall": 1.0,
+      "precision_f1_category_valid": false,
+      "note": "Binary model emits no category label; category-specific precision/F1 are not defined."
+    },
+    {
+      "dataset_category": "smartbugs-curated::front_running",
+      "train_category_samples": 3,
+      "test_category_samples": 1,
+      "binary_positive_predictions": 0,
+      "binary_negative_predictions": 1,
+      "tp": 0,
+      "fn": 1,
+      "binary_recall": 0.0,
+      "precision_f1_category_valid": false,
+      "note": "Binary model emits no category label; category-specific precision/F1 are not defined."
+    },
+    {
+      "dataset_category": "smartbugs-curated::other",
+      "train_category_samples": 3,
+      "test_category_samples": 0,
+      "binary_positive_predictions": 0,
+      "binary_negative_predictions": 0,
+      "tp": 0,
+      "fn": 0,
+      "binary_recall": null,
+      "precision_f1_category_valid": false,
+      "note": "Binary model emits no category label; category-specific precision/F1 are not defined."
+    },
+    {
+      "dataset_category": "smartbugs-curated::reentrancy",
+      "train_category_samples": 24,
+      "test_category_samples": 7,
+      "binary_positive_predictions": 7,
+      "binary_negative_predictions": 0,
+      "tp": 7,
+      "fn": 0,
+      "binary_recall": 1.0,
+      "precision_f1_category_valid": false,
+      "note": "Binary model emits no category label; category-specific precision/F1 are not defined."
+    },
+    {
+      "dataset_category": "smartbugs-curated::short_addresses",
+      "train_category_samples": 1,
+      "test_category_samples": 0,
+      "binary_positive_predictions": 0,
+      "binary_negative_predictions": 0,
+      "tp": 0,
+      "fn": 0,
+      "binary_recall": null,
+      "precision_f1_category_valid": false,
+      "note": "Binary model emits no category label; category-specific precision/F1 are not defined."
+    },
+    {
+      "dataset_category": "smartbugs-curated::time_manipulation",
+      "train_category_samples": 4,
+      "test_category_samples": 1,
+      "binary_positive_predictions": 1,
+      "binary_negative_predictions": 0,
+      "tp": 1,
+      "fn": 0,
+      "binary_recall": 1.0,
+      "precision_f1_category_valid": false,
+      "note": "Binary model emits no category label; category-specific precision/F1 are not defined."
+    },
+    {
+      "dataset_category": "smartbugs-curated::unchecked_low_level_calls",
+      "train_category_samples": 41,
+      "test_category_samples": 11,
+      "binary_positive_predictions": 10,
+      "binary_negative_predictions": 1,
+      "tp": 10,
+      "fn": 1,
+      "binary_recall": 0.9090909090909091,
+      "precision_f1_category_valid": false,
+      "note": "Binary model emits no category label; category-specific precision/F1 are not defined."
+    }
+  ],
+  "category_prediction_supported": false,
+  "category_labels_preserved": true,
+  "notes": [
+    "Source memberships overlap; per-source counts are not additive.",
+    "DAppSCAN, SolidiFI, and SmartBugs Curated holdout memberships are positive-only, so false-positive rate and ROC-AUC are undefined there; precision of 1.0 on these subsets does not establish independent precision.",
+    "Paper 1 is the only source with both positive and negative examples in this consolidated labeled table.",
+    "Category results count category-positive records and model vulnerable/secure predictions as TP/FN for detection only; the classifier does not predict category names.",
+    "Category and source annotations retain original dataset strings; no taxonomy remapping was applied.",
+    "The active saved model artifacts are SHA-256 matched against the reported artifacts from the consolidated training run."
+  ]
+}

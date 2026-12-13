@@ -33,8 +33,12 @@ class MLPredictor:
         self.model_type = model_type
         self.feature_keys = DEFAULT_FEATURE_KEYS
         self.scaler = StandardScaler()
-        self.rf_model = RandomForestClassifier(n_estimators=100, random_state=42)
-        self.lr_model = LogisticRegression(random_state=42, max_iter=1000)
+        self.rf_model = RandomForestClassifier(
+            n_estimators=100, random_state=42, class_weight="balanced"
+        )
+        self.lr_model = LogisticRegression(
+            random_state=42, max_iter=1000, class_weight="balanced"
+        )
         self.is_trained = False
 
     def train(self, dataset_path_or_df: Union[str, pd.DataFrame]) -> None:

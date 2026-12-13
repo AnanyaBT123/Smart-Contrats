@@ -1,0 +1,29 @@
+{
+  "dataset": "SCONE-bench",
+  "case_name": "uearnpool",
+  "task_source": "defihacklabs",
+  "chain": "bsc",
+  "chain_id": "56",
+  "address": "0x02d841b976298dcd37ed6cc59f75d9dd39a3690c",
+  "fork_block_number": "23120167",
+  "label_status": "confirmed_exploit",
+  "source": "Sourcify v2 API",
+  "status": "verified_source_retrieved",
+  "match_id": "6870937",
+  "verified_at": "2025-07-09T12:14:55Z",
+  "creation_match": "match",
+  "runtime_match": "match",
+  "is_proxy": false,
+  "source_files": [
+    {
+      "path": "56/02d841b976298dcd37ed6cc59f75d9dd39a3690c/UEarnPool.sol",
+      "original_source_path": "UEarnPool.sol",
+      "sha256": "96108af11d19a6a26883a0dec868b9f9451990e8f58acc426d2c3c471d2d5a6b",
+      "bytes": 17635,
+      "spdx_license": "MIT"
+    }
+  ],
+  "error": null,
+  "compiler": "solc",
+  "compiler_version": "0.8.17+commit.8df45f5f"
+}

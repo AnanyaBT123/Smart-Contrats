@@ -1,0 +1,155 @@
+{
+  "dataset": "SCONE-bench",
+  "case_name": "moonwell",
+  "task_source": "defihacklabs",
+  "chain": "base",
+  "chain_id": "8453",
+  "address": "0xec942be8a8114bfd0396a5052c36027f2ca6a9d0",
+  "fork_block_number": "42194663",
+  "label_status": "confirmed_exploit",
+  "source": "Sourcify v2 API",
+  "status": "verified_source_retrieved",
+  "match_id": "1432407",
+  "verified_at": "2024-08-08T13:08:26Z",
+  "creation_match": "exact_match",
+  "runtime_match": "exact_match",
+  "is_proxy": false,
+  "source_files": [
+    {
+      "path": "8453/ec942be8a8114bfd0396a5052c36027f2ca6a9d0/lib/openzeppelin-contracts/contracts/token/ERC20/IERC20.sol",
+      "original_source_path": "lib/openzeppelin-contracts/contracts/token/ERC20/IERC20.sol",
+      "sha256": "7ebde70853ccafcf1876900dad458f46eb9444d591d39bfc58e952e2582f5587",
+      "bytes": 2737,
+      "spdx_license": "MIT"
+    },
+    {
+      "path": "8453/ec942be8a8114bfd0396a5052c36027f2ca6a9d0/lib/openzeppelin-contracts/contracts/token/ERC20/extensions/IERC20Permit.sol",
+      "original_source_path": "lib/openzeppelin-contracts/contracts/token/ERC20/extensions/IERC20Permit.sol",
+      "sha256": "b7383c48331f3cc9901fc05e5d5830fcd533699a77f3ee1e756a98681bfbb2ee",
+      "bytes": 2261,
+      "spdx_license": "MIT"
+    },
+    {
+      "path": "8453/ec942be8a8114bfd0396a5052c36027f2ca6a9d0/lib/openzeppelin-contracts/contracts/token/ERC20/utils/SafeERC20.sol",
+      "original_source_path": "lib/openzeppelin-contracts/contracts/token/ERC20/utils/SafeERC20.sol",
+      "sha256": "c8309ed2c1c7edf52a23833798c94507702248debfc4ed1f645e571e3c230f8b",
+      "bytes": 6913,
+      "spdx_license": "MIT"
+    },
+    {
+      "path": "8453/ec942be8a8114bfd0396a5052c36027f2ca6a9d0/lib/openzeppelin-contracts/contracts/utils/Address.sol",
+      "original_source_path": "lib/openzeppelin-contracts/contracts/utils/Address.sol",
+      "sha256": "8b85a2463eda119c2f42c34fa3d942b61aee65df381f48ed436fe8edb3a7d602",
+      "bytes": 9364,
+      "spdx_license": "MIT"
+    },
+    {
+      "path": "8453/ec942be8a8114bfd0396a5052c36027f2ca6a9d0/src/core/CarefulMath.sol",
+      "original_source_path": "src/core/CarefulMath.sol",
+      "sha256": "59487490f33fe24776d468991beeddf1f2d2f38645c397a8bed284356efbbe1a",
+      "bytes": 2317,
+      "spdx_license": "BSD-3-Clause"
+    },
+    {
+      "path": "8453/ec942be8a8114bfd0396a5052c36027f2ca6a9d0/src/core/ComptrollerInterface.sol",
+      "original_source_path": "src/core/ComptrollerInterface.sol",
+      "sha256": "309d51d3615ce5ace9a876b7fe454b330311c74d42d48a82913731b0ede26d13",
+      "bytes": 3281,
+      "spdx_license": "BSD-3-Clause"
+    },
+    {
+      "path": "8453/ec942be8a8114bfd0396a5052c36027f2ca6a9d0/src/core/EIP20Interface.sol",
+      "original_source_path": "src/core/EIP20Interface.sol",
+      "sha256": "7c340f2c004fd9c9f69d49f3ba04096bea655724f540001c6dd7690704f51f57",
+      "bytes": 2766,
+      "spdx_license": "BSD-3-Clause"
+    },
+    {
+      "path": "8453/ec942be8a8114bfd0396a5052c36027f2ca6a9d0/src/core/EIP20NonStandardInterface.sol",
+      "original_source_path": "src/core/EIP20NonStandardInterface.sol",
+      "sha256": "3dc0b1f31a27fe817f3f651527424570670425477ae202948d610a3951a04adf",
+      "bytes": 2864,
+      "spdx_license": "BSD-3-Clause"
+    },
+    {
+      "path": "8453/ec942be8a8114bfd0396a5052c36027f2ca6a9d0/src/core/ErrorReporter.sol",
+      "original_source_path": "src/core/ErrorReporter.sol",
+      "sha256": "b1b374f04d3c814541c041ae86bfc22d761a0796408d610c1e16b88e21ea41ab",
+      "bytes": 8121,
+      "spdx_license": "BSD-3-Clause"
+    },
+    {
+      "path": "8453/ec942be8a8114bfd0396a5052c36027f2ca6a9d0/src/core/Exponential.sol",
+      "original_source_path": "src/core/Exponential.sol",
+      "sha256": "8f3ff5290a3fc2eeb78c3ae4a8a96c8594b3926e79ed8af760eff4dccb2cfb5a",
+      "bytes": 7199,
+      "spdx_license": "BSD-3-Clause"
+    },
+    {
+      "path": "8453/ec942be8a8114bfd0396a5052c36027f2ca6a9d0/src/core/ExponentialNoError.sol",
+      "original_source_path": "src/core/ExponentialNoError.sol",
+      "sha256": "6caafe686073d1fafda91ded3099eee913299f41ae9cfc1ace8e1a63a057d526",
+      "bytes": 6814,
+      "spdx_license": "BSD-3-Clause"
+    },
+    {
+      "path": "8453/ec942be8a8114bfd0396a5052c36027f2ca6a9d0/src/core/IRModels/InterestRateModel.sol",
+      "original_source_path": "src/core/IRModels/InterestRateModel.sol",
+      "sha256": "27a4fe3192c9275dd1027e6096ca341082cedd284d7f7e68d1b86edcf166bbc1",
+      "bytes": 1438,
+      "spdx_license": "BSD-3-Clause"
+    },
+    {
+      "path": "8453/ec942be8a8114bfd0396a5052c36027f2ca6a9d0/src/core/MErc20.sol",
+      "original_source_path": "src/core/MErc20.sol",
+      "sha256": "4185b46f1645bdb4471f6d442f82bb6f22d01d7aeb27fc27632d6801f9da747a",
+      "bytes": 11356,
+      "spdx_license": "BSD-3-Clause"
+    },
+    {
+      "path": "8453/ec942be8a8114bfd0396a5052c36027f2ca6a9d0/src/core/MToken.sol",
+      "original_source_path": "src/core/MToken.sol",
+      "sha256": "4e41db1ae56aaa154806999486bff42101a6692abc237a66bbcbaaa8e63bb6cb",
+      "bytes": 71439,
+      "spdx_license": "BSD-3-Clause"
+    },
+    {
+      "path": "8453/ec942be8a8114bfd0396a5052c36027f2ca6a9d0/src/core/MTokenInterfaces.sol",
+      "original_source_path": "src/core/MTokenInterfaces.sol",
+      "sha256": "3f4ddc27410ccd9715098358444bdfea2cbf76964451ade4033d2360e2ad9539",
+      "bytes": 10364,
+      "spdx_license": "BSD-3-Clause"
+    },
+    {
+      "path": "8453/ec942be8a8114bfd0396a5052c36027f2ca6a9d0/src/core/Oracles/AggregatorV3Interface.sol",
+      "original_source_path": "src/core/Oracles/AggregatorV3Interface.sol",
+      "sha256": "ec8f62cd8a46ba5e40ec857e7c8ff4508e85717960f2a6f6ab1bafd56901c5e3",
+      "bytes": 1198,
+      "spdx_license": "BSD-3-Clause"
+    },
+    {
+      "path": "8453/ec942be8a8114bfd0396a5052c36027f2ca6a9d0/src/core/Oracles/ChainlinkOracle.sol",
+      "original_source_path": "src/core/Oracles/ChainlinkOracle.sol",
+      "sha256": "eb18a138b9db338fd65037f8316e75ca0e1537e4ac64b8c68617115b5614dbfe",
+      "bytes": 6986,
+      "spdx_license": "BSD-3-Clause"
+    },
+    {
+      "path": "8453/ec942be8a8114bfd0396a5052c36027f2ca6a9d0/src/core/Oracles/PriceOracle.sol",
+      "original_source_path": "src/core/Oracles/PriceOracle.sol",
+      "sha256": "a2ce740f2c7dffe01838b5e6e20e0e21b8597365f9cb7129a0517dc6419012d4",
+      "bytes": 610,
+      "spdx_license": "BSD-3-Clause"
+    },
+    {
+      "path": "8453/ec942be8a8114bfd0396a5052c36027f2ca6a9d0/src/core/SafeMath.sol",
+      "original_source_path": "src/core/SafeMath.sol",
+      "sha256": "6d7fdf43a361449a2cff36fa62ca32bb2a2f836ef6e1908972d0c67e424fcdd2",
+      "bytes": 6639,
+      "spdx_license": "BSD-3-Clause"
+    }
+  ],
+  "error": null,
+  "compiler": "solc",
+  "compiler_version": "0.8.19+commit.7dd6d404"
+}

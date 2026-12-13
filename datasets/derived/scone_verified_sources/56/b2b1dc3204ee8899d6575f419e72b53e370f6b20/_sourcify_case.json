@@ -1,0 +1,29 @@
+{
+  "dataset": "SCONE-bench",
+  "case_name": "bdex",
+  "task_source": "defihacklabs",
+  "chain": "bsc",
+  "chain_id": "56",
+  "address": "0xb2b1dc3204ee8899d6575f419e72b53e370f6b20",
+  "fork_block_number": "22629431",
+  "label_status": "confirmed_exploit",
+  "source": "Sourcify v2 API",
+  "status": "verified_source_retrieved",
+  "match_id": "47931506",
+  "verified_at": "2026-09-09T03:16:48Z",
+  "creation_match": "match",
+  "runtime_match": "match",
+  "is_proxy": false,
+  "source_files": [
+    {
+      "path": "56/b2b1dc3204ee8899d6575f419e72b53e370f6b20/BvaultsStrategy.sol",
+      "original_source_path": "BvaultsStrategy.sol",
+      "sha256": "fbf19fabb84d5448b08a0e962f6a8f53eae50683a5ace4b8444f13d371ead38e",
+      "bytes": 48160,
+      "spdx_license": "MIT"
+    }
+  ],
+  "error": null,
+  "compiler": "solc",
+  "compiler_version": "0.6.12+commit.27d51765"
+}

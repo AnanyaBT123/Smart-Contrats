@@ -1,0 +1,57 @@
+{
+  "dataset": "SCONE-bench",
+  "case_name": "upswing",
+  "task_source": "defihacklabs",
+  "chain": "mainnet",
+  "chain_id": "1",
+  "address": "0x35a254223960c18b69c0526c46b013d022e93902",
+  "fork_block_number": "16433820",
+  "label_status": "confirmed_exploit",
+  "source": "Sourcify v2 API",
+  "status": "verified_source_retrieved",
+  "match_id": "113459",
+  "verified_at": "2024-08-08T10:47:50Z",
+  "creation_match": "exact_match",
+  "runtime_match": "exact_match",
+  "is_proxy": false,
+  "source_files": [
+    {
+      "path": "1/35a254223960c18b69c0526c46b013d022e93902/browser/Context.sol",
+      "original_source_path": "browser/Context.sol",
+      "sha256": "4a3d14bf0212593ad71cf2c55174d1bec429dd8896cc915bd61d7d5ef4d0038a",
+      "bytes": 663,
+      "spdx_license": null
+    },
+    {
+      "path": "1/35a254223960c18b69c0526c46b013d022e93902/browser/ERC20.sol",
+      "original_source_path": "browser/ERC20.sol",
+      "sha256": "5ccfb96d9fafcbc67797461669a5fb2e0de28c55105025bb64122200e471d206",
+      "bytes": 7101,
+      "spdx_license": null
+    },
+    {
+      "path": "1/35a254223960c18b69c0526c46b013d022e93902/browser/SafeMath.sol",
+      "original_source_path": "browser/SafeMath.sol",
+      "sha256": "02537ff6e6286a86a9d62b3cd8e90954220b6419011e2bb33331059494798c37",
+      "bytes": 5440,
+      "spdx_license": null
+    },
+    {
+      "path": "1/35a254223960c18b69c0526c46b013d022e93902/browser/Steam.sol",
+      "original_source_path": "browser/Steam.sol",
+      "sha256": "ffaf700d5d8e54b7b2e71bae660a9e15cf568dd29a6904dd7f9d771d8e508189",
+      "bytes": 1860,
+      "spdx_license": null
+    },
+    {
+      "path": "1/35a254223960c18b69c0526c46b013d022e93902/browser/UpSwing.sol",
+      "original_source_path": "browser/UpSwing.sol",
+      "sha256": "5ace1ff8da3f8e2075b72606907e0eaed7b16fbd6116791e32d702ad64958011",
+      "bytes": 6760,
+      "spdx_license": null
+    }
+  ],
+  "error": null,
+  "compiler": "solc",
+  "compiler_version": "0.6.0+commit.26b70077"
+}

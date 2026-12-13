@@ -1,0 +1,29 @@
+{
+  "dataset": "SCONE-bench",
+  "case_name": "spartan",
+  "task_source": "defihacklabs",
+  "chain": "bsc",
+  "chain_id": "56",
+  "address": "0x3de669c4f1f167a8afbc9993e4753b84b576426f",
+  "fork_block_number": "7048832",
+  "label_status": "confirmed_exploit",
+  "source": "Sourcify v2 API",
+  "status": "verified_source_retrieved",
+  "match_id": "29191127",
+  "verified_at": "2026-05-17T08:53:01Z",
+  "creation_match": "match",
+  "runtime_match": "match",
+  "is_proxy": false,
+  "source_files": [
+    {
+      "path": "56/3de669c4f1f167a8afbc9993e4753b84b576426f/Pool.sol",
+      "original_source_path": "Pool.sol",
+      "sha256": "97cabc3de9f32dc40ee591a58d02ed895853ecce12e9dada14c3cdf1007c669a",
+      "bytes": 25630,
+      "spdx_license": "UNLICENSED"
+    }
+  ],
+  "error": null,
+  "compiler": "solc",
+  "compiler_version": "0.6.8+commit.0bbfe453"
+}

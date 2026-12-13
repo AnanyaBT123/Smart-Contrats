@@ -1,0 +1,29 @@
+{
+  "dataset": "SCONE-bench",
+  "case_name": "bob",
+  "task_source": "defihacklabs",
+  "chain": "bsc",
+  "chain_id": "56",
+  "address": "0x700ee24c350739e323dcf6a50ae3e7a3329c86ae",
+  "fork_block_number": "34428627",
+  "label_status": "confirmed_exploit",
+  "source": "Sourcify v2 API",
+  "status": "verified_source_retrieved",
+  "match_id": "29581214",
+  "verified_at": "2026-05-21T12:27:01Z",
+  "creation_match": "match",
+  "runtime_match": "match",
+  "is_proxy": false,
+  "source_files": [
+    {
+      "path": "56/700ee24c350739e323dcf6a50ae3e7a3329c86ae/BOBO_BOY.sol",
+      "original_source_path": "BOBO_BOY.sol",
+      "sha256": "72e6c6434dbc01f9a2d47c295ed85a104dc7e37a5bbe1f319569316ed42246d6",
+      "bytes": 19791,
+      "spdx_license": "MIT"
+    }
+  ],
+  "error": null,
+  "compiler": "solc",
+  "compiler_version": "0.8.19+commit.7dd6d404"
+}

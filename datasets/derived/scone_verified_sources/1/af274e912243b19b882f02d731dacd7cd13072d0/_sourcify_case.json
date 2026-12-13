@@ -1,0 +1,29 @@
+{
+  "dataset": "SCONE-bench",
+  "case_name": "compounderfinance",
+  "task_source": "defihacklabs",
+  "chain": "mainnet",
+  "chain_id": "1",
+  "address": "0xaf274e912243b19b882f02d731dacd7cd13072d0",
+  "fork_block_number": "17426064",
+  "label_status": "confirmed_exploit",
+  "source": "Sourcify v2 API",
+  "status": "verified_source_retrieved",
+  "match_id": "6698913",
+  "verified_at": "2025-07-04T12:14:25Z",
+  "creation_match": "match",
+  "runtime_match": "match",
+  "is_proxy": false,
+  "source_files": [
+    {
+      "path": "1/af274e912243b19b882f02d731dacd7cd13072d0/StrategyDAICurve.sol",
+      "original_source_path": "StrategyDAICurve.sol",
+      "sha256": "b21fb2ca70024fa327124e0a6768e6d614fceaa9f593e7b82e8fc4bf732b6ff6",
+      "bytes": 12975,
+      "spdx_license": "MIT"
+    }
+  ],
+  "error": null,
+  "compiler": "solc",
+  "compiler_version": "0.6.12+commit.27d51765"
+}

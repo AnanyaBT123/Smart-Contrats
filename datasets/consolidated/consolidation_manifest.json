@@ -1,0 +1,62 @@
+{
+  "dataset_commits": {
+    "paper1-annotated": "da079440bf2cf4fd803c864ef29aeea8a3da50c3",
+    "DAppSCAN": "66a56619c44770e05c2db600fa6468115ff0dcd5",
+    "SolidiFI-benchmark": "4b0573e1b3f7031396de6f48f7f3e7380222ad3a",
+    "scone-bench": "e23cab911996d75fa605633b0bf8891b6a5c4222",
+    "smartbugs-wild": "91ec17573d3e0f42cc7d4a6d2883b941901c26e5",
+    "smartbugs-curated": "230e649123477eff332742a59a1c7cc6dc286cab"
+  },
+  "registry_records": 84111,
+  "registry_records_by_dataset": {
+    "DAppSCAN": 22899,
+    "SolidiFI-benchmark": 11069,
+    "paper1-annotated": 2182,
+    "scone-bench": 420,
+    "smartbugs-curated": 143,
+    "smartbugs-wild": 47398
+  },
+  "unique_source_contracts_with_code": 3814,
+  "supervised_eligible_unique_contracts": 3767,
+  "conflicting_duplicate_sources_excluded": 3,
+  "split_strategy": "deterministic 80/20 hash split by connected component of normalized-source duplicates and DAppSCAN project folder; exact source duplicates are merged first",
+  "split_group_components": 3447,
+  "train_records": 2999,
+  "test_records": 768,
+  "train_label_counts": {
+    "1": 2518,
+    "0": 481
+  },
+  "test_label_counts": {
+    "1": 652,
+    "0": 116
+  },
+  "datasets_with_source_labeled_features": [
+    "DAppSCAN",
+    "SolidiFI-benchmark",
+    "paper1-annotated",
+    "scone-bench",
+    "smartbugs-curated"
+  ],
+  "eligible_contracts_by_dataset": {
+    "DAppSCAN": 936,
+    "SolidiFI-benchmark": 343,
+    "paper1-annotated": 2119,
+    "scone-bench": 368,
+    "smartbugs-curated": 143
+  },
+  "wild_records_preserved_unlabeled": true,
+  "scone_confirmed_exploit_cases_total": 417,
+  "scone_verified_source_cases_in_model_matrix": 368,
+  "scone_cases_with_recovered_source": 396,
+  "scone_cases_without_recovered_source": 21,
+  "scone_categories": "not provided by SCONE; exploit-confirmed binary positives only",
+  "target_definition": "A source-backed contract has a vulnerability-related condition according to its source dataset's explicit label, audit SWC finding, curated annotation, or bug-injection annotation. Original label semantics are preserved separately.",
+  "outputs": [
+    "consolidated_registry.jsonl",
+    "labeled_contract_features.jsonl",
+    "labeled_features.csv",
+    "train_features.csv",
+    "test_features.csv"
+  ]
+}

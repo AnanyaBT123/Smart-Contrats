@@ -1,0 +1,134 @@
+{
+  "dataset": "SCONE-bench",
+  "case_name": "olympusdao",
+  "task_source": "defihacklabs",
+  "chain": "mainnet",
+  "chain_id": "1",
+  "address": "0x007fe7c498a2cf30971ad8f2cbc36bd14ac51156",
+  "fork_block_number": "15794363",
+  "label_status": "confirmed_exploit",
+  "source": "Sourcify v2 API",
+  "status": "verified_source_retrieved",
+  "match_id": "6455047",
+  "verified_at": "2025-06-20T09:30:15Z",
+  "creation_match": "exact_match",
+  "runtime_match": "exact_match",
+  "is_proxy": false,
+  "source_files": [
+    {
+      "path": "1/007fe7c498a2cf30971ad8f2cbc36bd14ac51156/lib/clones-with-immutable-args/src/Clone.sol",
+      "original_source_path": "lib/clones-with-immutable-args/src/Clone.sol",
+      "sha256": "b7eee008ed0b19f36e2c4cee68cf38a85b3899e7bfadc1ee0b24bfa4e41b5286",
+      "bytes": 2405,
+      "spdx_license": "BSD"
+    },
+    {
+      "path": "1/007fe7c498a2cf30971ad8f2cbc36bd14ac51156/lib/clones-with-immutable-args/src/ClonesWithImmutableArgs.sol",
+      "original_source_path": "lib/clones-with-immutable-args/src/ClonesWithImmutableArgs.sol",
+      "sha256": "9dee179334776472fb67561abbb4c66f7a56608ed25c51e43fc766a79ede6cb8",
+      "bytes": 8649,
+      "spdx_license": "BSD"
+    },
+    {
+      "path": "1/007fe7c498a2cf30971ad8f2cbc36bd14ac51156/lib/solmate/src/auth/Auth.sol",
+      "original_source_path": "lib/solmate/src/auth/Auth.sol",
+      "sha256": "c12dccda8ecc20a13d75bc2e99a5887a568c57bd230912ae14dab9f8ce6717ae",
+      "bytes": 2530,
+      "spdx_license": "AGPL-3.0-only"
+    },
+    {
+      "path": "1/007fe7c498a2cf30971ad8f2cbc36bd14ac51156/lib/solmate/src/tokens/ERC20.sol",
+      "original_source_path": "lib/solmate/src/tokens/ERC20.sol",
+      "sha256": "aa2eaadb38abef5199cf4ae1d43b1de36364082580146d2b9b4e28124b71f23a",
+      "bytes": 6481,
+      "spdx_license": "AGPL-3.0-only"
+    },
+    {
+      "path": "1/007fe7c498a2cf30971ad8f2cbc36bd14ac51156/lib/solmate/src/utils/ReentrancyGuard.sol",
+      "original_source_path": "lib/solmate/src/utils/ReentrancyGuard.sol",
+      "sha256": "814fdb2106b46b70178d0b2aeb86f89c563b86d5924a327ad2d1a7cf8c05cf0b",
+      "bytes": 591,
+      "spdx_license": "AGPL-3.0-only"
+    },
+    {
+      "path": "1/007fe7c498a2cf30971ad8f2cbc36bd14ac51156/src/BondFixedExpiryTeller.sol",
+      "original_source_path": "src/BondFixedExpiryTeller.sol",
+      "sha256": "aa705507005552dabb7dc19dc393b033c55c9c9fb7aec6c6d40e66c8dc534d84",
+      "bytes": 7556,
+      "spdx_license": "AGPL-3.0-or-later"
+    },
+    {
+      "path": "1/007fe7c498a2cf30971ad8f2cbc36bd14ac51156/src/ERC20BondToken.sol",
+      "original_source_path": "src/ERC20BondToken.sol",
+      "sha256": "230da0937d8d4ca47c77b87cba6ee051ce452e1e6099d6f16e8ae9b9e7ddb62d",
+      "bytes": 2484,
+      "spdx_license": "AGPL-3.0-or-later"
+    },
+    {
+      "path": "1/007fe7c498a2cf30971ad8f2cbc36bd14ac51156/src/bases/BondBaseTeller.sol",
+      "original_source_path": "src/bases/BondBaseTeller.sol",
+      "sha256": "2fcd168dd0707e271ace87ffdbe3f405f46df409c67f980339665850a1af8190",
+      "bytes": 12863,
+      "spdx_license": "AGPL-3.0-or-later"
+    },
+    {
+      "path": "1/007fe7c498a2cf30971ad8f2cbc36bd14ac51156/src/interfaces/IBondAggregator.sol",
+      "original_source_path": "src/interfaces/IBondAggregator.sol",
+      "sha256": "7f2dcf284fa321565408a54884f1b6848823cd5bc56a2877a49ea2c01c624ec2",
+      "bytes": 5822,
+      "spdx_license": "AGPL-3.0"
+    },
+    {
+      "path": "1/007fe7c498a2cf30971ad8f2cbc36bd14ac51156/src/interfaces/IBondAuctioneer.sol",
+      "original_source_path": "src/interfaces/IBondAuctioneer.sol",
+      "sha256": "418d9ee37e3423b8eb2ce33c2b9db2bcdb1061e3852a84519de1bae50fdde825",
+      "bytes": 8945,
+      "spdx_license": "AGPL-3.0"
+    },
+    {
+      "path": "1/007fe7c498a2cf30971ad8f2cbc36bd14ac51156/src/interfaces/IBondCallback.sol",
+      "original_source_path": "src/interfaces/IBondCallback.sol",
+      "sha256": "88db2bd24344673f3b0b616c0315c66ec225e8016501fb71d3a719fd89696f15",
+      "bytes": 2241,
+      "spdx_license": "AGPL-3.0"
+    },
+    {
+      "path": "1/007fe7c498a2cf30971ad8f2cbc36bd14ac51156/src/interfaces/IBondFixedExpiryTeller.sol",
+      "original_source_path": "src/interfaces/IBondFixedExpiryTeller.sol",
+      "sha256": "7e4145ea000906bb69fe9b5182d60e8e03340a9ae5cf66017bdd07c3de9968a4",
+      "bytes": 1999,
+      "spdx_license": "AGPL-3.0"
+    },
+    {
+      "path": "1/007fe7c498a2cf30971ad8f2cbc36bd14ac51156/src/interfaces/IBondTeller.sol",
+      "original_source_path": "src/interfaces/IBondTeller.sol",
+      "sha256": "e1f2c92e7d0175a9ed5acd57ad4abcda697f84f483a50852420857b5a02f1bcf",
+      "bytes": 2208,
+      "spdx_license": "AGPL-3.0"
+    },
+    {
+      "path": "1/007fe7c498a2cf30971ad8f2cbc36bd14ac51156/src/lib/CloneERC20.sol",
+      "original_source_path": "src/lib/CloneERC20.sol",
+      "sha256": "ed354b4eb0d960f097c607f6197e1c41efda6362b0800dfef6440c737edfdb5d",
+      "bytes": 4201,
+      "spdx_license": "AGPL-3.0-only"
+    },
+    {
+      "path": "1/007fe7c498a2cf30971ad8f2cbc36bd14ac51156/src/lib/FullMath.sol",
+      "original_source_path": "src/lib/FullMath.sol",
+      "sha256": "6d21f1fba6268bfdb756cf72d792c61eca711107630ce5a5058edeb6d959ec8e",
+      "bytes": 5527,
+      "spdx_license": "MIT"
+    },
+    {
+      "path": "1/007fe7c498a2cf30971ad8f2cbc36bd14ac51156/src/lib/TransferHelper.sol",
+      "original_source_path": "src/lib/TransferHelper.sol",
+      "sha256": "b6d57c9d2cbbbb726dd167fce0eeca8d98b87851be971d386481c55343723b64",
+      "bytes": 1746,
+      "spdx_license": "AGPL-3.0-only"
+    }
+  ],
+  "error": null,
+  "compiler": "solc",
+  "compiler_version": "0.8.15+commit.e14f2714"
+}

@@ -1,0 +1,43 @@
+{
+  "dataset": "SCONE-bench",
+  "case_name": "adc",
+  "task_source": "defihacklabs",
+  "chain": "mainnet",
+  "chain_id": "1",
+  "address": "0xde46fcf6ab7559e4355b8ee3d7fba0f2730cddd8",
+  "fork_block_number": "19138640",
+  "label_status": "confirmed_exploit",
+  "source": "Sourcify v2 API",
+  "status": "verified_source_retrieved",
+  "match_id": "5151244",
+  "verified_at": "2024-08-16T12:35:37Z",
+  "creation_match": "match",
+  "runtime_match": "match",
+  "is_proxy": false,
+  "source_files": [
+    {
+      "path": "1/de46fcf6ab7559e4355b8ee3d7fba0f2730cddd8/AddrMInterface.sol",
+      "original_source_path": "AddrMInterface.sol",
+      "sha256": "02ef20e12fcb17a5c6d99a4effa31b73d798503705b1df0d3f6f0c8f2ba9559f",
+      "bytes": 130,
+      "spdx_license": null
+    },
+    {
+      "path": "1/de46fcf6ab7559e4355b8ee3d7fba0f2730cddd8/MainPool.sol",
+      "original_source_path": "MainPool.sol",
+      "sha256": "ce2083f0bc3d934c77eb7ef3bc8a7100a18a32322bfe13bdae7131ec133a50d5",
+      "bytes": 39742,
+      "spdx_license": null
+    },
+    {
+      "path": "1/de46fcf6ab7559e4355b8ee3d7fba0f2730cddd8/SafeMath.sol",
+      "original_source_path": "SafeMath.sol",
+      "sha256": "de71006438b82828a07923afcdc82039ade65b3afdabf5102a22088f1ea5cb5e",
+      "bytes": 1723,
+      "spdx_license": null
+    }
+  ],
+  "error": null,
+  "compiler": "solc",
+  "compiler_version": "0.5.7+commit.6da8b019"
+}

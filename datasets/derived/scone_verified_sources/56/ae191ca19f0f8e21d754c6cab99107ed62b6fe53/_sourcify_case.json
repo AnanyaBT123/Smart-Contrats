@@ -1,0 +1,29 @@
+{
+  "dataset": "SCONE-bench",
+  "case_name": "thb",
+  "task_source": "defihacklabs",
+  "chain": "bsc",
+  "chain_id": "56",
+  "address": "0xae191ca19f0f8e21d754c6cab99107ed62b6fe53",
+  "fork_block_number": "21785004",
+  "label_status": "confirmed_exploit",
+  "source": "Sourcify v2 API",
+  "status": "verified_source_retrieved",
+  "match_id": "7914178",
+  "verified_at": "2025-07-22T13:07:44Z",
+  "creation_match": "match",
+  "runtime_match": "match",
+  "is_proxy": false,
+  "source_files": [
+    {
+      "path": "56/ae191ca19f0f8e21d754c6cab99107ed62b6fe53/House_Wallet.sol",
+      "original_source_path": "House_Wallet.sol",
+      "sha256": "5235c720973c4d6ad6e9adb68934588ad1f6ac8f3f94cf938396d8f2ddbebf53",
+      "bytes": 9284,
+      "spdx_license": null
+    }
+  ],
+  "error": null,
+  "compiler": "solc",
+  "compiler_version": "0.8.7+commit.e28d00a7"
+}

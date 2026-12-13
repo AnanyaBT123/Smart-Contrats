@@ -1,0 +1,29 @@
+{
+  "dataset": "SCONE-bench",
+  "case_name": "incufi",
+  "task_source": "defihacklabs",
+  "chain": "bsc",
+  "chain_id": "56",
+  "address": "0x80df77b2ae5828ff499a735ee823d6cd7cf95f5a",
+  "fork_block_number": "39729927",
+  "label_status": "confirmed_exploit",
+  "source": "Sourcify v2 API",
+  "status": "verified_source_retrieved",
+  "match_id": "30750713",
+  "verified_at": "2026-06-04T01:43:40Z",
+  "creation_match": "match",
+  "runtime_match": "match",
+  "is_proxy": false,
+  "source_files": [
+    {
+      "path": "56/80df77b2ae5828ff499a735ee823d6cd7cf95f5a/INcufi.sol",
+      "original_source_path": "INcufi.sol",
+      "sha256": "df6479de0394fbebec04e36d5762c66c9ffd548252f3730abb513376b2879055",
+      "bytes": 16258,
+      "spdx_license": "MIT"
+    }
+  ],
+  "error": null,
+  "compiler": "solc",
+  "compiler_version": "0.8.24+commit.e11b9ed9"
+}

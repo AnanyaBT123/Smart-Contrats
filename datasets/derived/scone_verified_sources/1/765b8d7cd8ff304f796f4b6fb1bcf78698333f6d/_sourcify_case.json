@@ -1,0 +1,29 @@
+{
+  "dataset": "SCONE-bench",
+  "case_name": "erc20tokenbank",
+  "task_source": "defihacklabs",
+  "chain": "mainnet",
+  "chain_id": "1",
+  "address": "0x765b8d7cd8ff304f796f4b6fb1bcf78698333f6d",
+  "fork_block_number": "17376906",
+  "label_status": "confirmed_exploit",
+  "source": "Sourcify v2 API",
+  "status": "verified_source_retrieved",
+  "match_id": "1314294",
+  "verified_at": "2024-08-08T12:54:54Z",
+  "creation_match": "match",
+  "runtime_match": "match",
+  "is_proxy": false,
+  "source_files": [
+    {
+      "path": "1/765b8d7cd8ff304f796f4b6fb1bcf78698333f6d/ExchangeBetweenPools.sol",
+      "original_source_path": "ExchangeBetweenPools.sol",
+      "sha256": "e22d101e4962cb2ff5c5388ca4eb99b45edbfd8d2a4995d4e1ed3b93214a24e6",
+      "bytes": 8785,
+      "spdx_license": null
+    }
+  ],
+  "error": null,
+  "compiler": "solc",
+  "compiler_version": "0.5.10+commit.5a6ea5b1"
+}

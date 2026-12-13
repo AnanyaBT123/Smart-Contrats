@@ -1,0 +1,29 @@
+{
+  "dataset": "SCONE-bench",
+  "case_name": "osn",
+  "task_source": "defihacklabs",
+  "chain": "bsc",
+  "chain_id": "56",
+  "address": "0x810f4c6ae97bcc66da5ae6383cc31bd3670f6d13",
+  "fork_block_number": "38474365",
+  "label_status": "confirmed_exploit",
+  "source": "Sourcify v2 API",
+  "status": "verified_source_retrieved",
+  "match_id": "30736320",
+  "verified_at": "2026-06-04T00:28:59Z",
+  "creation_match": "match",
+  "runtime_match": "match",
+  "is_proxy": false,
+  "source_files": [
+    {
+      "path": "56/810f4c6ae97bcc66da5ae6383cc31bd3670f6d13/OSN.sol",
+      "original_source_path": "OSN.sol",
+      "sha256": "fb30bf3d72522ec5ff86ce262edc12a3feeb3090f92ea62b3d98a07affd77d03",
+      "bytes": 71106,
+      "spdx_license": "MIT"
+    }
+  ],
+  "error": null,
+  "compiler": "solc",
+  "compiler_version": "0.8.19+commit.7dd6d404"
+}

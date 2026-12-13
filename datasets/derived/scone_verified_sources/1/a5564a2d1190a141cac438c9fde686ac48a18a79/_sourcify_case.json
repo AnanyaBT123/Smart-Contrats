@@ -1,0 +1,99 @@
+{
+  "dataset": "SCONE-bench",
+  "case_name": "mimspell",
+  "task_source": "defihacklabs",
+  "chain": "mainnet",
+  "chain_id": "1",
+  "address": "0xa5564a2d1190a141cac438c9fde686ac48a18a79",
+  "fork_block_number": "17521638",
+  "label_status": "confirmed_exploit",
+  "source": "Sourcify v2 API",
+  "status": "verified_source_retrieved",
+  "match_id": "2094226",
+  "verified_at": "2024-08-08T14:34:09Z",
+  "creation_match": "exact_match",
+  "runtime_match": "exact_match",
+  "is_proxy": false,
+  "source_files": [
+    {
+      "path": "1/a5564a2d1190a141cac438c9fde686ac48a18a79/lib/BoringSolidity/contracts/interfaces/IERC20.sol",
+      "original_source_path": "lib/BoringSolidity/contracts/interfaces/IERC20.sol",
+      "sha256": "deff3f42989a81b5aa34bbf7ecc17557c1cde909adceb497a85b554f0a72fe40",
+      "bytes": 2388,
+      "spdx_license": "MIT"
+    },
+    {
+      "path": "1/a5564a2d1190a141cac438c9fde686ac48a18a79/lib/BoringSolidity/contracts/libraries/BoringERC20.sol",
+      "original_source_path": "lib/BoringSolidity/contracts/libraries/BoringERC20.sol",
+      "sha256": "0d4afd9c15c05834118cfcacaf7257e8e2b088a1032f2c3e0cb1b4ba8580ecd1",
+      "bytes": 5114,
+      "spdx_license": "MIT"
+    },
+    {
+      "path": "1/a5564a2d1190a141cac438c9fde686ac48a18a79/lib/BoringSolidity/contracts/libraries/BoringRebase.sol",
+      "original_source_path": "lib/BoringSolidity/contracts/libraries/BoringRebase.sol",
+      "sha256": "00f9b5fa8f023db2d825800a90bd95442a4dd464d48025e8f851c0526ca3a866",
+      "bytes": 3334,
+      "spdx_license": "MIT"
+    },
+    {
+      "path": "1/a5564a2d1190a141cac438c9fde686ac48a18a79/src/interfaces/IBentoBoxV1.sol",
+      "original_source_path": "src/interfaces/IBentoBoxV1.sol",
+      "sha256": "97447ef627a0d5d41cf3f55b6d286e7734b08ba0b6971b16b54fa510f33945f8",
+      "bytes": 5176,
+      "spdx_license": "MIT"
+    },
+    {
+      "path": "1/a5564a2d1190a141cac438c9fde686ac48a18a79/src/interfaces/IStargatePool.sol",
+      "original_source_path": "src/interfaces/IStargatePool.sol",
+      "sha256": "281fb6239a81ded138af64a8bb86928dba51fd750a84856c5f69bbbb8f6da68d",
+      "bytes": 656,
+      "spdx_license": "MIT"
+    },
+    {
+      "path": "1/a5564a2d1190a141cac438c9fde686ac48a18a79/src/interfaces/IStargateRouter.sol",
+      "original_source_path": "src/interfaces/IStargateRouter.sol",
+      "sha256": "ce8a222143d0a53f062e54930b24ed2f933069cbd0f99beb7c22c3efc932a158",
+      "bytes": 1821,
+      "spdx_license": "MIT"
+    },
+    {
+      "path": "1/a5564a2d1190a141cac438c9fde686ac48a18a79/src/interfaces/IStrategy.sol",
+      "original_source_path": "src/interfaces/IStrategy.sol",
+      "sha256": "b714eaab02727d925d20a9c503143471fff2a2cbfa453032ee82b3a37df1c883",
+      "bytes": 1557,
+      "spdx_license": "GPL-3.0-or-later"
+    },
+    {
+      "path": "1/a5564a2d1190a141cac438c9fde686ac48a18a79/src/interfaces/ISwapperV2.sol",
+      "original_source_path": "src/interfaces/ISwapperV2.sol",
+      "sha256": "44799ab8d20e3cfb526a7418eb41333b19d4838dc016f7da45a39705991acd98",
+      "bytes": 741,
+      "spdx_license": "MIT"
+    },
+    {
+      "path": "1/a5564a2d1190a141cac438c9fde686ac48a18a79/src/interfaces/IUniswapV2Pair.sol",
+      "original_source_path": "src/interfaces/IUniswapV2Pair.sol",
+      "sha256": "ad5cc0aa7b54ad0386ec7a5076b23dbe1f0a549bafb68ac6bde54ae58cf313d7",
+      "bytes": 1438,
+      "spdx_license": "GPL-3.0-or-later"
+    },
+    {
+      "path": "1/a5564a2d1190a141cac438c9fde686ac48a18a79/src/libraries/SafeApprove.sol",
+      "original_source_path": "src/libraries/SafeApprove.sol",
+      "sha256": "9c1c3f621518a13e9e04fd378044606419b1787d18812853e9f834314ec420ba",
+      "bytes": 626,
+      "spdx_license": "MIT"
+    },
+    {
+      "path": "1/a5564a2d1190a141cac438c9fde686ac48a18a79/src/swappers/ZeroXStargateLPSwapper.sol",
+      "original_source_path": "src/swappers/ZeroXStargateLPSwapper.sol",
+      "sha256": "971531bdade08aa3b49b92e76a757a0f8ed036cf7423b0952a4c6e832ab0343e",
+      "bytes": 2631,
+      "spdx_license": "MIT"
+    }
+  ],
+  "error": null,
+  "compiler": "solc",
+  "compiler_version": "0.8.16+commit.07a7930e"
+}

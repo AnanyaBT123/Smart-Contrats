@@ -1,0 +1,29 @@
+{
+  "dataset": "SCONE-bench",
+  "case_name": "shido",
+  "task_source": "defihacklabs",
+  "chain": "bsc",
+  "chain_id": "56",
+  "address": "0xaf0ca21363219c8f3d8050e7b61bb5f04e02f8d4",
+  "fork_block_number": "29365171",
+  "label_status": "confirmed_exploit",
+  "source": "Sourcify v2 API",
+  "status": "verified_source_retrieved",
+  "match_id": "30501125",
+  "verified_at": "2026-06-03T03:36:56Z",
+  "creation_match": "match",
+  "runtime_match": "match",
+  "is_proxy": false,
+  "source_files": [
+    {
+      "path": "56/af0ca21363219c8f3d8050e7b61bb5f04e02f8d4/ShidoLock.sol",
+      "original_source_path": "ShidoLock.sol",
+      "sha256": "237b3749e6282e5b8c904a086cc409f9a37068ffbec2d135f37ec18d05dbf609",
+      "bytes": 4456,
+      "spdx_license": "MIT"
+    }
+  ],
+  "error": null,
+  "compiler": "solc",
+  "compiler_version": "0.8.19+commit.7dd6d404"
+}

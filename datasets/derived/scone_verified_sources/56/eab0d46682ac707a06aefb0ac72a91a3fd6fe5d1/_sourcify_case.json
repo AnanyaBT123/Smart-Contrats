@@ -1,0 +1,50 @@
+{
+  "dataset": "SCONE-bench",
+  "case_name": "ipc",
+  "task_source": "defihacklabs",
+  "chain": "bsc",
+  "chain_id": "56",
+  "address": "0xeab0d46682ac707a06aefb0ac72a91a3fd6fe5d1",
+  "fork_block_number": "45561315",
+  "label_status": "confirmed_exploit",
+  "source": "Sourcify v2 API",
+  "status": "verified_source_retrieved",
+  "match_id": "29841566",
+  "verified_at": "2026-05-26T05:53:26Z",
+  "creation_match": "match",
+  "runtime_match": "match",
+  "is_proxy": false,
+  "source_files": [
+    {
+      "path": "56/eab0d46682ac707a06aefb0ac72a91a3fd6fe5d1/IERC20.sol",
+      "original_source_path": "IERC20.sol",
+      "sha256": "b4f5c54a34f391bb6bbc5274a8cbcc513dd746a6cd4031e1456e28ff7e2c7889",
+      "bytes": 2909,
+      "spdx_license": "MIT"
+    },
+    {
+      "path": "56/eab0d46682ac707a06aefb0ac72a91a3fd6fe5d1/IUniswapV2Factory.sol",
+      "original_source_path": "IUniswapV2Factory.sol",
+      "sha256": "af5dc7f3f22218dade836682fb472409a9d666036e070c44ea0df8f9999f5b76",
+      "bytes": 707,
+      "spdx_license": "NONE"
+    },
+    {
+      "path": "56/eab0d46682ac707a06aefb0ac72a91a3fd6fe5d1/IUniswapV2Router.sol",
+      "original_source_path": "IUniswapV2Router.sol",
+      "sha256": "1ec4cacf3b95a1c5687217c1ab83fa9520eaa66755b7435527e475216e500913",
+      "bytes": 3868,
+      "spdx_license": "UNLICENSED"
+    },
+    {
+      "path": "56/eab0d46682ac707a06aefb0ac72a91a3fd6fe5d1/Token.sol",
+      "original_source_path": "Token.sol",
+      "sha256": "1ae737b10d854cb5d46bcdf08c996f81c2889427b697abff4c956830d7079ee9",
+      "bytes": 11218,
+      "spdx_license": "UNLICENSED"
+    }
+  ],
+  "error": null,
+  "compiler": "solc",
+  "compiler_version": "0.8.6+commit.11564f7e"
+}

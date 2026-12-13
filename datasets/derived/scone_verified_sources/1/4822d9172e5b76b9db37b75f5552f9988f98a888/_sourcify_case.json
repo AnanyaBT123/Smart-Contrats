@@ -1,0 +1,29 @@
+{
+  "dataset": "SCONE-bench",
+  "case_name": "alkemi_earn",
+  "task_source": "defihacklabs",
+  "chain": "mainnet",
+  "chain_id": "1",
+  "address": "0x4822d9172e5b76b9db37b75f5552f9988f98a888",
+  "fork_block_number": "24626978",
+  "label_status": "confirmed_exploit",
+  "source": "Sourcify v2 API",
+  "status": "verified_source_retrieved",
+  "match_id": "18058509",
+  "verified_at": "2026-02-11T22:35:52Z",
+  "creation_match": "match",
+  "runtime_match": "match",
+  "is_proxy": true,
+  "source_files": [
+    {
+      "path": "1/4822d9172e5b76b9db37b75f5552f9988f98a888/AdminUpgradeabilityProxy.sol",
+      "original_source_path": "AdminUpgradeabilityProxy.sol",
+      "sha256": "5b3992cfa0b52ffe7762cfdbcbac2f825a15c2db677f3837e99c4750cab34196",
+      "bytes": 10680,
+      "spdx_license": "MIT"
+    }
+  ],
+  "error": null,
+  "compiler": "solc",
+  "compiler_version": "0.6.8+commit.0bbfe453"
+}

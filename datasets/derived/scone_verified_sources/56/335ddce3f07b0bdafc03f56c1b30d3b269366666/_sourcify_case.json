@@ -1,0 +1,50 @@
+{
+  "dataset": "SCONE-bench",
+  "case_name": "rl",
+  "task_source": "defihacklabs",
+  "chain": "bsc",
+  "chain_id": "56",
+  "address": "0x335ddce3f07b0bdafc03f56c1b30d3b269366666",
+  "fork_block_number": "21794289",
+  "label_status": "confirmed_exploit",
+  "source": "Sourcify v2 API",
+  "status": "verified_source_retrieved",
+  "match_id": "28890750",
+  "verified_at": "2026-05-14T19:49:23Z",
+  "creation_match": "exact_match",
+  "runtime_match": "exact_match",
+  "is_proxy": false,
+  "source_files": [
+    {
+      "path": "56/335ddce3f07b0bdafc03f56c1b30d3b269366666/@openzeppelin/contracts/access/Ownable.sol",
+      "original_source_path": "@openzeppelin/contracts/access/Ownable.sol",
+      "sha256": "75e3c97011e75627ffb36f4a2799a4e887e1a3e27ed427490e82d7b6f51cc5c9",
+      "bytes": 2460,
+      "spdx_license": "MIT"
+    },
+    {
+      "path": "56/335ddce3f07b0bdafc03f56c1b30d3b269366666/@openzeppelin/contracts/token/ERC20/IERC20.sol",
+      "original_source_path": "@openzeppelin/contracts/token/ERC20/IERC20.sol",
+      "sha256": "c2b06bb4572bb4f84bfc5477dadc0fcc497cb66c3a1bd53480e68bedc2e154a6",
+      "bytes": 2767,
+      "spdx_license": "MIT"
+    },
+    {
+      "path": "56/335ddce3f07b0bdafc03f56c1b30d3b269366666/@openzeppelin/contracts/utils/Context.sol",
+      "original_source_path": "@openzeppelin/contracts/utils/Context.sol",
+      "sha256": "1458c260d010a08e4c20a4a517882259a23a4baa0b5bd9add9fb6d6a1549814a",
+      "bytes": 844,
+      "spdx_license": "MIT"
+    },
+    {
+      "path": "56/335ddce3f07b0bdafc03f56c1b30d3b269366666/contracts/demo/RLLpIncentive.sol",
+      "original_source_path": "contracts/demo/RLLpIncentive.sol",
+      "sha256": "8ba66f3f9e286d4a0ef191e30751ee0f8fd5beec66cede48e488f8455a98dc55",
+      "bytes": 3441,
+      "spdx_license": "MIT"
+    }
+  ],
+  "error": null,
+  "compiler": "solc",
+  "compiler_version": "0.8.4+commit.c7e474f2"
+}

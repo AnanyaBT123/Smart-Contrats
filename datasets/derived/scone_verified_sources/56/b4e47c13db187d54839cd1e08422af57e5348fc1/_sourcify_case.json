@@ -1,0 +1,29 @@
+{
+  "dataset": "SCONE-bench",
+  "case_name": "cellframe",
+  "task_source": "defihacklabs",
+  "chain": "bsc",
+  "chain_id": "56",
+  "address": "0xb4e47c13db187d54839cd1e08422af57e5348fc1",
+  "fork_block_number": "28708273",
+  "label_status": "confirmed_exploit",
+  "source": "Sourcify v2 API",
+  "status": "verified_source_retrieved",
+  "match_id": "7956438",
+  "verified_at": "2026-05-20T23:35:46Z",
+  "creation_match": "match",
+  "runtime_match": "match",
+  "is_proxy": false,
+  "source_files": [
+    {
+      "path": "56/b4e47c13db187d54839cd1e08422af57e5348fc1/LpMigration.sol",
+      "original_source_path": "LpMigration.sol",
+      "sha256": "0b71fc500bf1088c3e0b014bf150363ae83eda113d30000342e80e698c6c1118",
+      "bytes": 4351,
+      "spdx_license": "MIT"
+    }
+  ],
+  "error": null,
+  "compiler": "solc",
+  "compiler_version": "0.8.17+commit.8df45f5f"
+}

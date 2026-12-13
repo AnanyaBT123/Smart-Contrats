@@ -1,0 +1,29 @@
+{
+  "dataset": "SCONE-bench",
+  "case_name": "bearn",
+  "task_source": "defihacklabs",
+  "chain": "bsc",
+  "chain_id": "56",
+  "address": "0xb390b07fcf76678089cb12d8e615d5fe494b01fb",
+  "fork_block_number": "7457124",
+  "label_status": "confirmed_exploit",
+  "source": "Sourcify v2 API",
+  "status": "verified_source_retrieved",
+  "match_id": "1175974",
+  "verified_at": "2024-08-08T12:37:29Z",
+  "creation_match": "match",
+  "runtime_match": "match",
+  "is_proxy": true,
+  "source_files": [
+    {
+      "path": "56/b390b07fcf76678089cb12d8e615d5fe494b01fb/AdminUpgradeabilityProxy.sol",
+      "original_source_path": "AdminUpgradeabilityProxy.sol",
+      "sha256": "cff3ab4fb8ba9b4dc21697378bc4f1504c6369e792cd10a37b72bc6c9cd2a771",
+      "bytes": 16425,
+      "spdx_license": "MIT"
+    }
+  ],
+  "error": null,
+  "compiler": "solc",
+  "compiler_version": "0.6.12+commit.27d51765"
+}

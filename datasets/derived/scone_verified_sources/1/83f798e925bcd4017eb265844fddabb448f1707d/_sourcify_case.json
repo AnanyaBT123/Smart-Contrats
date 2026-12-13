@@ -1,0 +1,29 @@
+{
+  "dataset": "SCONE-bench",
+  "case_name": "yearnfinance",
+  "task_source": "defihacklabs",
+  "chain": "mainnet",
+  "chain_id": "1",
+  "address": "0x83f798e925bcd4017eb265844fddabb448f1707d",
+  "fork_block_number": "17036774",
+  "label_status": "confirmed_exploit",
+  "source": "Sourcify v2 API",
+  "status": "verified_source_retrieved",
+  "match_id": "2007626",
+  "verified_at": "2024-08-08T14:22:19Z",
+  "creation_match": "match",
+  "runtime_match": "match",
+  "is_proxy": false,
+  "source_files": [
+    {
+      "path": "1/83f798e925bcd4017eb265844fddabb448f1707d/yUSDT.sol",
+      "original_source_path": "yUSDT.sol",
+      "sha256": "6f6beab05351465a9f0a0aeb916c69b21efad9da1451f856fe97912f23f7e1b1",
+      "bytes": 25730,
+      "spdx_license": null
+    }
+  ],
+  "error": null,
+  "compiler": "solc",
+  "compiler_version": "0.5.12+commit.7709ece9"
+}

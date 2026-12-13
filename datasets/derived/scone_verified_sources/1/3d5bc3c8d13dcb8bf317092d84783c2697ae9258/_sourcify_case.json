@@ -1,0 +1,106 @@
+{
+  "dataset": "SCONE-bench",
+  "case_name": "cream_2",
+  "task_source": "defihacklabs",
+  "chain": "mainnet",
+  "chain_id": "1",
+  "address": "0x3d5bc3c8d13dcb8bf317092d84783c2697ae9258",
+  "fork_block_number": "13499797",
+  "label_status": "confirmed_exploit",
+  "source": "Sourcify v2 API",
+  "status": "verified_source_retrieved",
+  "match_id": "14168883",
+  "verified_at": "2026-01-19T16:45:22Z",
+  "creation_match": "match",
+  "runtime_match": "match",
+  "is_proxy": false,
+  "source_files": [
+    {
+      "path": "1/3d5bc3c8d13dcb8bf317092d84783c2697ae9258/contracts/CToken.sol",
+      "original_source_path": "contracts/CToken.sol",
+      "sha256": "12095d2b42ab2bcb54346fa42c6e824fc94305a067e8b078d3440ff060c68d53",
+      "bytes": 64709,
+      "spdx_license": null
+    },
+    {
+      "path": "1/3d5bc3c8d13dcb8bf317092d84783c2697ae9258/contracts/CTokenInterfaces.sol",
+      "original_source_path": "contracts/CTokenInterfaces.sol",
+      "sha256": "4b3b44d663633e1b52e5d9a8749972a3ff8c4bfe0ebbf92374d831cdf8d5d1d7",
+      "bytes": 9794,
+      "spdx_license": null
+    },
+    {
+      "path": "1/3d5bc3c8d13dcb8bf317092d84783c2697ae9258/contracts/CarefulMath.sol",
+      "original_source_path": "contracts/CarefulMath.sol",
+      "sha256": "dcb5b6857f6455d1daf77feb84a4cd11d3fb191fbc8097315479e88308f89083",
+      "bytes": 2192,
+      "spdx_license": null
+    },
+    {
+      "path": "1/3d5bc3c8d13dcb8bf317092d84783c2697ae9258/contracts/ComptrollerInterface.sol",
+      "original_source_path": "contracts/ComptrollerInterface.sol",
+      "sha256": "cb5865c24fbaf27a484b2d723172eede37694a4af38ff89a5c3447e22ad26170",
+      "bytes": 2587,
+      "spdx_license": null
+    },
+    {
+      "path": "1/3d5bc3c8d13dcb8bf317092d84783c2697ae9258/contracts/ComptrollerStorage.sol",
+      "original_source_path": "contracts/ComptrollerStorage.sol",
+      "sha256": "8ff789297b7a4546b75c9d9ef0c1a7e34968440b5bf1f91856683cc0aa223243",
+      "bytes": 4055,
+      "spdx_license": null
+    },
+    {
+      "path": "1/3d5bc3c8d13dcb8bf317092d84783c2697ae9258/contracts/EIP20Interface.sol",
+      "original_source_path": "contracts/EIP20Interface.sol",
+      "sha256": "bc2ecd2927c202aab91222af287c07503cb348d8a96da3d368f195648356c4b7",
+      "bytes": 2621,
+      "spdx_license": null
+    },
+    {
+      "path": "1/3d5bc3c8d13dcb8bf317092d84783c2697ae9258/contracts/EIP20NonStandardInterface.sol",
+      "original_source_path": "contracts/EIP20NonStandardInterface.sol",
+      "sha256": "918d5790253d16e1b5221918d040399ad3598aec848b6a9007428965fe57e058",
+      "bytes": 2727,
+      "spdx_license": null
+    },
+    {
+      "path": "1/3d5bc3c8d13dcb8bf317092d84783c2697ae9258/contracts/ErrorReporter.sol",
+      "original_source_path": "contracts/ErrorReporter.sol",
+      "sha256": "b8a2e67f14e1fdc7b1eaa2df734a23497220ea5051cf2ffae97456785b2658bf",
+      "bytes": 7685,
+      "spdx_license": null
+    },
+    {
+      "path": "1/3d5bc3c8d13dcb8bf317092d84783c2697ae9258/contracts/Exponential.sol",
+      "original_source_path": "contracts/Exponential.sol",
+      "sha256": "9dbaea8302b9d3c160da77884c91adb04f75a6cc1c00f0804fd5e3eaf7127aee",
+      "bytes": 12393,
+      "spdx_license": null
+    },
+    {
+      "path": "1/3d5bc3c8d13dcb8bf317092d84783c2697ae9258/contracts/InterestRateModel.sol",
+      "original_source_path": "contracts/InterestRateModel.sol",
+      "sha256": "7d992de9a0711d9cc0a0c3d4b301377b339f1146ac6f37ea1609b34c7d0882c5",
+      "bytes": 1328,
+      "spdx_license": null
+    },
+    {
+      "path": "1/3d5bc3c8d13dcb8bf317092d84783c2697ae9258/contracts/PriceOracle.sol",
+      "original_source_path": "contracts/PriceOracle.sol",
+      "sha256": "8a5a574ee7b71ab417d5065cff4759ea32ce5c15f65e6e70fcbdd9a41d19c153",
+      "bytes": 535,
+      "spdx_license": null
+    },
+    {
+      "path": "1/3d5bc3c8d13dcb8bf317092d84783c2697ae9258/contracts/Unitroller.sol",
+      "original_source_path": "contracts/Unitroller.sol",
+      "sha256": "a56f8cf884f0bceb918bbb078aaa5cd3ef90002323787729d70fdee6b4a1c602",
+      "bytes": 5654,
+      "spdx_license": null
+    }
+  ],
+  "error": null,
+  "compiler": "solc",
+  "compiler_version": "0.5.17+commit.d19bba13"
+}

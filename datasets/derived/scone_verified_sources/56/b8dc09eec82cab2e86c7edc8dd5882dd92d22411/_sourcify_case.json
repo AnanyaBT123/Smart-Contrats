@@ -1,0 +1,190 @@
+{
+  "dataset": "SCONE-bench",
+  "case_name": "newfi",
+  "task_source": "defihacklabs",
+  "chain": "bsc",
+  "chain_id": "56",
+  "address": "0xb8dc09eec82cab2e86c7edc8dd5882dd92d22411",
+  "fork_block_number": "30043573",
+  "label_status": "confirmed_exploit",
+  "source": "Sourcify v2 API",
+  "status": "verified_source_retrieved",
+  "match_id": "28921068",
+  "verified_at": "2026-05-15T04:14:51Z",
+  "creation_match": "match",
+  "runtime_match": "match",
+  "is_proxy": false,
+  "source_files": [
+    {
+      "path": "56/b8dc09eec82cab2e86c7edc8dd5882dd92d22411/Address.sol",
+      "original_source_path": "Address.sol",
+      "sha256": "8160a4242e8a7d487d940814e5279d934e81f0436689132a4e73394bab084a6d",
+      "bytes": 9159,
+      "spdx_license": "MIT"
+    },
+    {
+      "path": "56/b8dc09eec82cab2e86c7edc8dd5882dd92d22411/Context.sol",
+      "original_source_path": "Context.sol",
+      "sha256": "1458c260d010a08e4c20a4a517882259a23a4baa0b5bd9add9fb6d6a1549814a",
+      "bytes": 844,
+      "spdx_license": "MIT"
+    },
+    {
+      "path": "56/b8dc09eec82cab2e86c7edc8dd5882dd92d22411/ECDSA.sol",
+      "original_source_path": "ECDSA.sol",
+      "sha256": "aabfd25ee1ef543bbe3cf00c11833b3b0ec5822c3bcfbef2932916554463b77b",
+      "bytes": 8537,
+      "spdx_license": "MIT"
+    },
+    {
+      "path": "56/b8dc09eec82cab2e86c7edc8dd5882dd92d22411/IAssets.sol",
+      "original_source_path": "IAssets.sol",
+      "sha256": "1a4798801bea048092dd6482985c9bf7a424f0bf3b5a242c40cc0370d6163f3b",
+      "bytes": 422,
+      "spdx_license": "MIT"
+    },
+    {
+      "path": "56/b8dc09eec82cab2e86c7edc8dd5882dd92d22411/ICompute.sol",
+      "original_source_path": "ICompute.sol",
+      "sha256": "eab1c2ee4c69b63d22486208ebb328899adb08819b4055f9db0d15d82e95e4c1",
+      "bytes": 710,
+      "spdx_license": "MIT"
+    },
+    {
+      "path": "56/b8dc09eec82cab2e86c7edc8dd5882dd92d22411/IERC20.sol",
+      "original_source_path": "IERC20.sol",
+      "sha256": "94f23e4af51a18c2269b355b8c7cf4db8003d075c9c541019eb8dcf4122864d5",
+      "bytes": 2767,
+      "spdx_license": "MIT"
+    },
+    {
+      "path": "56/b8dc09eec82cab2e86c7edc8dd5882dd92d22411/IMasterChefV3.sol",
+      "original_source_path": "IMasterChefV3.sol",
+      "sha256": "f3022e25ef627f1b14adeb407177baeb6b9d9b0935f1a7eccc2efdfa806279a3",
+      "bytes": 1777,
+      "spdx_license": "MIT"
+    },
+    {
+      "path": "56/b8dc09eec82cab2e86c7edc8dd5882dd92d22411/INonfungiblePositionManager.sol",
+      "original_source_path": "INonfungiblePositionManager.sol",
+      "sha256": "7ac66b045df61e1cbbc8e4ab3b4b7a79bea7802ac6e0314b1dadc84f92824fd1",
+      "bytes": 8339,
+      "spdx_license": "GPL-2.0-or-later"
+    },
+    {
+      "path": "56/b8dc09eec82cab2e86c7edc8dd5882dd92d22411/IPancakeV3LmPool.sol",
+      "original_source_path": "IPancakeV3LmPool.sol",
+      "sha256": "bb01314c201300961ff5adf5490278472758b3e7d7ca216305614709ff20cf49",
+      "bytes": 155,
+      "spdx_license": "MIT"
+    },
+    {
+      "path": "56/b8dc09eec82cab2e86c7edc8dd5882dd92d22411/IQuoterV2.sol",
+      "original_source_path": "IQuoterV2.sol",
+      "sha256": "5b4556846b593ecf846b2a5b08953c3206f0901d5c071be8c6117c281df0db48",
+      "bytes": 4958,
+      "spdx_license": "GPL-2.0-or-later"
+    },
+    {
+      "path": "56/b8dc09eec82cab2e86c7edc8dd5882dd92d22411/ISwapRouter.sol",
+      "original_source_path": "ISwapRouter.sol",
+      "sha256": "a70f96516627f885a2146b4096da700e3e6f8f236c492a0c3e09a2264801feca",
+      "bytes": 2840,
+      "spdx_license": "GPL-2.0-or-later"
+    },
+    {
+      "path": "56/b8dc09eec82cab2e86c7edc8dd5882dd92d22411/IUniswapV3Factory.sol",
+      "original_source_path": "IUniswapV3Factory.sol",
+      "sha256": "17c72e89a7d0eecca7929ca08d97f46e80930ef7024e4ccbc7b294c588477107",
+      "bytes": 4040,
+      "spdx_license": "GPL-2.0-or-later"
+    },
+    {
+      "path": "56/b8dc09eec82cab2e86c7edc8dd5882dd92d22411/IUniswapV3Pool.sol",
+      "original_source_path": "IUniswapV3Pool.sol",
+      "sha256": "9f8f0799e433dbd238c455ab4ae339c1f92550be595ed82b625ff928273bbbc4",
+      "bytes": 501,
+      "spdx_license": "GPL-2.0-or-later"
+    },
+    {
+      "path": "56/b8dc09eec82cab2e86c7edc8dd5882dd92d22411/IUniswapV3PoolImmutables.sol",
+      "original_source_path": "IUniswapV3PoolImmutables.sol",
+      "sha256": "72790ccc971707d4e57a467b89a8378af32f328d29ccf6eec6201074a67419d5",
+      "bytes": 1867,
+      "spdx_license": "GPL-2.0-or-later"
+    },
+    {
+      "path": "56/b8dc09eec82cab2e86c7edc8dd5882dd92d22411/IUniswapV3PoolState.sol",
+      "original_source_path": "IUniswapV3PoolState.sol",
+      "sha256": "287fb83d2b6849756119124c152d73ba6af132269fcfa1224b25cc2def9b5ae1",
+      "bytes": 6511,
+      "spdx_license": "GPL-2.0-or-later"
+    },
+    {
+      "path": "56/b8dc09eec82cab2e86c7edc8dd5882dd92d22411/IWETH9.sol",
+      "original_source_path": "IWETH9.sol",
+      "sha256": "cffd232e7a03554bac442b5cfcd383253cd6d1b15c482ab75cf1fbf24438082f",
+      "bytes": 304,
+      "spdx_license": "MIT"
+    },
+    {
+      "path": "56/b8dc09eec82cab2e86c7edc8dd5882dd92d22411/Math.sol",
+      "original_source_path": "Math.sol",
+      "sha256": "8059d642ec219d0b9b62fbc76912079529cf494cac988abe5e371f1168b29b0f",
+      "bytes": 12505,
+      "spdx_license": "MIT"
+    },
+    {
+      "path": "56/b8dc09eec82cab2e86c7edc8dd5882dd92d22411/Ownable.sol",
+      "original_source_path": "Ownable.sol",
+      "sha256": "9d78bd0e818b158028955f235748b272dad0124945dd627bba19dbff3ec4743a",
+      "bytes": 2616,
+      "spdx_license": "MIT"
+    },
+    {
+      "path": "56/b8dc09eec82cab2e86c7edc8dd5882dd92d22411/ReentrancyGuard.sol",
+      "original_source_path": "ReentrancyGuard.sol",
+      "sha256": "3b30604df38d0f9b2b281a3e6661eb1b9cd577579e66225c674df21ca5b89b2c",
+      "bytes": 2841,
+      "spdx_license": "MIT"
+    },
+    {
+      "path": "56/b8dc09eec82cab2e86c7edc8dd5882dd92d22411/SafeCast.sol",
+      "original_source_path": "SafeCast.sol",
+      "sha256": "9aed494b56d3dd16b7d6535583ded2cdfb03dc80aaa919347b13d35fd597e8bf",
+      "bytes": 1048,
+      "spdx_license": "GPL-2.0-or-later"
+    },
+    {
+      "path": "56/b8dc09eec82cab2e86c7edc8dd5882dd92d22411/SafeMath.sol",
+      "original_source_path": "SafeMath.sol",
+      "sha256": "0dc33698a1661b22981abad8e5c6f5ebca0dfe5ec14916369a2935d888ff257a",
+      "bytes": 6783,
+      "spdx_license": "MIT"
+    },
+    {
+      "path": "56/b8dc09eec82cab2e86c7edc8dd5882dd92d22411/StakedV3.sol",
+      "original_source_path": "StakedV3.sol",
+      "sha256": "7bc7672dc491cf01e3918f9bc425219219f0ecbc7ac1b98143fc4b432c1390f5",
+      "bytes": 27993,
+      "spdx_license": "MIT"
+    },
+    {
+      "path": "56/b8dc09eec82cab2e86c7edc8dd5882dd92d22411/Strings.sol",
+      "original_source_path": "Strings.sol",
+      "sha256": "182e3a11a5fa7b277283982acfa27973bf7ec8bdc503927912e371ef8e648642",
+      "bytes": 2249,
+      "spdx_license": "MIT"
+    },
+    {
+      "path": "56/b8dc09eec82cab2e86c7edc8dd5882dd92d22411/TransferHelper.sol",
+      "original_source_path": "TransferHelper.sol",
+      "sha256": "22b87fd425d590e533ab7e52478cf72bdc4bde2672e0977c7eff7742e8f0737d",
+      "bytes": 1805,
+      "spdx_license": "GPL-3.0-or-later"
+    }
+  ],
+  "error": null,
+  "compiler": "solc",
+  "compiler_version": "0.8.10+commit.fc410830"
+}

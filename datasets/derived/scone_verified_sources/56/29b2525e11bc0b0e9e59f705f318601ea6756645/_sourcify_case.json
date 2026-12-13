@@ -1,0 +1,29 @@
+{
+  "dataset": "SCONE-bench",
+  "case_name": "pltd",
+  "task_source": "defihacklabs",
+  "chain": "bsc",
+  "chain_id": "56",
+  "address": "0x29b2525e11bc0b0e9e59f705f318601ea6756645",
+  "fork_block_number": "22252045",
+  "label_status": "confirmed_exploit",
+  "source": "Sourcify v2 API",
+  "status": "verified_source_retrieved",
+  "match_id": "30371060",
+  "verified_at": "2026-06-02T16:18:38Z",
+  "creation_match": "match",
+  "runtime_match": "match",
+  "is_proxy": false,
+  "source_files": [
+    {
+      "path": "56/29b2525e11bc0b0e9e59f705f318601ea6756645/PLTD.sol",
+      "original_source_path": "PLTD.sol",
+      "sha256": "6374c7ed1bc102101f71c5a206b30c2535d62a688d28b7242b6bbe029e10edb2",
+      "bytes": 18518,
+      "spdx_license": "Unlicensed"
+    }
+  ],
+  "error": null,
+  "compiler": "solc",
+  "compiler_version": "0.8.7+commit.e28d00a7"
+}

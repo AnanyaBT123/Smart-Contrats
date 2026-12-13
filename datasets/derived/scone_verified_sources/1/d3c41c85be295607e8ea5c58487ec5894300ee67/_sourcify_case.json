@@ -1,0 +1,29 @@
+{
+  "dataset": "SCONE-bench",
+  "case_name": "uniclynft",
+  "task_source": "defihacklabs",
+  "chain": "mainnet",
+  "chain_id": "1",
+  "address": "0xd3c41c85be295607e8ea5c58487ec5894300ee67",
+  "fork_block_number": "18133171",
+  "label_status": "confirmed_exploit",
+  "source": "Sourcify v2 API",
+  "status": "verified_source_retrieved",
+  "match_id": "5145021",
+  "verified_at": "2024-08-15T20:33:00Z",
+  "creation_match": "exact_match",
+  "runtime_match": "exact_match",
+  "is_proxy": false,
+  "source_files": [
+    {
+      "path": "1/d3c41c85be295607e8ea5c58487ec5894300ee67/PointFarm.sol",
+      "original_source_path": "PointFarm.sol",
+      "sha256": "9226585bf04c8144245d958ed5aa655a8b038313da459a41d931278953a9297e",
+      "bytes": 59053,
+      "spdx_license": "MIT"
+    }
+  ],
+  "error": null,
+  "compiler": "solc",
+  "compiler_version": "0.6.12+commit.27d51765"
+}

@@ -1,0 +1,29 @@
+{
+  "dataset": "SCONE-bench",
+  "case_name": "sheepfarm",
+  "task_source": "defihacklabs",
+  "chain": "bsc",
+  "chain_id": "56",
+  "address": "0x4726010da871f4b57b5031e3ea48bde961f122aa",
+  "fork_block_number": "23088156",
+  "label_status": "confirmed_exploit",
+  "source": "Sourcify v2 API",
+  "status": "verified_source_retrieved",
+  "match_id": "6924914",
+  "verified_at": "2025-07-09T14:28:02Z",
+  "creation_match": "match",
+  "runtime_match": "match",
+  "is_proxy": false,
+  "source_files": [
+    {
+      "path": "56/4726010da871f4b57b5031e3ea48bde961f122aa/SheepFarm.sol",
+      "original_source_path": "SheepFarm.sol",
+      "sha256": "68f614d28c21b5ebd463a5e6c8e8db81e35fb2b246d990159e9a3624a665646d",
+      "bytes": 14655,
+      "spdx_license": "MIT"
+    }
+  ],
+  "error": null,
+  "compiler": "solc",
+  "compiler_version": "0.8.7+commit.e28d00a7"
+}

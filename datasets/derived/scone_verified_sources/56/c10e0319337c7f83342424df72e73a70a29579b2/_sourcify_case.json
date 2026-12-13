@@ -1,0 +1,29 @@
+{
+  "dataset": "SCONE-bench",
+  "case_name": "ast",
+  "task_source": "defihacklabs",
+  "chain": "bsc",
+  "chain_id": "56",
+  "address": "0xc10e0319337c7f83342424df72e73a70a29579b2",
+  "fork_block_number": "45964639",
+  "label_status": "confirmed_exploit",
+  "source": "Sourcify v2 API",
+  "status": "verified_source_retrieved",
+  "match_id": "28913695",
+  "verified_at": "2026-05-15T02:48:40Z",
+  "creation_match": "exact_match",
+  "runtime_match": "exact_match",
+  "is_proxy": false,
+  "source_files": [
+    {
+      "path": "56/c10e0319337c7f83342424df72e73a70a29579b2/sol1/ASTToken.sol",
+      "original_source_path": "sol1/ASTToken.sol",
+      "sha256": "df50146ef59d17d84f56777e896b5140bc111d7dee9b64478c39477e9ff3e49d",
+      "bytes": 22610,
+      "spdx_license": "Unlicense"
+    }
+  ],
+  "error": null,
+  "compiler": "solc",
+  "compiler_version": "0.8.28+commit.7893614a"
+}

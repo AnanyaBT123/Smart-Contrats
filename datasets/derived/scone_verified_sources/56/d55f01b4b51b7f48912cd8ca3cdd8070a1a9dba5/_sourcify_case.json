@@ -1,0 +1,113 @@
+{
+  "dataset": "SCONE-bench",
+  "case_name": "rikkei",
+  "task_source": "defihacklabs",
+  "chain": "bsc",
+  "chain_id": "56",
+  "address": "0xd55f01b4b51b7f48912cd8ca3cdd8070a1a9dba5",
+  "fork_block_number": "16956474",
+  "label_status": "confirmed_exploit",
+  "source": "Sourcify v2 API",
+  "status": "verified_source_retrieved",
+  "match_id": "7042423",
+  "verified_at": "2026-06-04T04:36:50Z",
+  "creation_match": "exact_match",
+  "runtime_match": "exact_match",
+  "is_proxy": false,
+  "source_files": [
+    {
+      "path": "56/d55f01b4b51b7f48912cd8ca3cdd8070a1a9dba5/contracts/CarefulMath.sol",
+      "original_source_path": "contracts/CarefulMath.sol",
+      "sha256": "4b2ebb41fa4c90266118f4f4f4f7d58eb3149cf5d3836702c8c2bbe4a9358f65",
+      "bytes": 2188,
+      "spdx_license": null
+    },
+    {
+      "path": "56/d55f01b4b51b7f48912cd8ca3cdd8070a1a9dba5/contracts/CointrollerInterface.sol",
+      "original_source_path": "contracts/CointrollerInterface.sol",
+      "sha256": "3bab7b6efab36f25764e0b11580a0849f0e737899eb4c2c200d36b2c49a4135e",
+      "bytes": 2587,
+      "spdx_license": null
+    },
+    {
+      "path": "56/d55f01b4b51b7f48912cd8ca3cdd8070a1a9dba5/contracts/EIP20Interface.sol",
+      "original_source_path": "contracts/EIP20Interface.sol",
+      "sha256": "bc2ecd2927c202aab91222af287c07503cb348d8a96da3d368f195648356c4b7",
+      "bytes": 2621,
+      "spdx_license": null
+    },
+    {
+      "path": "56/d55f01b4b51b7f48912cd8ca3cdd8070a1a9dba5/contracts/EIP20NonStandardInterface.sol",
+      "original_source_path": "contracts/EIP20NonStandardInterface.sol",
+      "sha256": "9ce447afd55675f932a48581c5898b6f5e08840d9ff4a095de0c97196dce540f",
+      "bytes": 2727,
+      "spdx_license": null
+    },
+    {
+      "path": "56/d55f01b4b51b7f48912cd8ca3cdd8070a1a9dba5/contracts/ErrorReporter.sol",
+      "original_source_path": "contracts/ErrorReporter.sol",
+      "sha256": "edf556b1690768caa0bab72e53be1cb105b0e8aeaa96d0745f3935ac94b5f38a",
+      "bytes": 7685,
+      "spdx_license": null
+    },
+    {
+      "path": "56/d55f01b4b51b7f48912cd8ca3cdd8070a1a9dba5/contracts/Exponential.sol",
+      "original_source_path": "contracts/Exponential.sol",
+      "sha256": "1f43b26e2d2cdf93b4b2e2d6bf5fd05a52cd846bcbba40a209e1fde4508348d6",
+      "bytes": 6971,
+      "spdx_license": null
+    },
+    {
+      "path": "56/d55f01b4b51b7f48912cd8ca3cdd8070a1a9dba5/contracts/ExponentialNoError.sol",
+      "original_source_path": "contracts/ExponentialNoError.sol",
+      "sha256": "763ca318af5d13135272869ff5354d2a9444b636b42d0be0cc33a0268f2a3e57",
+      "bytes": 6574,
+      "spdx_license": null
+    },
+    {
+      "path": "56/d55f01b4b51b7f48912cd8ca3cdd8070a1a9dba5/contracts/InterestRateModel.sol",
+      "original_source_path": "contracts/InterestRateModel.sol",
+      "sha256": "b1cfb4decf218af9a48463aea2d86f992c91432a49f7916516ffafe1f6a1fa67",
+      "bytes": 1318,
+      "spdx_license": null
+    },
+    {
+      "path": "56/d55f01b4b51b7f48912cd8ca3cdd8070a1a9dba5/contracts/PriceOracle.sol",
+      "original_source_path": "contracts/PriceOracle.sol",
+      "sha256": "0de3a9a91987a4a9116add1c1200539332cba0825306faf97d5c89bf6430e1f2",
+      "bytes": 535,
+      "spdx_license": null
+    },
+    {
+      "path": "56/d55f01b4b51b7f48912cd8ca3cdd8070a1a9dba5/contracts/RBep20.sol",
+      "original_source_path": "contracts/RBep20.sol",
+      "sha256": "9dadde414e8244cae5088ce7f6883a47868ba79c61c3f780f8abeabf019ad3fe",
+      "bytes": 9452,
+      "spdx_license": null
+    },
+    {
+      "path": "56/d55f01b4b51b7f48912cd8ca3cdd8070a1a9dba5/contracts/RToken.sol",
+      "original_source_path": "contracts/RToken.sol",
+      "sha256": "3a4b912416d93d11f6f618218cf0d8aec59974aadcae46b9e247bc5415488b40",
+      "bytes": 64839,
+      "spdx_license": null
+    },
+    {
+      "path": "56/d55f01b4b51b7f48912cd8ca3cdd8070a1a9dba5/contracts/RTokenInterfaces.sol",
+      "original_source_path": "contracts/RTokenInterfaces.sol",
+      "sha256": "12d43b93c9130c624b2e3e17758c4a5449811bbc6b267c94e1ee126b2cc48b6f",
+      "bytes": 9903,
+      "spdx_license": null
+    },
+    {
+      "path": "56/d55f01b4b51b7f48912cd8ca3cdd8070a1a9dba5/contracts/SimplePriceOracle.sol",
+      "original_source_path": "contracts/SimplePriceOracle.sol",
+      "sha256": "f03754353a53b2be2d81e1994e07c54d1f008cb1ea26109b4c5d32633da31b81",
+      "bytes": 1136,
+      "spdx_license": null
+    }
+  ],
+  "error": null,
+  "compiler": "solc",
+  "compiler_version": "0.5.16+commit.9c3226ce"
+}

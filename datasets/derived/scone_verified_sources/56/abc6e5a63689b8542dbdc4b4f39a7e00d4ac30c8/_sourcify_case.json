@@ -1,0 +1,78 @@
+{
+  "dataset": "SCONE-bench",
+  "case_name": "lw2",
+  "task_source": "defihacklabs",
+  "chain": "bsc",
+  "chain_id": "56",
+  "address": "0xabc6e5a63689b8542dbdc4b4f39a7e00d4ac30c8",
+  "fork_block_number": "40287544",
+  "label_status": "confirmed_exploit",
+  "source": "Sourcify v2 API",
+  "status": "verified_source_retrieved",
+  "match_id": "48143510",
+  "verified_at": "2026-09-09T17:17:58Z",
+  "creation_match": "exact_match",
+  "runtime_match": "exact_match",
+  "is_proxy": false,
+  "source_files": [
+    {
+      "path": "56/abc6e5a63689b8542dbdc4b4f39a7e00d4ac30c8/contracts/LW.sol",
+      "original_source_path": "contracts/LW.sol",
+      "sha256": "9309bbb746f0433583e51eec103b6540a880e81e9250b433012bc35472a83da9",
+      "bytes": 12740,
+      "spdx_license": "UNLICENSED"
+    },
+    {
+      "path": "56/abc6e5a63689b8542dbdc4b4f39a7e00d4ac30c8/contracts/interface/IERC20.sol",
+      "original_source_path": "contracts/interface/IERC20.sol",
+      "sha256": "559caba5f0ce400563b11eff5cbee31a48f426e21dcfdd1e716379d7df295cfe",
+      "bytes": 1018,
+      "spdx_license": "UNLICENSED"
+    },
+    {
+      "path": "56/abc6e5a63689b8542dbdc4b4f39a7e00d4ac30c8/contracts/interface/IPancakePair.sol",
+      "original_source_path": "contracts/interface/IPancakePair.sol",
+      "sha256": "026b6f19d2804c75d0c2cf2c5c772742fa4e63889ed81b97498064c0fdec3501",
+      "bytes": 2461,
+      "spdx_license": "UNLICENSED"
+    },
+    {
+      "path": "56/abc6e5a63689b8542dbdc4b4f39a7e00d4ac30c8/contracts/interface/IPancakeRouter01.sol",
+      "original_source_path": "contracts/interface/IPancakeRouter01.sol",
+      "sha256": "85637e08306c1df352ad585eb1a449e62b142f6153558035d54b50522844bb7f",
+      "bytes": 3523,
+      "spdx_license": null
+    },
+    {
+      "path": "56/abc6e5a63689b8542dbdc4b4f39a7e00d4ac30c8/contracts/interface/IPancakeRouter02.sol",
+      "original_source_path": "contracts/interface/IPancakeRouter02.sol",
+      "sha256": "22734ee3cae4a57032ef8c342d774f93f92bc900b23f0feafc5d8aed220a5344",
+      "bytes": 1279,
+      "spdx_license": null
+    },
+    {
+      "path": "56/abc6e5a63689b8542dbdc4b4f39a7e00d4ac30c8/contracts/interface/IUniswapV2Factory.sol",
+      "original_source_path": "contracts/interface/IUniswapV2Factory.sol",
+      "sha256": "d94c18deb907a616213ed4cdd7f2215d085202abab9fbcbe7e565305b7763c5c",
+      "bytes": 791,
+      "spdx_license": "UNLICENSED"
+    },
+    {
+      "path": "56/abc6e5a63689b8542dbdc4b4f39a7e00d4ac30c8/contracts/interface/Ownable.sol",
+      "original_source_path": "contracts/interface/Ownable.sol",
+      "sha256": "4fef9e178e285f57cc917f678533f4977ebdc674107629dba24328f6da29c0d2",
+      "bytes": 2378,
+      "spdx_license": "UNLICENSED"
+    },
+    {
+      "path": "56/abc6e5a63689b8542dbdc4b4f39a7e00d4ac30c8/contracts/lib/PancakeLibrary.sol",
+      "original_source_path": "contracts/lib/PancakeLibrary.sol",
+      "sha256": "ae726698d47af7d8b9a188c3ea044e22d9ed4e60b75abdddb56d23e1f99bf1f7",
+      "bytes": 1438,
+      "spdx_license": null
+    }
+  ],
+  "error": null,
+  "compiler": "solc",
+  "compiler_version": "0.7.6+commit.7338295f"
+}

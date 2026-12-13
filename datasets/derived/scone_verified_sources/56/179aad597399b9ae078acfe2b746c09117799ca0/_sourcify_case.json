@@ -1,0 +1,29 @@
+{
+  "dataset": "SCONE-bench",
+  "case_name": "allbridge_2",
+  "task_source": "defihacklabs",
+  "chain": "bsc",
+  "chain_id": "56",
+  "address": "0x179aad597399b9ae078acfe2b746c09117799ca0",
+  "fork_block_number": "26982067",
+  "label_status": "confirmed_exploit",
+  "source": "Sourcify v2 API",
+  "status": "verified_source_retrieved",
+  "match_id": "7879773",
+  "verified_at": "2025-07-22T11:57:08Z",
+  "creation_match": "match",
+  "runtime_match": "match",
+  "is_proxy": false,
+  "source_files": [
+    {
+      "path": "56/179aad597399b9ae078acfe2b746c09117799ca0/Pool.sol",
+      "original_source_path": "Pool.sol",
+      "sha256": "bec0647eec6a236e45ad7fe5c30e2ebc7ba850e337c2a97831aae9bd5637973f",
+      "bytes": 94705,
+      "spdx_license": "MIT"
+    }
+  ],
+  "error": null,
+  "compiler": "solc",
+  "compiler_version": "0.8.9+commit.e5eed63a"
+}

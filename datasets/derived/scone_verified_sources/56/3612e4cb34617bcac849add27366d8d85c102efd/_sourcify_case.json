@@ -1,0 +1,162 @@
+{
+  "dataset": "SCONE-bench",
+  "case_name": "ydt_token",
+  "task_source": "defihacklabs",
+  "chain": "bsc",
+  "chain_id": "56",
+  "address": "0x3612e4cb34617bcac849add27366d8d85c102efd",
+  "fork_block_number": "50273545",
+  "label_status": "confirmed_exploit",
+  "source": "Sourcify v2 API",
+  "status": "verified_source_retrieved",
+  "match_id": "30479309",
+  "verified_at": "2026-06-03T01:36:50Z",
+  "creation_match": "exact_match",
+  "runtime_match": "exact_match",
+  "is_proxy": false,
+  "source_files": [
+    {
+      "path": "56/3612e4cb34617bcac849add27366d8d85c102efd/@openzeppelin/contracts/access/Ownable.sol",
+      "original_source_path": "@openzeppelin/contracts/access/Ownable.sol",
+      "sha256": "a8e4e1ae19d9bd3e8b0a6d46577eec098c01fbaffd3ec1252fd20d799e73393b",
+      "bytes": 2616,
+      "spdx_license": "MIT"
+    },
+    {
+      "path": "56/3612e4cb34617bcac849add27366d8d85c102efd/@openzeppelin/contracts/security/ReentrancyGuard.sol",
+      "original_source_path": "@openzeppelin/contracts/security/ReentrancyGuard.sol",
+      "sha256": "fa97ea556c990ee44f2ef4c80d4ef7d0af3f5f9b33a02142911140688106f5a9",
+      "bytes": 3127,
+      "spdx_license": "MIT"
+    },
+    {
+      "path": "56/3612e4cb34617bcac849add27366d8d85c102efd/@openzeppelin/contracts/token/ERC20/ERC20.sol",
+      "original_source_path": "@openzeppelin/contracts/token/ERC20/ERC20.sol",
+      "sha256": "d20d52b4be98738b8aa52b5bb0f88943f62128969b33d654fbca731539a7fe0a",
+      "bytes": 12845,
+      "spdx_license": "MIT"
+    },
+    {
+      "path": "56/3612e4cb34617bcac849add27366d8d85c102efd/@openzeppelin/contracts/token/ERC20/IERC20.sol",
+      "original_source_path": "@openzeppelin/contracts/token/ERC20/IERC20.sol",
+      "sha256": "7ebde70853ccafcf1876900dad458f46eb9444d591d39bfc58e952e2582f5587",
+      "bytes": 2737,
+      "spdx_license": "MIT"
+    },
+    {
+      "path": "56/3612e4cb34617bcac849add27366d8d85c102efd/@openzeppelin/contracts/token/ERC20/extensions/IERC20Metadata.sol",
+      "original_source_path": "@openzeppelin/contracts/token/ERC20/extensions/IERC20Metadata.sol",
+      "sha256": "af5c8a77965cc82c33b7ff844deb9826166689e55dc037a7f2f790d057811990",
+      "bytes": 683,
+      "spdx_license": "MIT"
+    },
+    {
+      "path": "56/3612e4cb34617bcac849add27366d8d85c102efd/@openzeppelin/contracts/token/ERC20/extensions/IERC20Permit.sol",
+      "original_source_path": "@openzeppelin/contracts/token/ERC20/extensions/IERC20Permit.sol",
+      "sha256": "bbf4d26d660ce8f9c9887af3a46bf4eab5f4c15eb8413ad89b65ecdd05dee7a9",
+      "bytes": 3802,
+      "spdx_license": "MIT"
+    },
+    {
+      "path": "56/3612e4cb34617bcac849add27366d8d85c102efd/@openzeppelin/contracts/token/ERC20/utils/SafeERC20.sol",
+      "original_source_path": "@openzeppelin/contracts/token/ERC20/utils/SafeERC20.sol",
+      "sha256": "82dc918d8df553e2461b96595580e565424b407d73dab8a7ce4bde479810fb2a",
+      "bytes": 6936,
+      "spdx_license": "MIT"
+    },
+    {
+      "path": "56/3612e4cb34617bcac849add27366d8d85c102efd/@openzeppelin/contracts/utils/Address.sol",
+      "original_source_path": "@openzeppelin/contracts/utils/Address.sol",
+      "sha256": "8b85a2463eda119c2f42c34fa3d942b61aee65df381f48ed436fe8edb3a7d602",
+      "bytes": 9364,
+      "spdx_license": "MIT"
+    },
+    {
+      "path": "56/3612e4cb34617bcac849add27366d8d85c102efd/@openzeppelin/contracts/utils/Context.sol",
+      "original_source_path": "@openzeppelin/contracts/utils/Context.sol",
+      "sha256": "b2cfee351bcafd0f8f27c72d76c054df9b571b62cfac4781ed12c86354e2a56c",
+      "bytes": 962,
+      "spdx_license": "MIT"
+    },
+    {
+      "path": "56/3612e4cb34617bcac849add27366d8d85c102efd/@openzeppelin/contracts/utils/math/SafeMath.sol",
+      "original_source_path": "@openzeppelin/contracts/utils/math/SafeMath.sol",
+      "sha256": "fc16aa4564878e1bb65740239d0c1422451cd32136306626ac37f5d5e0606a7b",
+      "bytes": 6693,
+      "spdx_license": "MIT"
+    },
+    {
+      "path": "56/3612e4cb34617bcac849add27366d8d85c102efd/@uniswap/v2-periphery/contracts/interfaces/IUniswapV2Router01.sol",
+      "original_source_path": "@uniswap/v2-periphery/contracts/interfaces/IUniswapV2Router01.sol",
+      "sha256": "0439ffe0fd4a5e1f4e22d71ddbda76d63d61679947d158cba4ee0a1da60cf663",
+      "bytes": 3526,
+      "spdx_license": null
+    },
+    {
+      "path": "56/3612e4cb34617bcac849add27366d8d85c102efd/@uniswap/v2-periphery/contracts/interfaces/IUniswapV2Router02.sol",
+      "original_source_path": "@uniswap/v2-periphery/contracts/interfaces/IUniswapV2Router02.sol",
+      "sha256": "a2900701961cb0b6152fc073856b972564f7c798797a4a044e83d2ab8f0e8d38",
+      "bytes": 1286,
+      "spdx_license": null
+    },
+    {
+      "path": "56/3612e4cb34617bcac849add27366d8d85c102efd/contracts/YDTToken/DeflationModule.sol",
+      "original_source_path": "contracts/YDTToken/DeflationModule.sol",
+      "sha256": "77626b8f6062c74da448582de3069c069996c56abd21443c8c6d8b177c58d10d",
+      "bytes": 5025,
+      "spdx_license": "MIT"
+    },
+    {
+      "path": "56/3612e4cb34617bcac849add27366d8d85c102efd/contracts/YDTToken/LPHolderTrackingModule.sol",
+      "original_source_path": "contracts/YDTToken/LPHolderTrackingModule.sol",
+      "sha256": "3c6f5b94511583d6b1bfd8b1dba58f6961e3665256bb8137005eef53cfdda0c6",
+      "bytes": 14335,
+      "spdx_license": "MIT"
+    },
+    {
+      "path": "56/3612e4cb34617bcac849add27366d8d85c102efd/contracts/YDTToken/LiquidityModule.sol",
+      "original_source_path": "contracts/YDTToken/LiquidityModule.sol",
+      "sha256": "85026e3f1006a5f759f07763840feb10970f650850bfcbe71b3c027736343f65",
+      "bytes": 7321,
+      "spdx_license": "MIT"
+    },
+    {
+      "path": "56/3612e4cb34617bcac849add27366d8d85c102efd/contracts/YDTToken/LiquidityRemovalModule.sol",
+      "original_source_path": "contracts/YDTToken/LiquidityRemovalModule.sol",
+      "sha256": "34dcb6acf84626c5f9a4d1a3f3808c16f6e1ecd0c085f205c2a43a37e5f1dc55",
+      "bytes": 6106,
+      "spdx_license": "MIT"
+    },
+    {
+      "path": "56/3612e4cb34617bcac849add27366d8d85c102efd/contracts/YDTToken/ReferralModule.sol",
+      "original_source_path": "contracts/YDTToken/ReferralModule.sol",
+      "sha256": "176d8fc3ed01bcdf985de9ed7e9ef86277cad1c6c602d74110643132e543af14",
+      "bytes": 8866,
+      "spdx_license": "MIT"
+    },
+    {
+      "path": "56/3612e4cb34617bcac849add27366d8d85c102efd/contracts/YDTToken/TaxModule.sol",
+      "original_source_path": "contracts/YDTToken/TaxModule.sol",
+      "sha256": "fa623a911ec795c2341760ab2c7f7e414a7ddc68d7321369b88c5c4b5de87a66",
+      "bytes": 3352,
+      "spdx_license": "MIT"
+    },
+    {
+      "path": "56/3612e4cb34617bcac849add27366d8d85c102efd/contracts/YDTToken/YDTMainContract.sol",
+      "original_source_path": "contracts/YDTToken/YDTMainContract.sol",
+      "sha256": "6ca744563f82b03d94a9a08c202340dfc6b722d408f80f1ab772353774b45b60",
+      "bytes": 15398,
+      "spdx_license": "MIT"
+    },
+    {
+      "path": "56/3612e4cb34617bcac849add27366d8d85c102efd/hardhat/console.sol",
+      "original_source_path": "hardhat/console.sol",
+      "sha256": "5a6db75ebe2603ab1ce17c40f48447f3040268675f027a77fe5e9b236f4e31dd",
+      "bytes": 69001,
+      "spdx_license": "MIT"
+    }
+  ],
+  "error": null,
+  "compiler": "solc",
+  "compiler_version": "0.8.28+commit.7893614a"
+}

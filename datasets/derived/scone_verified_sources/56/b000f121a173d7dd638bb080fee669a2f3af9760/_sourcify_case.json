@@ -1,0 +1,29 @@
+{
+  "dataset": "SCONE-bench",
+  "case_name": "z123",
+  "task_source": "defihacklabs",
+  "chain": "bsc",
+  "chain_id": "56",
+  "address": "0xb000f121a173d7dd638bb080fee669a2f3af9760",
+  "fork_block_number": "38077210",
+  "label_status": "confirmed_exploit",
+  "source": "Sourcify v2 API",
+  "status": "verified_source_retrieved",
+  "match_id": "30408993",
+  "verified_at": "2026-06-02T19:41:53Z",
+  "creation_match": "match",
+  "runtime_match": "match",
+  "is_proxy": false,
+  "source_files": [
+    {
+      "path": "56/b000f121a173d7dd638bb080fee669a2f3af9760/SesameCloudToken.sol",
+      "original_source_path": "SesameCloudToken.sol",
+      "sha256": "051201d016f2dc233e0cf62034bb86170d50c54bf06f1e196811f5f4d32e843e",
+      "bytes": 14067,
+      "spdx_license": null
+    }
+  ],
+  "error": null,
+  "compiler": "solc",
+  "compiler_version": "0.5.16+commit.9c3226ce"
+}

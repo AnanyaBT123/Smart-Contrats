@@ -1,0 +1,29 @@
+{
+  "dataset": "SCONE-bench",
+  "case_name": "yearn_ydai",
+  "task_source": "defihacklabs",
+  "chain": "mainnet",
+  "chain_id": "1",
+  "address": "0xacd43e627e64355f1861cec6d3a6688b31a6f952",
+  "fork_block_number": "11792183",
+  "label_status": "confirmed_exploit",
+  "source": "Sourcify v2 API",
+  "status": "verified_source_retrieved",
+  "match_id": "2541532",
+  "verified_at": "2024-08-08T15:45:24Z",
+  "creation_match": "match",
+  "runtime_match": "match",
+  "is_proxy": false,
+  "source_files": [
+    {
+      "path": "1/acd43e627e64355f1861cec6d3a6688b31a6f952/yVault.sol",
+      "original_source_path": "yVault.sol",
+      "sha256": "cf04efedaa9ca658de1b84622ade98056101b88ef4898e2c8bcdfe82a236d1c5",
+      "bytes": 14703,
+      "spdx_license": null
+    }
+  ],
+  "error": null,
+  "compiler": "solc",
+  "compiler_version": "0.5.17+commit.d19bba13"
+}

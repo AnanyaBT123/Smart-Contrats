@@ -1,0 +1,57 @@
+{
+  "dataset": "SCONE-bench",
+  "case_name": "cftoken",
+  "task_source": "defihacklabs",
+  "chain": "bsc",
+  "chain_id": "56",
+  "address": "0x8b7218cf6ac641382d7c723de8aa173e98a80196",
+  "fork_block_number": "16841980",
+  "label_status": "confirmed_exploit",
+  "source": "Sourcify v2 API",
+  "status": "verified_source_retrieved",
+  "match_id": "6978441",
+  "verified_at": "2025-07-10T07:44:13Z",
+  "creation_match": "match",
+  "runtime_match": "match",
+  "is_proxy": false,
+  "source_files": [
+    {
+      "path": "56/8b7218cf6ac641382d7c723de8aa173e98a80196/CFTokenSinglePool_merge.sol",
+      "original_source_path": "CFTokenSinglePool_merge.sol",
+      "sha256": "36bd80c744eeae6f2bba927cb9aeefb55368244b1eee921f4564abd7ddc96675",
+      "bytes": 20058,
+      "spdx_license": null
+    },
+    {
+      "path": "56/8b7218cf6ac641382d7c723de8aa173e98a80196/Context.sol",
+      "original_source_path": "Context.sol",
+      "sha256": "fac108458f6b48f68d6885f37010198a2eee1b6e37cb22c09d8dad7a31128e44",
+      "bytes": 1107,
+      "spdx_license": "GPL-3.0-or-later"
+    },
+    {
+      "path": "56/8b7218cf6ac641382d7c723de8aa173e98a80196/IBEP20.sol",
+      "original_source_path": "IBEP20.sol",
+      "sha256": "6b3774ca2311a3dcfb56f355dfe070045f194a153916a4db1f9f4d62046abfdc",
+      "bytes": 3125,
+      "spdx_license": "GPL-3.0-or-later"
+    },
+    {
+      "path": "56/8b7218cf6ac641382d7c723de8aa173e98a80196/Ownable.sol",
+      "original_source_path": "Ownable.sol",
+      "sha256": "61f9362fdba50378a6008fd02bf774760622527a5bb742dd2192a2224ad9fc94",
+      "bytes": 2420,
+      "spdx_license": "GPL-3.0-or-later"
+    },
+    {
+      "path": "56/8b7218cf6ac641382d7c723de8aa173e98a80196/SafeMath.sol",
+      "original_source_path": "SafeMath.sol",
+      "sha256": "d470abeade4c0346f3198eb7126413a25d4312b2ff5ac77e4bad12b5359b6fe4",
+      "bytes": 5817,
+      "spdx_license": "MIT"
+    }
+  ],
+  "error": null,
+  "compiler": "solc",
+  "compiler_version": "0.6.12+commit.27d51765"
+}

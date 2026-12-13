@@ -1,0 +1,29 @@
+{
+  "dataset": "SCONE-bench",
+  "case_name": "sashatoken",
+  "task_source": "defihacklabs",
+  "chain": "mainnet",
+  "chain_id": "1",
+  "address": "0xd1456d1b9ceb59abd4423a49d40942a9485ceef6",
+  "fork_block_number": "20905301",
+  "label_status": "confirmed_exploit",
+  "source": "Sourcify v2 API",
+  "status": "verified_source_retrieved",
+  "match_id": "5469990",
+  "verified_at": "2024-10-06T00:50:35Z",
+  "creation_match": "match",
+  "runtime_match": "match",
+  "is_proxy": false,
+  "source_files": [
+    {
+      "path": "1/d1456d1b9ceb59abd4423a49d40942a9485ceef6/SASHA.sol",
+      "original_source_path": "SASHA.sol",
+      "sha256": "3592c816fe1099902c2087b15372a3aa1860ff94323bf2f3ea7679e0d56853a1",
+      "bytes": 20342,
+      "spdx_license": "MIT"
+    }
+  ],
+  "error": null,
+  "compiler": "solc",
+  "compiler_version": "0.8.25+commit.b61c2a91"
+}

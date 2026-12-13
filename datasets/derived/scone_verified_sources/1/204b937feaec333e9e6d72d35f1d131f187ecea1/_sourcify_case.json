@@ -1,0 +1,43 @@
+{
+  "dataset": "SCONE-bench",
+  "case_name": "hexotic",
+  "task_source": "defihacklabs",
+  "chain": "mainnet",
+  "chain_id": "1",
+  "address": "0x204b937feaec333e9e6d72d35f1d131f187ecea1",
+  "fork_block_number": "23260640",
+  "label_status": "confirmed_exploit",
+  "source": "Sourcify v2 API",
+  "status": "verified_source_retrieved",
+  "match_id": "6492828",
+  "verified_at": "2025-06-21T12:02:09Z",
+  "creation_match": "match",
+  "runtime_match": "match",
+  "is_proxy": false,
+  "source_files": [
+    {
+      "path": "1/204b937feaec333e9e6d72d35f1d131f187ecea1/erc20.sol",
+      "original_source_path": "erc20.sol",
+      "sha256": "f3b132a9f10201eb9d66a65810e94fb9ceeeeaac07c3e470f96d9ef9ce845429",
+      "bytes": 977,
+      "spdx_license": null
+    },
+    {
+      "path": "1/204b937feaec333e9e6d72d35f1d131f187ecea1/hex-otc.sol",
+      "original_source_path": "hex-otc.sol",
+      "sha256": "afdef0a1b3c6cbcc7871a5b4a1ada26e3799c5b396276804ee14f985c5a55b46",
+      "bytes": 8858,
+      "spdx_license": null
+    },
+    {
+      "path": "1/204b937feaec333e9e6d72d35f1d131f187ecea1/math.sol",
+      "original_source_path": "math.sol",
+      "sha256": "b004b8eab93f46e3cdf202a31aa1b76fd917a92e689de57a3146a94747367c0a",
+      "bytes": 2918,
+      "spdx_license": null
+    }
+  ],
+  "error": null,
+  "compiler": "solc",
+  "compiler_version": "0.4.26+commit.4563c3fc"
+}

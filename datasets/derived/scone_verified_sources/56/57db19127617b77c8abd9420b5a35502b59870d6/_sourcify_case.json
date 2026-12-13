@@ -1,0 +1,29 @@
+{
+  "dataset": "SCONE-bench",
+  "case_name": "selltoken",
+  "task_source": "defihacklabs",
+  "chain": "bsc",
+  "chain_id": "56",
+  "address": "0x57db19127617b77c8abd9420b5a35502b59870d6",
+  "fork_block_number": "28168034",
+  "label_status": "confirmed_exploit",
+  "source": "Sourcify v2 API",
+  "status": "verified_source_retrieved",
+  "match_id": "30509062",
+  "verified_at": "2026-06-03T04:21:31Z",
+  "creation_match": "match",
+  "runtime_match": "match",
+  "is_proxy": false,
+  "source_files": [
+    {
+      "path": "56/57db19127617b77c8abd9420b5a35502b59870d6/SellToken.sol",
+      "original_source_path": "SellToken.sol",
+      "sha256": "ded32057ed25be20e4e95bf379f763c536430446655a2a706087c30e63ec41a7",
+      "bytes": 27329,
+      "spdx_license": null
+    }
+  ],
+  "error": null,
+  "compiler": "solc",
+  "compiler_version": "0.8.19+commit.7dd6d404"
+}

@@ -1,0 +1,99 @@
+{
+  "dataset": "SCONE-bench",
+  "case_name": "fpc",
+  "task_source": "defihacklabs",
+  "chain": "bsc",
+  "chain_id": "56",
+  "address": "0xb192d4a737430aa61cea4ce9bfb6432f7d42592f",
+  "fork_block_number": "52624700",
+  "label_status": "confirmed_exploit",
+  "source": "Sourcify v2 API",
+  "status": "verified_source_retrieved",
+  "match_id": "6679783",
+  "verified_at": "2025-06-30T14:57:20Z",
+  "creation_match": "exact_match",
+  "runtime_match": "exact_match",
+  "is_proxy": false,
+  "source_files": [
+    {
+      "path": "56/b192d4a737430aa61cea4ce9bfb6432f7d42592f/@openzeppelin/contracts/access/Ownable.sol",
+      "original_source_path": "@openzeppelin/contracts/access/Ownable.sol",
+      "sha256": "38578bd71c0a909840e67202db527cc6b4e6b437e0f39f0c909da32c1e30cb81",
+      "bytes": 3102,
+      "spdx_license": "MIT"
+    },
+    {
+      "path": "56/b192d4a737430aa61cea4ce9bfb6432f7d42592f/@openzeppelin/contracts/interfaces/draft-IERC6093.sol",
+      "original_source_path": "@openzeppelin/contracts/interfaces/draft-IERC6093.sol",
+      "sha256": "56380323009ef4a119d44550b910fde1bff9cedde8f7f4c690152c7629bc3338",
+      "bytes": 6538,
+      "spdx_license": "MIT"
+    },
+    {
+      "path": "56/b192d4a737430aa61cea4ce9bfb6432f7d42592f/@openzeppelin/contracts/token/ERC20/ERC20.sol",
+      "original_source_path": "@openzeppelin/contracts/token/ERC20/ERC20.sol",
+      "sha256": "c322867b0b30f6d5f791e5ab9af5e3f5ff1c8c127906748f6725e592a5f40719",
+      "bytes": 10894,
+      "spdx_license": "MIT"
+    },
+    {
+      "path": "56/b192d4a737430aa61cea4ce9bfb6432f7d42592f/@openzeppelin/contracts/token/ERC20/IERC20.sol",
+      "original_source_path": "@openzeppelin/contracts/token/ERC20/IERC20.sol",
+      "sha256": "6f2faae462e286e24e091d7718575179644dc60e79936ef0c92e2d1ab3ca3cee",
+      "bytes": 2779,
+      "spdx_license": "MIT"
+    },
+    {
+      "path": "56/b192d4a737430aa61cea4ce9bfb6432f7d42592f/@openzeppelin/contracts/token/ERC20/extensions/IERC20Metadata.sol",
+      "original_source_path": "@openzeppelin/contracts/token/ERC20/extensions/IERC20Metadata.sol",
+      "sha256": "9e7c70ec72d2f7d592e23ea84f3852b04f91f6f644ce57e0263493046b36afb9",
+      "bytes": 684,
+      "spdx_license": "MIT"
+    },
+    {
+      "path": "56/b192d4a737430aa61cea4ce9bfb6432f7d42592f/@openzeppelin/contracts/utils/Context.sol",
+      "original_source_path": "@openzeppelin/contracts/utils/Context.sol",
+      "sha256": "847fda5460fee70f56f4200f59b82ae622bb03c79c77e67af010e31b7e2cc5b6",
+      "bytes": 963,
+      "spdx_license": "MIT"
+    },
+    {
+      "path": "56/b192d4a737430aa61cea4ce9bfb6432f7d42592f/@uniswap/v2-core/contracts/interfaces/IUniswapV2Factory.sol",
+      "original_source_path": "@uniswap/v2-core/contracts/interfaces/IUniswapV2Factory.sol",
+      "sha256": "51d056199e3f5e41cb1a9f11ce581aa3e190cc982db5771ffeef8d8d1f962a0d",
+      "bytes": 661,
+      "spdx_license": null
+    },
+    {
+      "path": "56/b192d4a737430aa61cea4ce9bfb6432f7d42592f/@uniswap/v2-core/contracts/interfaces/IUniswapV2Pair.sol",
+      "original_source_path": "@uniswap/v2-core/contracts/interfaces/IUniswapV2Pair.sol",
+      "sha256": "29c75e69ce173ff8b498584700fef76bc81498c1d98120e2877a1439f0c31b5a",
+      "bytes": 2424,
+      "spdx_license": null
+    },
+    {
+      "path": "56/b192d4a737430aa61cea4ce9bfb6432f7d42592f/@uniswap/v2-periphery/contracts/interfaces/IUniswapV2Router01.sol",
+      "original_source_path": "@uniswap/v2-periphery/contracts/interfaces/IUniswapV2Router01.sol",
+      "sha256": "0439ffe0fd4a5e1f4e22d71ddbda76d63d61679947d158cba4ee0a1da60cf663",
+      "bytes": 3526,
+      "spdx_license": null
+    },
+    {
+      "path": "56/b192d4a737430aa61cea4ce9bfb6432f7d42592f/@uniswap/v2-periphery/contracts/interfaces/IUniswapV2Router02.sol",
+      "original_source_path": "@uniswap/v2-periphery/contracts/interfaces/IUniswapV2Router02.sol",
+      "sha256": "a2900701961cb0b6152fc073856b972564f7c798797a4a044e83d2ab8f0e8d38",
+      "bytes": 1286,
+      "spdx_license": null
+    },
+    {
+      "path": "56/b192d4a737430aa61cea4ce9bfb6432f7d42592f/future/token.sol",
+      "original_source_path": "future/token.sol",
+      "sha256": "a6d296e60f5c3cdb0535e77091b34c5c143fd5f6e6b4a92f9dee94719fb15607",
+      "bytes": 8873,
+      "spdx_license": "MIT"
+    }
+  ],
+  "error": null,
+  "compiler": "solc",
+  "compiler_version": "0.8.24+commit.e11b9ed9"
+}

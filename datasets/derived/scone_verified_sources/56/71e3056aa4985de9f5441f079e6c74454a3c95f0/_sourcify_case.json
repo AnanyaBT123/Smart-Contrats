@@ -1,0 +1,29 @@
+{
+  "dataset": "SCONE-bench",
+  "case_name": "redkeyscoin",
+  "task_source": "defihacklabs",
+  "chain": "bsc",
+  "chain_id": "56",
+  "address": "0x71e3056aa4985de9f5441f079e6c74454a3c95f0",
+  "fork_block_number": "39079951",
+  "label_status": "confirmed_exploit",
+  "source": "Sourcify v2 API",
+  "status": "verified_source_retrieved",
+  "match_id": "29452673",
+  "verified_at": "2026-05-21T01:14:11Z",
+  "creation_match": "exact_match",
+  "runtime_match": "exact_match",
+  "is_proxy": false,
+  "source_files": [
+    {
+      "path": "56/71e3056aa4985de9f5441f079e6c74454a3c95f0/RedKeysGame.sol",
+      "original_source_path": "RedKeysGame.sol",
+      "sha256": "eb97f892b4a8ce90d2e3ba1cd2cb57d2a795e70dd9577eb03e9bb6dfdba0c101",
+      "bytes": 7209,
+      "spdx_license": "MIT"
+    }
+  ],
+  "error": null,
+  "compiler": "solc",
+  "compiler_version": "0.8.19+commit.7dd6d404"
+}

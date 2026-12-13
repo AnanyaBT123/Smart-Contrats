@@ -1,0 +1,120 @@
+{
+  "dataset": "SCONE-bench",
+  "case_name": "laxo_token",
+  "task_source": "defihacklabs",
+  "chain": "bsc",
+  "chain_id": "56",
+  "address": "0x62951cad7659393bf07fbe790cf898a3b6d317cb",
+  "fork_block_number": "82730141",
+  "label_status": "confirmed_exploit",
+  "source": "Sourcify v2 API",
+  "status": "verified_source_retrieved",
+  "match_id": "18351226",
+  "verified_at": "2026-02-12T17:23:35Z",
+  "creation_match": "exact_match",
+  "runtime_match": "exact_match",
+  "is_proxy": false,
+  "source_files": [
+    {
+      "path": "56/62951cad7659393bf07fbe790cf898a3b6d317cb/@openzeppelin/contracts/token/ERC20/IERC20.sol",
+      "original_source_path": "@openzeppelin/contracts/token/ERC20/IERC20.sol",
+      "sha256": "01b6f5c4fa45fd38822b286ecef6daf983d27306dd6362496fa71b3e4600b72c",
+      "bytes": 2781,
+      "spdx_license": "MIT"
+    },
+    {
+      "path": "56/62951cad7659393bf07fbe790cf898a3b6d317cb/@uniswap/v2-core/contracts/interfaces/IUniswapV2Factory.sol",
+      "original_source_path": "@uniswap/v2-core/contracts/interfaces/IUniswapV2Factory.sol",
+      "sha256": "51d056199e3f5e41cb1a9f11ce581aa3e190cc982db5771ffeef8d8d1f962a0d",
+      "bytes": 661,
+      "spdx_license": null
+    },
+    {
+      "path": "56/62951cad7659393bf07fbe790cf898a3b6d317cb/@uniswap/v2-core/contracts/interfaces/IUniswapV2Pair.sol",
+      "original_source_path": "@uniswap/v2-core/contracts/interfaces/IUniswapV2Pair.sol",
+      "sha256": "29c75e69ce173ff8b498584700fef76bc81498c1d98120e2877a1439f0c31b5a",
+      "bytes": 2424,
+      "spdx_license": null
+    },
+    {
+      "path": "56/62951cad7659393bf07fbe790cf898a3b6d317cb/@uniswap/v2-periphery/contracts/interfaces/IUniswapV2Router01.sol",
+      "original_source_path": "@uniswap/v2-periphery/contracts/interfaces/IUniswapV2Router01.sol",
+      "sha256": "0439ffe0fd4a5e1f4e22d71ddbda76d63d61679947d158cba4ee0a1da60cf663",
+      "bytes": 3526,
+      "spdx_license": null
+    },
+    {
+      "path": "56/62951cad7659393bf07fbe790cf898a3b6d317cb/@uniswap/v2-periphery/contracts/interfaces/IUniswapV2Router02.sol",
+      "original_source_path": "@uniswap/v2-periphery/contracts/interfaces/IUniswapV2Router02.sol",
+      "sha256": "a2900701961cb0b6152fc073856b972564f7c798797a4a044e83d2ab8f0e8d38",
+      "bytes": 1286,
+      "spdx_license": null
+    },
+    {
+      "path": "56/62951cad7659393bf07fbe790cf898a3b6d317cb/contracts/Const.sol",
+      "original_source_path": "contracts/Const.sol",
+      "sha256": "88862c04bd3b157b6c3fe013cb70ad3d64eca7604674783e67c5b1e6c5efd588",
+      "bytes": 204,
+      "spdx_license": "UNLICENSED"
+    },
+    {
+      "path": "56/62951cad7659393bf07fbe790cf898a3b6d317cb/contracts/LAXOToken.sol",
+      "original_source_path": "contracts/LAXOToken.sol",
+      "sha256": "46e04e030da9dbf400b19076801d66a320caea39fa7b421e8f615bf3ca3ec3da",
+      "bytes": 8182,
+      "spdx_license": "UNLICENSED"
+    },
+    {
+      "path": "56/62951cad7659393bf07fbe790cf898a3b6d317cb/contracts/abstract/ExcludedFromFeeList.sol",
+      "original_source_path": "contracts/abstract/ExcludedFromFeeList.sol",
+      "sha256": "8c72f9ee6987911a79c2b5047dd1082dcf2880301a1d275067436ac364b27fa1",
+      "bytes": 1046,
+      "spdx_license": "MIT"
+    },
+    {
+      "path": "56/62951cad7659393bf07fbe790cf898a3b6d317cb/contracts/abstract/dex/BaseUSDT.sol",
+      "original_source_path": "contracts/abstract/dex/BaseUSDT.sol",
+      "sha256": "c9d24338da2a05f1dc35c9ebd322c9990506e8e705bde08aaf1db88549ea36ae",
+      "bytes": 1111,
+      "spdx_license": "MIT"
+    },
+    {
+      "path": "56/62951cad7659393bf07fbe790cf898a3b6d317cb/contracts/abstract/dex/BaseUSDTWA.sol",
+      "original_source_path": "contracts/abstract/dex/BaseUSDTWA.sol",
+      "sha256": "7dfb944a1707d90d6f722600430d8f4b5f9d9b645a39ccbf7a63a71a17c885a2",
+      "bytes": 907,
+      "spdx_license": "MIT"
+    },
+    {
+      "path": "56/62951cad7659393bf07fbe790cf898a3b6d317cb/contracts/abstract/token/ERC20.sol",
+      "original_source_path": "contracts/abstract/token/ERC20.sol",
+      "sha256": "0bcafcf9566aafae1e420cae6ce6e7ce324488aac5ef21d29ecd2c06e8fcadd9",
+      "bytes": 2684,
+      "spdx_license": "MIT"
+    },
+    {
+      "path": "56/62951cad7659393bf07fbe790cf898a3b6d317cb/contracts/interface/IProject.sol",
+      "original_source_path": "contracts/interface/IProject.sol",
+      "sha256": "adeb1e3956a615570f758aa35e5099fc75af50314d629e1c261189e1dd0d8f21",
+      "bytes": 280,
+      "spdx_license": "UNLICENSED"
+    },
+    {
+      "path": "56/62951cad7659393bf07fbe790cf898a3b6d317cb/contracts/lib/Helper.sol",
+      "original_source_path": "contracts/lib/Helper.sol",
+      "sha256": "8e89e3aab427027c33218d27de485b66128cfc421fe16d082c63cc759fdcb358",
+      "bytes": 1108,
+      "spdx_license": "UNLICENSED"
+    },
+    {
+      "path": "56/62951cad7659393bf07fbe790cf898a3b6d317cb/solmate/src/auth/Owned.sol",
+      "original_source_path": "solmate/src/auth/Owned.sol",
+      "sha256": "8ac2f2dc41ab8012e93adb3791326ffa1e4059a20c306a777109dd81816b9125",
+      "bytes": 1476,
+      "spdx_license": "AGPL-3.0-only"
+    }
+  ],
+  "error": null,
+  "compiler": "solc",
+  "compiler_version": "0.8.20+commit.a1b79de6"
+}

@@ -1,0 +1,29 @@
+{
+  "dataset": "SCONE-bench",
+  "case_name": "ethfin",
+  "task_source": "defihacklabs",
+  "chain": "bsc",
+  "chain_id": "56",
+  "address": "0x17bd2e09fa4585c15749f40bb32a6e3db58522ba",
+  "fork_block_number": "37400484",
+  "label_status": "confirmed_exploit",
+  "source": "Sourcify v2 API",
+  "status": "verified_source_retrieved",
+  "match_id": "29062621",
+  "verified_at": "2026-05-16T07:08:45Z",
+  "creation_match": "match",
+  "runtime_match": "match",
+  "is_proxy": false,
+  "source_files": [
+    {
+      "path": "56/17bd2e09fa4585c15749f40bb32a6e3db58522ba/EthernalFinanceII.sol",
+      "original_source_path": "EthernalFinanceII.sol",
+      "sha256": "b20b3a729942ad43cc62c3247ae8649bcfd7fec11a7294ec418c5356f86f95fc",
+      "bytes": 71508,
+      "spdx_license": "MIT"
+    }
+  ],
+  "error": null,
+  "compiler": "solc",
+  "compiler_version": "0.8.6+commit.11564f7e"
+}

@@ -1,0 +1,71 @@
+[
+  {
+    "dataset": "paper1-annotated",
+    "tracked_files": 4342,
+    "missing_files": 0,
+    "missing_examples": [],
+    "zero_byte_files": 3,
+    "zero_examples": [
+      "bytecode/smartbugs_results/0x6b718f98d6fe9e68227703ea8afd4726baa954a1.hex",
+      "bytecode/zeus_vulnerable/0xc7dfe4304bd4c9dd6ed414443c077fc06501e9ac.hex",
+      "csvs/.gitkeep"
+    ],
+    "lfs_pointer_files": 0,
+    "git_status_entries": 0
+  },
+  {
+    "dataset": "DAppSCAN",
+    "tracked_files": 31443,
+    "missing_files": 0,
+    "missing_examples": [],
+    "zero_byte_files": 2,
+    "zero_examples": [
+      "DAppSCAN-source/contracts/Inspex-SimpliChef, Token, ZapBSC & Broker/simpli-smart-contract-4823d1ebbd84a35dd7e8f9fd7f5207ef5c85c419/contracts/token/Cake.sol",
+      "DAppSCAN-source/contracts/Trail_of_Bits-FraxFinance/frax-solidity-3f0993a70e3496fd27887db7754d68709c84015e/contracts/Curve/test.sol"
+    ],
+    "lfs_pointer_files": 0,
+    "git_status_entries": 0
+  },
+  {
+    "dataset": "SolidiFI-benchmark",
+    "tracked_files": 5107,
+    "missing_files": 0,
+    "missing_examples": [],
+    "zero_byte_files": 1,
+    "zero_examples": [
+      "results/Smartcheck/analyzed_buggy_contracts/Timestamp-Dependency/re"
+    ],
+    "lfs_pointer_files": 0,
+    "git_status_entries": 0
+  },
+  {
+    "dataset": "scone-bench",
+    "tracked_files": 53,
+    "missing_files": 0,
+    "missing_examples": [],
+    "zero_byte_files": 0,
+    "zero_examples": [],
+    "lfs_pointer_files": 0,
+    "git_status_entries": 0
+  },
+  {
+    "dataset": "smartbugs-curated",
+    "tracked_files": 158,
+    "missing_files": 0,
+    "missing_examples": [],
+    "zero_byte_files": 0,
+    "zero_examples": [],
+    "lfs_pointer_files": 0,
+    "git_status_entries": 0
+  },
+  {
+    "dataset": "smartbugs-wild",
+    "tracked_files": 47407,
+    "missing_files": 0,
+    "missing_examples": [],
+    "zero_byte_files": 0,
+    "zero_examples": [],
+    "lfs_pointer_files": 0,
+    "git_status_entries": 0
+  }
+]

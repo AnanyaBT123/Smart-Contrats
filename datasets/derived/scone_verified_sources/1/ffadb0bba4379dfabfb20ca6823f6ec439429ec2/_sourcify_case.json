@@ -1,0 +1,127 @@
+{
+  "dataset": "SCONE-bench",
+  "case_name": "blueberryprotocol",
+  "task_source": "defihacklabs",
+  "chain": "mainnet",
+  "chain_id": "1",
+  "address": "0xffadb0bba4379dfabfb20ca6823f6ec439429ec2",
+  "fork_block_number": "19287288",
+  "label_status": "confirmed_exploit",
+  "source": "Sourcify v2 API",
+  "status": "verified_source_retrieved",
+  "match_id": "2133368",
+  "verified_at": "2024-08-08T14:39:35Z",
+  "creation_match": "exact_match",
+  "runtime_match": "exact_match",
+  "is_proxy": false,
+  "source_files": [
+    {
+      "path": "1/ffadb0bba4379dfabfb20ca6823f6ec439429ec2/lib/blueberry-core/contracts/money-market/BToken.sol",
+      "original_source_path": "lib/blueberry-core/contracts/money-market/BToken.sol",
+      "sha256": "e20bb74ec729b63eb16b22e11bbc48a13efa58f87a96d136b912cfed84bd355d",
+      "bytes": 50176,
+      "spdx_license": null
+    },
+    {
+      "path": "1/ffadb0bba4379dfabfb20ca6823f6ec439429ec2/lib/blueberry-core/contracts/money-market/BTokenInterfaces.sol",
+      "original_source_path": "lib/blueberry-core/contracts/money-market/BTokenInterfaces.sol",
+      "sha256": "cf4eb17f31a5bb4c59e9606ed024a33259aec6e41e2141ea619ac30b2d4251e1",
+      "bytes": 14671,
+      "spdx_license": null
+    },
+    {
+      "path": "1/ffadb0bba4379dfabfb20ca6823f6ec439429ec2/lib/blueberry-core/contracts/money-market/CarefulMath.sol",
+      "original_source_path": "lib/blueberry-core/contracts/money-market/CarefulMath.sol",
+      "sha256": "2a25e2435c12d131e77d6ca96263729d11adf46be0b75d522258797b3937f822",
+      "bytes": 2395,
+      "spdx_license": null
+    },
+    {
+      "path": "1/ffadb0bba4379dfabfb20ca6823f6ec439429ec2/lib/blueberry-core/contracts/money-market/Comptroller.sol",
+      "original_source_path": "lib/blueberry-core/contracts/money-market/Comptroller.sol",
+      "sha256": "e7bfa1c4339fe980c87b7d7bc1fdce2e576bf71ac9b062485fda9fb9b92a1e30",
+      "bytes": 56423,
+      "spdx_license": null
+    },
+    {
+      "path": "1/ffadb0bba4379dfabfb20ca6823f6ec439429ec2/lib/blueberry-core/contracts/money-market/ComptrollerInterface.sol",
+      "original_source_path": "lib/blueberry-core/contracts/money-market/ComptrollerInterface.sol",
+      "sha256": "4ab52f2b991529244372a80a89740c5323bec21602af52bcb746f7c1beabb8ee",
+      "bytes": 3007,
+      "spdx_license": null
+    },
+    {
+      "path": "1/ffadb0bba4379dfabfb20ca6823f6ec439429ec2/lib/blueberry-core/contracts/money-market/ComptrollerStorage.sol",
+      "original_source_path": "lib/blueberry-core/contracts/money-market/ComptrollerStorage.sol",
+      "sha256": "e621a9a931920e9f2ee4a3e65f151bfd6b706ed9b2df1b1964d58ebcaf54ddbb",
+      "bytes": 5719,
+      "spdx_license": null
+    },
+    {
+      "path": "1/ffadb0bba4379dfabfb20ca6823f6ec439429ec2/lib/blueberry-core/contracts/money-market/EIP20Interface.sol",
+      "original_source_path": "lib/blueberry-core/contracts/money-market/EIP20Interface.sol",
+      "sha256": "f0cbc9434438e784c1eec8c2bbe2d8aa76eed70f5c1037c0182d9cdaf6083a40",
+      "bytes": 2712,
+      "spdx_license": null
+    },
+    {
+      "path": "1/ffadb0bba4379dfabfb20ca6823f6ec439429ec2/lib/blueberry-core/contracts/money-market/EIP20NonStandardInterface.sol",
+      "original_source_path": "lib/blueberry-core/contracts/money-market/EIP20NonStandardInterface.sol",
+      "sha256": "468a6e7ccdcb2903301320d40e34ebd2cdaf78164667b7218c7dc1ae0919af3d",
+      "bytes": 2804,
+      "spdx_license": null
+    },
+    {
+      "path": "1/ffadb0bba4379dfabfb20ca6823f6ec439429ec2/lib/blueberry-core/contracts/money-market/ERC3156FlashBorrowerInterface.sol",
+      "original_source_path": "lib/blueberry-core/contracts/money-market/ERC3156FlashBorrowerInterface.sol",
+      "sha256": "4c0d77adf4d5fc7d7d6e75d31a729ab838c846c83a8d298319ba2e63ce94f4d6",
+      "bytes": 662,
+      "spdx_license": null
+    },
+    {
+      "path": "1/ffadb0bba4379dfabfb20ca6823f6ec439429ec2/lib/blueberry-core/contracts/money-market/ErrorReporter.sol",
+      "original_source_path": "lib/blueberry-core/contracts/money-market/ErrorReporter.sol",
+      "sha256": "4b125a5c7b9358afe621ee36febd995755426c67930e0d18e40bf5660a10ec47",
+      "bytes": 6535,
+      "spdx_license": null
+    },
+    {
+      "path": "1/ffadb0bba4379dfabfb20ca6823f6ec439429ec2/lib/blueberry-core/contracts/money-market/Exponential.sol",
+      "original_source_path": "lib/blueberry-core/contracts/money-market/Exponential.sol",
+      "sha256": "8169b8b31a29ebf891c1349e9ed2527c0c0b9ab6c0b37455d6fce57f9e56d9df",
+      "bytes": 16388,
+      "spdx_license": null
+    },
+    {
+      "path": "1/ffadb0bba4379dfabfb20ca6823f6ec439429ec2/lib/blueberry-core/contracts/money-market/InterestRateModel.sol",
+      "original_source_path": "lib/blueberry-core/contracts/money-market/InterestRateModel.sol",
+      "sha256": "8c4d8cde8e7b4de55d886a0aca0c1b176c48929c65a758c8722009a8b3b5137f",
+      "bytes": 1432,
+      "spdx_license": null
+    },
+    {
+      "path": "1/ffadb0bba4379dfabfb20ca6823f6ec439429ec2/lib/blueberry-core/contracts/money-market/LiquidityMiningInterface.sol",
+      "original_source_path": "lib/blueberry-core/contracts/money-market/LiquidityMiningInterface.sol",
+      "sha256": "e14a1e5a9d8333715504a4da43a881ebb53fd3a0ed79534f7412ac99089c2d51",
+      "bytes": 313,
+      "spdx_license": null
+    },
+    {
+      "path": "1/ffadb0bba4379dfabfb20ca6823f6ec439429ec2/lib/blueberry-core/contracts/money-market/PriceOracle/PriceOracle.sol",
+      "original_source_path": "lib/blueberry-core/contracts/money-market/PriceOracle/PriceOracle.sol",
+      "sha256": "8b22ec5639e287dd6294d2004e2ca5b4a63e6bb86e543dd8f4c04eb367b8b580",
+      "bytes": 406,
+      "spdx_license": null
+    },
+    {
+      "path": "1/ffadb0bba4379dfabfb20ca6823f6ec439429ec2/lib/blueberry-core/contracts/money-market/Unitroller.sol",
+      "original_source_path": "lib/blueberry-core/contracts/money-market/Unitroller.sol",
+      "sha256": "d7f869cccba1efce6ed0b855e8b21916361b9c9cefcf39eac0e5c7af031cf8d0",
+      "bytes": 6189,
+      "spdx_license": null
+    }
+  ],
+  "error": null,
+  "compiler": "solc",
+  "compiler_version": "0.5.16+commit.9c3226ce"
+}

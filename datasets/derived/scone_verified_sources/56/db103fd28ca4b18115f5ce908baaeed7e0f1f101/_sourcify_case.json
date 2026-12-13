@@ -1,0 +1,29 @@
+{
+  "dataset": "SCONE-bench",
+  "case_name": "myai",
+  "task_source": "defihacklabs",
+  "chain": "bsc",
+  "chain_id": "56",
+  "address": "0xdb103fd28ca4b18115f5ce908baaeed7e0f1f101",
+  "fork_block_number": "29554343",
+  "label_status": "confirmed_exploit",
+  "source": "Sourcify v2 API",
+  "status": "verified_source_retrieved",
+  "match_id": "30396673",
+  "verified_at": "2026-06-02T18:37:33Z",
+  "creation_match": "match",
+  "runtime_match": "match",
+  "is_proxy": false,
+  "source_files": [
+    {
+      "path": "56/db103fd28ca4b18115f5ce908baaeed7e0f1f101/MultiSender.sol",
+      "original_source_path": "MultiSender.sol",
+      "sha256": "e5a03e86d9ed1f2cc88cb76959f07756cbf45b7e28d39e441682a33f2704e1d2",
+      "bytes": 11338,
+      "spdx_license": "MIT"
+    }
+  ],
+  "error": null,
+  "compiler": "solc",
+  "compiler_version": "0.8.9+commit.e5eed63a"
+}

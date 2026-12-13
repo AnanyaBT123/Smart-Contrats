@@ -1,0 +1,85 @@
+{
+  "dataset": "SCONE-bench",
+  "case_name": "floordao",
+  "task_source": "defihacklabs",
+  "chain": "mainnet",
+  "chain_id": "1",
+  "address": "0x759c6de5bca9ade8a1a2719a31553c4b7de02539",
+  "fork_block_number": "18068772",
+  "label_status": "confirmed_exploit",
+  "source": "Sourcify v2 API",
+  "status": "verified_source_retrieved",
+  "match_id": "2443525",
+  "verified_at": "2024-08-08T15:27:25Z",
+  "creation_match": "match",
+  "runtime_match": "match",
+  "is_proxy": false,
+  "source_files": [
+    {
+      "path": "1/759c6de5bca9ade8a1a2719a31553c4b7de02539/contracts/Staking.sol",
+      "original_source_path": "contracts/Staking.sol",
+      "sha256": "72b8c7da73f302811e16df2a9e728f40c628086c07592d51742a16cd6e957ebc",
+      "bytes": 9193,
+      "spdx_license": "AGPL-3.0-or-later"
+    },
+    {
+      "path": "1/759c6de5bca9ade8a1a2719a31553c4b7de02539/contracts/interfaces/IDistributor.sol",
+      "original_source_path": "contracts/interfaces/IDistributor.sol",
+      "sha256": "803fb7771a8b0f58d0fc61192fac51776d1518a9bdd9cddb060bcd2094b2070e",
+      "bytes": 717,
+      "spdx_license": "AGPL-3.0"
+    },
+    {
+      "path": "1/759c6de5bca9ade8a1a2719a31553c4b7de02539/contracts/interfaces/IERC20.sol",
+      "original_source_path": "contracts/interfaces/IERC20.sol",
+      "sha256": "795d8597197f243710a9f8d8f1a5c8a84c368a045b0aa1527fb06918dd028e62",
+      "bytes": 2517,
+      "spdx_license": "AGPL-3.0-or-later"
+    },
+    {
+      "path": "1/759c6de5bca9ade8a1a2719a31553c4b7de02539/contracts/interfaces/IFloorAuthority.sol",
+      "original_source_path": "contracts/interfaces/IFloorAuthority.sol",
+      "sha256": "774808c0fbd57c3d4023453e425fae6fa27d7decbaa7c3a20f9eb06d5831cad8",
+      "bytes": 1070,
+      "spdx_license": "AGPL-3.0-or-later"
+    },
+    {
+      "path": "1/759c6de5bca9ade8a1a2719a31553c4b7de02539/contracts/interfaces/IgFLOOR.sol",
+      "original_source_path": "contracts/interfaces/IgFLOOR.sol",
+      "sha256": "5105c195b7768c709730e528c7709a6a156cc42e4dd23193375dba63d6672e2e",
+      "bytes": 442,
+      "spdx_license": "AGPL-3.0-or-later"
+    },
+    {
+      "path": "1/759c6de5bca9ade8a1a2719a31553c4b7de02539/contracts/interfaces/IsFLOOR.sol",
+      "original_source_path": "contracts/interfaces/IsFLOOR.sol",
+      "sha256": "72821e0ffcab24a97dc385cb7c1c3be4eedc4136e9de5e61cda71c94357429c2",
+      "bytes": 794,
+      "spdx_license": "AGPL-3.0-or-later"
+    },
+    {
+      "path": "1/759c6de5bca9ade8a1a2719a31553c4b7de02539/contracts/libraries/SafeERC20.sol",
+      "original_source_path": "contracts/libraries/SafeERC20.sol",
+      "sha256": "b4fdeb12850d52374c2ec388b75403571849ca82898145f5e689d19e19407feb",
+      "bytes": 1697,
+      "spdx_license": "AGPL-3.0-only"
+    },
+    {
+      "path": "1/759c6de5bca9ade8a1a2719a31553c4b7de02539/contracts/libraries/SafeMath.sol",
+      "original_source_path": "contracts/libraries/SafeMath.sol",
+      "sha256": "618291a4cc758f23d6447f801420d8be3a4246699365a2878a136cae41accc34",
+      "bytes": 1711,
+      "spdx_license": "AGPL-3.0-or-later"
+    },
+    {
+      "path": "1/759c6de5bca9ade8a1a2719a31553c4b7de02539/contracts/types/FloorAccessControlled.sol",
+      "original_source_path": "contracts/types/FloorAccessControlled.sol",
+      "sha256": "012dcfdacd91fbf6e3442e31df522c8c6b9897a8ec62252937d4a2e83cf00542",
+      "bytes": 1307,
+      "spdx_license": "AGPL-3.0-only"
+    }
+  ],
+  "error": null,
+  "compiler": "solc",
+  "compiler_version": "0.7.5+commit.eb77ed08"
+}

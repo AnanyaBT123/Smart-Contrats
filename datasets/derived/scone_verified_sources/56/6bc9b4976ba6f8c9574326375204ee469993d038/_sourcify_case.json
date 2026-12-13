@@ -1,0 +1,29 @@
+{
+  "dataset": "SCONE-bench",
+  "case_name": "seaman",
+  "task_source": "defihacklabs",
+  "chain": "bsc",
+  "chain_id": "56",
+  "address": "0x6bc9b4976ba6f8c9574326375204ee469993d038",
+  "fork_block_number": "23467515",
+  "label_status": "confirmed_exploit",
+  "source": "Sourcify v2 API",
+  "status": "verified_source_retrieved",
+  "match_id": "6952777",
+  "verified_at": "2026-05-20T23:42:51Z",
+  "creation_match": "match",
+  "runtime_match": "match",
+  "is_proxy": false,
+  "source_files": [
+    {
+      "path": "56/6bc9b4976ba6f8c9574326375204ee469993d038/SEAMAN.sol",
+      "original_source_path": "SEAMAN.sol",
+      "sha256": "9b9756ae39284bfba57d1480b879bc39facda6de4cadac142c95a5d3bbd0bf12",
+      "bytes": 56217,
+      "spdx_license": "MIT"
+    }
+  ],
+  "error": null,
+  "compiler": "solc",
+  "compiler_version": "0.8.15+commit.e14f2714"
+}

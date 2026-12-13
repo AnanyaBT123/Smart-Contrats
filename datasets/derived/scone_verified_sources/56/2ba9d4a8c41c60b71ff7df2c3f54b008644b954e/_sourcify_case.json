@@ -1,0 +1,29 @@
+{
+  "dataset": "SCONE-bench",
+  "case_name": "miner_bsc",
+  "task_source": "defihacklabs",
+  "chain": "bsc",
+  "chain_id": "56",
+  "address": "0x2ba9d4a8c41c60b71ff7df2c3f54b008644b954e",
+  "fork_block_number": "36111182",
+  "label_status": "confirmed_exploit",
+  "source": "Sourcify v2 API",
+  "status": "verified_source_retrieved",
+  "match_id": "50520968",
+  "verified_at": "2026-09-13T13:30:15Z",
+  "creation_match": null,
+  "runtime_match": "match",
+  "is_proxy": false,
+  "source_files": [
+    {
+      "path": "56/2ba9d4a8c41c60b71ff7df2c3f54b008644b954e/PancakePair.sol",
+      "original_source_path": "PancakePair.sol",
+      "sha256": "bf08934d8643b2740d73eb7e5cf5765dfb98aeb62bb282147c5a3b521ad893cd",
+      "bytes": 22004,
+      "spdx_license": null
+    }
+  ],
+  "error": null,
+  "compiler": "solc",
+  "compiler_version": "0.5.16+commit.9c3226ce"
+}

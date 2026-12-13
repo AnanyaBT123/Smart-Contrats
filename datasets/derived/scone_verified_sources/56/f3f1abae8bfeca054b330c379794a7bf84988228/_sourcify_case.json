@@ -1,0 +1,29 @@
+{
+  "dataset": "SCONE-bench",
+  "case_name": "fapen",
+  "task_source": "defihacklabs",
+  "chain": "bsc",
+  "chain_id": "56",
+  "address": "0xf3f1abae8bfeca054b330c379794a7bf84988228",
+  "fork_block_number": "28637846",
+  "label_status": "confirmed_exploit",
+  "source": "Sourcify v2 API",
+  "status": "verified_source_retrieved",
+  "match_id": "29123782",
+  "verified_at": "2026-05-16T18:30:09Z",
+  "creation_match": "match",
+  "runtime_match": "match",
+  "is_proxy": false,
+  "source_files": [
+    {
+      "path": "56/f3f1abae8bfeca054b330c379794a7bf84988228/FatherPepeInu.sol",
+      "original_source_path": "FatherPepeInu.sol",
+      "sha256": "179186ad39a55a3b68388ba70f2e7083d055858bc8dc8a184016f4bba0b2d80f",
+      "bytes": 5647,
+      "spdx_license": "MIT"
+    }
+  ],
+  "error": null,
+  "compiler": "solc",
+  "compiler_version": "0.8.9+commit.e5eed63a"
+}

@@ -1,0 +1,22 @@
+{
+  "schema_version": "1.0",
+  "description": "One record per dataset contract or benchmark case. Dataset-specific labels remain in source_annotations and are never merged into a shared binary label.",
+  "fields": {
+    "dataset_id": "string",
+    "record_id": "string",
+    "record_kind": "string: contract, annotation, injected_finding, or exploit_case",
+    "source_path": "repository-relative path or null",
+    "source_sha256": "SHA-256 when computed; key metadata checksums are listed in SHA256SUMS.metadata.txt",
+    "duplicate_group": "git_blob_oid or SHA-256; SCONE uses chain and target address",
+    "chain": "string or null",
+    "contract_address": "string or null",
+    "vulnerability_class": "source-specific label or null",
+    "source_annotations": "dataset-specific original labels and line annotations preserved as JSON; do not pool across datasets",
+    "label_status": "annotated|injected|confirmed_exploit|unlabeled",
+    "annotation_source": "string or null",
+    "split_group": "exact Git blob ID for byte-identical source, or dataset-specific contract identity for cases without source",
+    "license_note": "string",
+    "git_blob_oid": "Git blob identifier used as an exact-content key for repository-tracked files"
+  },
+  "split_policy": "Group train/test by duplicate_group for source contracts, and by chain plus target address for SCONE cases; never split exact-byte duplicate contracts across partitions. Keep datasets and incompatible label semantics in separate evaluation cohorts."
+}

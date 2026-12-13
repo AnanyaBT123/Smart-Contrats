@@ -1,0 +1,29 @@
+{
+  "dataset": "SCONE-bench",
+  "case_name": "mic",
+  "task_source": "defihacklabs",
+  "chain": "bsc",
+  "chain_id": "56",
+  "address": "0xb38c2d2d6a168d41aa8eb4cead47e01badbdcf57",
+  "fork_block_number": "34905161",
+  "label_status": "confirmed_exploit",
+  "source": "Sourcify v2 API",
+  "status": "verified_source_retrieved",
+  "match_id": "30460643",
+  "verified_at": "2026-06-03T00:06:09Z",
+  "creation_match": "match",
+  "runtime_match": "match",
+  "is_proxy": false,
+  "source_files": [
+    {
+      "path": "56/b38c2d2d6a168d41aa8eb4cead47e01badbdcf57/MICToken.sol",
+      "original_source_path": "MICToken.sol",
+      "sha256": "d43a4d5e8076f22673eda85860d223386ec0fa40ee343634923343fe441e2c49",
+      "bytes": 49619,
+      "spdx_license": null
+    }
+  ],
+  "error": null,
+  "compiler": "solc",
+  "compiler_version": "0.8.19+commit.7dd6d404"
+}

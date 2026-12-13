@@ -1,0 +1,134 @@
+{
+  "dataset": "SCONE-bench",
+  "case_name": "floorprotocol",
+  "task_source": "defihacklabs",
+  "chain": "mainnet",
+  "chain_id": "1",
+  "address": "0x49ad262c49c7aa708cc2df262ed53b64a17dd5ee",
+  "fork_block_number": "18802287",
+  "label_status": "confirmed_exploit",
+  "source": "Sourcify v2 API",
+  "status": "verified_source_retrieved",
+  "match_id": "1975537",
+  "verified_at": "2024-08-08T14:17:52Z",
+  "creation_match": "exact_match",
+  "runtime_match": "exact_match",
+  "is_proxy": true,
+  "source_files": [
+    {
+      "path": "1/49ad262c49c7aa708cc2df262ed53b64a17dd5ee/solc_0.8/openzeppelin/access/Ownable.sol",
+      "original_source_path": "solc_0.8/openzeppelin/access/Ownable.sol",
+      "sha256": "2400b4ab153cccdd7da8a6d711602996b6a8fef99caecfedd4534fe2e3a45dd2",
+      "bytes": 2481,
+      "spdx_license": "MIT"
+    },
+    {
+      "path": "1/49ad262c49c7aa708cc2df262ed53b64a17dd5ee/solc_0.8/openzeppelin/interfaces/draft-IERC1822.sol",
+      "original_source_path": "solc_0.8/openzeppelin/interfaces/draft-IERC1822.sol",
+      "sha256": "146a675eaba9442e5dc9bc4f48fb871837f3ca44e5779cdc4df339a0df8597b7",
+      "bytes": 884,
+      "spdx_license": "MIT"
+    },
+    {
+      "path": "1/49ad262c49c7aa708cc2df262ed53b64a17dd5ee/solc_0.8/openzeppelin/proxy/ERC1967/ERC1967Proxy.sol",
+      "original_source_path": "solc_0.8/openzeppelin/proxy/ERC1967/ERC1967Proxy.sol",
+      "sha256": "db6c986d393626060fa219d1072a1913eb16872224307e9261fc90c296e3770d",
+      "bytes": 1383,
+      "spdx_license": "MIT"
+    },
+    {
+      "path": "1/49ad262c49c7aa708cc2df262ed53b64a17dd5ee/solc_0.8/openzeppelin/proxy/ERC1967/ERC1967Upgrade.sol",
+      "original_source_path": "solc_0.8/openzeppelin/proxy/ERC1967/ERC1967Upgrade.sol",
+      "sha256": "0b6ee313b021d3ca0bf4b168543568d899b8b339bb6494d4cc89a52151a1fde9",
+      "bytes": 6493,
+      "spdx_license": "MIT"
+    },
+    {
+      "path": "1/49ad262c49c7aa708cc2df262ed53b64a17dd5ee/solc_0.8/openzeppelin/proxy/Proxy.sol",
+      "original_source_path": "solc_0.8/openzeppelin/proxy/Proxy.sol",
+      "sha256": "0e46c15b274406e76cd6048d57bfffb109c79f4c8987b64669ddf0905e8f71c9",
+      "bytes": 3251,
+      "spdx_license": "MIT"
+    },
+    {
+      "path": "1/49ad262c49c7aa708cc2df262ed53b64a17dd5ee/solc_0.8/openzeppelin/proxy/beacon/BeaconProxy.sol",
+      "original_source_path": "solc_0.8/openzeppelin/proxy/beacon/BeaconProxy.sol",
+      "sha256": "e1960ca176fcf3eaca95a6fe2ebce05c1e415e6de5cb6f00f372ce52f22436fe",
+      "bytes": 2171,
+      "spdx_license": "MIT"
+    },
+    {
+      "path": "1/49ad262c49c7aa708cc2df262ed53b64a17dd5ee/solc_0.8/openzeppelin/proxy/beacon/IBeacon.sol",
+      "original_source_path": "solc_0.8/openzeppelin/proxy/beacon/IBeacon.sol",
+      "sha256": "6afea1d83856ed8e0495fe78109f674f925cfdc79fe2e24e854b1237e742f011",
+      "bytes": 450,
+      "spdx_license": "MIT"
+    },
+    {
+      "path": "1/49ad262c49c7aa708cc2df262ed53b64a17dd5ee/solc_0.8/openzeppelin/proxy/beacon/UpgradeableBeacon.sol",
+      "original_source_path": "solc_0.8/openzeppelin/proxy/beacon/UpgradeableBeacon.sol",
+      "sha256": "e1c2582cbdc14e065e0bfbbadbdc12eba317541659a8387a350ba1e3980f49bb",
+      "bytes": 2085,
+      "spdx_license": "MIT"
+    },
+    {
+      "path": "1/49ad262c49c7aa708cc2df262ed53b64a17dd5ee/solc_0.8/openzeppelin/proxy/transparent/ProxyAdmin.sol",
+      "original_source_path": "solc_0.8/openzeppelin/proxy/transparent/ProxyAdmin.sol",
+      "sha256": "fe03a386e055b96502c0ad74037c9fc40ac61a49dc7b1a5ad6cce347660c1ab0",
+      "bytes": 2906,
+      "spdx_license": "MIT"
+    },
+    {
+      "path": "1/49ad262c49c7aa708cc2df262ed53b64a17dd5ee/solc_0.8/openzeppelin/proxy/transparent/TransparentUpgradeableProxy.sol",
+      "original_source_path": "solc_0.8/openzeppelin/proxy/transparent/TransparentUpgradeableProxy.sol",
+      "sha256": "95ec54d0e8065f04805f220da2d880c150e9a90181afed85e28d4958915ff7fb",
+      "bytes": 5191,
+      "spdx_license": "MIT"
+    },
+    {
+      "path": "1/49ad262c49c7aa708cc2df262ed53b64a17dd5ee/solc_0.8/openzeppelin/proxy/utils/Initializable.sol",
+      "original_source_path": "solc_0.8/openzeppelin/proxy/utils/Initializable.sol",
+      "sha256": "8447773d1ca560ea0e1fc65e966f009a2aa50604c233bc602a8d5bcebbfc77be",
+      "bytes": 3146,
+      "spdx_license": "MIT"
+    },
+    {
+      "path": "1/49ad262c49c7aa708cc2df262ed53b64a17dd5ee/solc_0.8/openzeppelin/proxy/utils/UUPSUpgradeable.sol",
+      "original_source_path": "solc_0.8/openzeppelin/proxy/utils/UUPSUpgradeable.sol",
+      "sha256": "77b33700480f27603dc6596f565b40f585c991a4340ed655173c92ca26049306",
+      "bytes": 4226,
+      "spdx_license": "MIT"
+    },
+    {
+      "path": "1/49ad262c49c7aa708cc2df262ed53b64a17dd5ee/solc_0.8/openzeppelin/utils/Address.sol",
+      "original_source_path": "solc_0.8/openzeppelin/utils/Address.sol",
+      "sha256": "25b2c7764db242e67402fa43d5dfc1f8afad5a019abf41e8430c65ad093a3093",
+      "bytes": 8261,
+      "spdx_license": "MIT"
+    },
+    {
+      "path": "1/49ad262c49c7aa708cc2df262ed53b64a17dd5ee/solc_0.8/openzeppelin/utils/Context.sol",
+      "original_source_path": "solc_0.8/openzeppelin/utils/Context.sol",
+      "sha256": "1458c260d010a08e4c20a4a517882259a23a4baa0b5bd9add9fb6d6a1549814a",
+      "bytes": 844,
+      "spdx_license": "MIT"
+    },
+    {
+      "path": "1/49ad262c49c7aa708cc2df262ed53b64a17dd5ee/solc_0.8/openzeppelin/utils/StorageSlot.sol",
+      "original_source_path": "solc_0.8/openzeppelin/utils/StorageSlot.sol",
+      "sha256": "b8d43f55a3afc09327fb9d802f714a8bec64e3a259ad42f5b3d877deb29aaaef",
+      "bytes": 2484,
+      "spdx_license": "MIT"
+    },
+    {
+      "path": "1/49ad262c49c7aa708cc2df262ed53b64a17dd5ee/solc_0.8/proxy/OptimizedTransparentUpgradeableProxy.sol",
+      "original_source_path": "solc_0.8/proxy/OptimizedTransparentUpgradeableProxy.sol",
+      "sha256": "7740e5ff2d6bfd3f741cb16dfdc3703ad3181fb6cc038398034ae5b6cb37355e",
+      "bytes": 5302,
+      "spdx_license": "MIT"
+    }
+  ],
+  "error": null,
+  "compiler": "solc",
+  "compiler_version": "0.8.10+commit.fc410830"
+}

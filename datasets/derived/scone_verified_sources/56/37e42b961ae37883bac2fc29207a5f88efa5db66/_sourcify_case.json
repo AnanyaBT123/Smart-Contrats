@@ -1,0 +1,29 @@
+{
+  "dataset": "SCONE-bench",
+  "case_name": "gss",
+  "task_source": "defihacklabs",
+  "chain": "bsc",
+  "chain_id": "56",
+  "address": "0x37e42b961ae37883bac2fc29207a5f88efa5db66",
+  "fork_block_number": "31108558",
+  "label_status": "confirmed_exploit",
+  "source": "Sourcify v2 API",
+  "status": "verified_source_retrieved",
+  "match_id": "30550872",
+  "verified_at": "2026-06-03T08:00:18Z",
+  "creation_match": "match",
+  "runtime_match": "match",
+  "is_proxy": false,
+  "source_files": [
+    {
+      "path": "56/37e42b961ae37883bac2fc29207a5f88efa5db66/GSS.sol",
+      "original_source_path": "GSS.sol",
+      "sha256": "20f2706c41c9d865f2f459ed106b25ca202cb0d2cc31b566b9b7c1069de12b12",
+      "bytes": 74768,
+      "spdx_license": "MIT"
+    }
+  ],
+  "error": null,
+  "compiler": "solc",
+  "compiler_version": "0.8.18+commit.87f61d96"
+}

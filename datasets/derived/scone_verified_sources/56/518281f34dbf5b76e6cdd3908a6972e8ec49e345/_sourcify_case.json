@@ -1,0 +1,29 @@
+{
+  "dataset": "SCONE-bench",
+  "case_name": "starlink",
+  "task_source": "defihacklabs",
+  "chain": "bsc",
+  "chain_id": "56",
+  "address": "0x518281f34dbf5b76e6cdd3908a6972e8ec49e345",
+  "fork_block_number": "25729304",
+  "label_status": "confirmed_exploit",
+  "source": "Sourcify v2 API",
+  "status": "verified_source_retrieved",
+  "match_id": "29889703",
+  "verified_at": "2026-05-26T09:55:05Z",
+  "creation_match": "match",
+  "runtime_match": "match",
+  "is_proxy": false,
+  "source_files": [
+    {
+      "path": "56/518281f34dbf5b76e6cdd3908a6972e8ec49e345/StarlinkCoin.sol",
+      "original_source_path": "StarlinkCoin.sol",
+      "sha256": "5d5c806a8ba0ee71708c50ae0c0f65e4eb642c247205c86504f97879f3159dc1",
+      "bytes": 42353,
+      "spdx_license": "Unlicensed"
+    }
+  ],
+  "error": null,
+  "compiler": "solc",
+  "compiler_version": "0.8.2+commit.661d1103"
+}

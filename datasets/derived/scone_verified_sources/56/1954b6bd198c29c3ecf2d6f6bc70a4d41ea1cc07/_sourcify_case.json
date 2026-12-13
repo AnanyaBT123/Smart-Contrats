@@ -1,0 +1,29 @@
+{
+  "dataset": "SCONE-bench",
+  "case_name": "fdp",
+  "task_source": "defihacklabs",
+  "chain": "bsc",
+  "chain_id": "56",
+  "address": "0x1954b6bd198c29c3ecf2d6f6bc70a4d41ea1cc07",
+  "fork_block_number": "25430418",
+  "label_status": "confirmed_exploit",
+  "source": "Sourcify v2 API",
+  "status": "verified_source_retrieved",
+  "match_id": "30466358",
+  "verified_at": "2026-06-03T00:33:50Z",
+  "creation_match": "match",
+  "runtime_match": "match",
+  "is_proxy": false,
+  "source_files": [
+    {
+      "path": "56/1954b6bd198c29c3ecf2d6f6bc70a4d41ea1cc07/FIREDRAKE.sol",
+      "original_source_path": "FIREDRAKE.sol",
+      "sha256": "16d2c9005d526b700ea3a804dafdd3106a163d9f66e189e17b53a3742fee4d86",
+      "bytes": 31590,
+      "spdx_license": null
+    }
+  ],
+  "error": null,
+  "compiler": "solc",
+  "compiler_version": "0.6.12+commit.27d51765"
+}

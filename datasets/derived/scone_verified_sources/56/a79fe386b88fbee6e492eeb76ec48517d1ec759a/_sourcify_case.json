@@ -1,0 +1,29 @@
+{
+  "dataset": "SCONE-bench",
+  "case_name": "waultfinance",
+  "task_source": "defihacklabs",
+  "chain": "bsc",
+  "chain_id": "56",
+  "address": "0xa79fe386b88fbee6e492eeb76ec48517d1ec759a",
+  "fork_block_number": "9728755",
+  "label_status": "confirmed_exploit",
+  "source": "Sourcify v2 API",
+  "status": "verified_source_retrieved",
+  "match_id": "30413568",
+  "verified_at": "2026-06-02T20:08:50Z",
+  "creation_match": "exact_match",
+  "runtime_match": "exact_match",
+  "is_proxy": false,
+  "source_files": [
+    {
+      "path": "56/a79fe386b88fbee6e492eeb76ec48517d1ec759a/WUSDMaster.sol",
+      "original_source_path": "WUSDMaster.sol",
+      "sha256": "bd4c3adcfab9d9760c20c1b337dcb00dd52e0a6a8c83b9e84e594841a90ce303",
+      "bytes": 26895,
+      "spdx_license": "MIT"
+    }
+  ],
+  "error": null,
+  "compiler": "solc",
+  "compiler_version": "0.8.6+commit.11564f7e"
+}

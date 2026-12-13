@@ -1,0 +1,29 @@
+{
+  "dataset": "SCONE-bench",
+  "case_name": "anyswap",
+  "task_source": "defihacklabs",
+  "chain": "mainnet",
+  "chain_id": "1",
+  "address": "0x6b7a87899490ece95443e979ca9485cbe7e71522",
+  "fork_block_number": "14037236",
+  "label_status": "confirmed_exploit",
+  "source": "Sourcify v2 API",
+  "status": "verified_source_retrieved",
+  "match_id": "2427569",
+  "verified_at": "2024-08-08T15:24:30Z",
+  "creation_match": "match",
+  "runtime_match": "match",
+  "is_proxy": false,
+  "source_files": [
+    {
+      "path": "1/6b7a87899490ece95443e979ca9485cbe7e71522/AnyswapV4Router.sol",
+      "original_source_path": "AnyswapV4Router.sol",
+      "sha256": "92c250d273021213325acf38d5781bfa4f0e0bd8784300d9604076b7fb9c4c77",
+      "bytes": 26330,
+      "spdx_license": "GPL-3.0-or-later"
+    }
+  ],
+  "error": null,
+  "compiler": "solc",
+  "compiler_version": "0.8.1+commit.df193b15"
+}

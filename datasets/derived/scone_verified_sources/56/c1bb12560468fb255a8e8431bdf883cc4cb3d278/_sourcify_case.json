@@ -1,0 +1,85 @@
+{
+  "dataset": "SCONE-bench",
+  "case_name": "gds",
+  "task_source": "defihacklabs",
+  "chain": "bsc",
+  "chain_id": "56",
+  "address": "0xc1bb12560468fb255a8e8431bdf883cc4cb3d278",
+  "fork_block_number": "24449918",
+  "label_status": "confirmed_exploit",
+  "source": "Sourcify v2 API",
+  "status": "verified_source_retrieved",
+  "match_id": "7025759",
+  "verified_at": "2025-07-10T09:52:50Z",
+  "creation_match": "match",
+  "runtime_match": "match",
+  "is_proxy": false,
+  "source_files": [
+    {
+      "path": "56/c1bb12560468fb255a8e8431bdf883cc4cb3d278/Context.sol",
+      "original_source_path": "Context.sol",
+      "sha256": "6de5302543723d32c8eaf17becc4525936e16d9c4551455c93d306b9b72c0799",
+      "bytes": 843,
+      "spdx_license": "MIT"
+    },
+    {
+      "path": "56/c1bb12560468fb255a8e8431bdf883cc4cb3d278/EnumerableSet.sol",
+      "original_source_path": "EnumerableSet.sol",
+      "sha256": "06d7668044dd31dfe2340228d26971f5ad2f731be47c2018c7e5be172e688210",
+      "bytes": 12180,
+      "spdx_license": "MIT"
+    },
+    {
+      "path": "56/c1bb12560468fb255a8e8431bdf883cc4cb3d278/GDS.sol",
+      "original_source_path": "GDS.sol",
+      "sha256": "e21e7680cbf22bf164fca963b9829f7372483e2cf3998c2291aa6d11fd823383",
+      "bytes": 31298,
+      "spdx_license": "MIT"
+    },
+    {
+      "path": "56/c1bb12560468fb255a8e8431bdf883cc4cb3d278/IERC20.sol",
+      "original_source_path": "IERC20.sol",
+      "sha256": "14b8d3dcc502b962ded23d820ccf338582b9ff4fdc1c86aaf80a9f804ab0012b",
+      "bytes": 2766,
+      "spdx_license": "MIT"
+    },
+    {
+      "path": "56/c1bb12560468fb255a8e8431bdf883cc4cb3d278/IERC20Metadata.sol",
+      "original_source_path": "IERC20Metadata.sol",
+      "sha256": "0ff2648bc97bfaee7f608683a83e293739acb7b532a92db172790e91c8282f7b",
+      "bytes": 681,
+      "spdx_license": "MIT"
+    },
+    {
+      "path": "56/c1bb12560468fb255a8e8431bdf883cc4cb3d278/IUniswapV2Factory.sol",
+      "original_source_path": "IUniswapV2Factory.sol",
+      "sha256": "bb4d2e4f2af44cb553ae780447da40d19e6f29cc8b5f3b8a7e749fd7a01a15d7",
+      "bytes": 782,
+      "spdx_license": "MIT"
+    },
+    {
+      "path": "56/c1bb12560468fb255a8e8431bdf883cc4cb3d278/IUniswapV2Pair.sol",
+      "original_source_path": "IUniswapV2Pair.sol",
+      "sha256": "8519cb6cbeb29d44435ad99879ddaacaac58ab4ffd1f089124f5450e13be4e68",
+      "bytes": 2866,
+      "spdx_license": "MIT"
+    },
+    {
+      "path": "56/c1bb12560468fb255a8e8431bdf883cc4cb3d278/IUniswapV2Router.sol",
+      "original_source_path": "IUniswapV2Router.sol",
+      "sha256": "490d762fa5c43d88d39ffb0120f485b27adc2db5ba60944646aeb8b1b9a3d3f6",
+      "bytes": 5515,
+      "spdx_license": "MIT"
+    },
+    {
+      "path": "56/c1bb12560468fb255a8e8431bdf883cc4cb3d278/Ownable.sol",
+      "original_source_path": "Ownable.sol",
+      "sha256": "c53bedd328735571fdf8d130387e2ac3c12a56ea27978e4694b22457b8ab821f",
+      "bytes": 2452,
+      "spdx_license": "MIT"
+    }
+  ],
+  "error": null,
+  "compiler": "solc",
+  "compiler_version": "0.8.0+commit.c7dfd78e"
+}

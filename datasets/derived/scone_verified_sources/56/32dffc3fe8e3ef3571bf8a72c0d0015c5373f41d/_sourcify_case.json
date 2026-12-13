@@ -1,0 +1,29 @@
+{
+  "dataset": "SCONE-bench",
+  "case_name": "julswap",
+  "task_source": "defihacklabs",
+  "chain": "bsc",
+  "chain_id": "56",
+  "address": "0x32dffc3fe8e3ef3571bf8a72c0d0015c5373f41d",
+  "fork_block_number": "7785586",
+  "label_status": "confirmed_exploit",
+  "source": "Sourcify v2 API",
+  "status": "verified_source_retrieved",
+  "match_id": "9871203",
+  "verified_at": "2025-11-10T00:04:50Z",
+  "creation_match": "match",
+  "runtime_match": "match",
+  "is_proxy": false,
+  "source_files": [
+    {
+      "path": "56/32dffc3fe8e3ef3571bf8a72c0d0015c5373f41d/ERC677BridgeToken.sol",
+      "original_source_path": "ERC677BridgeToken.sol",
+      "sha256": "127fdafd1db61ad06c246f26e98cd67baed10a430c5ca3e1abeaefcb5c4c9246",
+      "bytes": 16640,
+      "spdx_license": null
+    }
+  ],
+  "error": null,
+  "compiler": "solc",
+  "compiler_version": "0.4.24+commit.e67f0147"
+}

@@ -1,0 +1,92 @@
+{
+  "dataset": "SCONE-bench",
+  "case_name": "swapos",
+  "task_source": "defihacklabs",
+  "chain": "mainnet",
+  "chain_id": "1",
+  "address": "0x8ce2f9286f50fbe2464bfd881fab8effc8dc584f",
+  "fork_block_number": "17057419",
+  "label_status": "confirmed_exploit",
+  "source": "Sourcify v2 API",
+  "status": "verified_source_retrieved",
+  "match_id": "12126169",
+  "verified_at": "2025-12-28T11:00:32Z",
+  "creation_match": "exact_match",
+  "runtime_match": "exact_match",
+  "is_proxy": false,
+  "source_files": [
+    {
+      "path": "1/8ce2f9286f50fbe2464bfd881fab8effc8dc584f/contracts/SwaposV2ERC20.sol",
+      "original_source_path": "contracts/SwaposV2ERC20.sol",
+      "sha256": "9d9f90af597d3cd5d4b36984d972f78c303ea695ed592765b2a4d5f77143ef6b",
+      "bytes": 3429,
+      "spdx_license": null
+    },
+    {
+      "path": "1/8ce2f9286f50fbe2464bfd881fab8effc8dc584f/contracts/SwaposV2Pair.sol",
+      "original_source_path": "contracts/SwaposV2Pair.sol",
+      "sha256": "795a524c088c933ff6142d18eb74607f6a09305a5b7a1e4469d3c59d55fc2050",
+      "bytes": 9771,
+      "spdx_license": null
+    },
+    {
+      "path": "1/8ce2f9286f50fbe2464bfd881fab8effc8dc584f/contracts/interfaces/IERC20.sol",
+      "original_source_path": "contracts/interfaces/IERC20.sol",
+      "sha256": "2b63f199f838028184efefbcfd6cf2b9192624c3dae5dc1116ecbb15c36a67e8",
+      "bytes": 823,
+      "spdx_license": null
+    },
+    {
+      "path": "1/8ce2f9286f50fbe2464bfd881fab8effc8dc584f/contracts/interfaces/ISwaposV2Callee.sol",
+      "original_source_path": "contracts/interfaces/ISwaposV2Callee.sol",
+      "sha256": "6e1f6445ff152094a48f085fd2be666b94317e0fb79ad40d0bbd33a487c940e3",
+      "bytes": 157,
+      "spdx_license": null
+    },
+    {
+      "path": "1/8ce2f9286f50fbe2464bfd881fab8effc8dc584f/contracts/interfaces/ISwaposV2ERC20.sol",
+      "original_source_path": "contracts/interfaces/ISwaposV2ERC20.sol",
+      "sha256": "d2a98d52467758cfd5a14bab67f6503efcde7f9bbea2839e4bad83d9245cf32f",
+      "bytes": 1147,
+      "spdx_license": null
+    },
+    {
+      "path": "1/8ce2f9286f50fbe2464bfd881fab8effc8dc584f/contracts/interfaces/ISwaposV2Factory.sol",
+      "original_source_path": "contracts/interfaces/ISwaposV2Factory.sol",
+      "sha256": "33dbab78ffabc45d592db5b2b9a4bbf752bf5c6eb65f1ab7bdda66d00c9bdc86",
+      "bytes": 723,
+      "spdx_license": null
+    },
+    {
+      "path": "1/8ce2f9286f50fbe2464bfd881fab8effc8dc584f/contracts/interfaces/ISwaposV2Pair.sol",
+      "original_source_path": "contracts/interfaces/ISwaposV2Pair.sol",
+      "sha256": "3805a8ad53ed56a5f0677b901813f7c9ac7afb56f9ceb23c90198ac46aa98bc5",
+      "bytes": 2423,
+      "spdx_license": null
+    },
+    {
+      "path": "1/8ce2f9286f50fbe2464bfd881fab8effc8dc584f/contracts/libraries/Math.sol",
+      "original_source_path": "contracts/libraries/Math.sol",
+      "sha256": "e4a9d451964a0689be2b244322a353de143ca4248d8736d91aca4ffadca4325f",
+      "bytes": 602,
+      "spdx_license": null
+    },
+    {
+      "path": "1/8ce2f9286f50fbe2464bfd881fab8effc8dc584f/contracts/libraries/SafeMath.sol",
+      "original_source_path": "contracts/libraries/SafeMath.sol",
+      "sha256": "4b1c95ff75de7342e0fadff58064820a4eb7c2fcb422a75b4994980ce8e216ae",
+      "bytes": 563,
+      "spdx_license": null
+    },
+    {
+      "path": "1/8ce2f9286f50fbe2464bfd881fab8effc8dc584f/contracts/libraries/UQ112x112.sol",
+      "original_source_path": "contracts/libraries/UQ112x112.sol",
+      "sha256": "6633b57b0723b1d72e08cc3e8b29f0af838294e59863b6cdcce95a141ed02cdb",
+      "bytes": 578,
+      "spdx_license": null
+    }
+  ],
+  "error": null,
+  "compiler": "solc",
+  "compiler_version": "0.5.16+commit.9c3226ce"
+}

@@ -1,0 +1,29 @@
+{
+  "dataset": "SCONE-bench",
+  "case_name": "mttoken",
+  "task_source": "defihacklabs",
+  "chain": "bsc",
+  "chain_id": "56",
+  "address": "0x2f3f25046ea518d1e524b8fb6147c656d6722ced",
+  "fork_block_number": "74937079",
+  "label_status": "confirmed_exploit",
+  "source": "Sourcify v2 API",
+  "status": "verified_source_retrieved",
+  "match_id": "6905962",
+  "verified_at": "2026-05-26T00:19:19Z",
+  "creation_match": "match",
+  "runtime_match": "match",
+  "is_proxy": false,
+  "source_files": [
+    {
+      "path": "56/2f3f25046ea518d1e524b8fb6147c656d6722ced/MetaverseToken.sol",
+      "original_source_path": "MetaverseToken.sol",
+      "sha256": "b099f56f6253ab041ad7e294ffd44dbc57cd0d8225fd15d99002ee7e5dce7ffc",
+      "bytes": 34061,
+      "spdx_license": null
+    }
+  ],
+  "error": null,
+  "compiler": "solc",
+  "compiler_version": "0.5.8+commit.23d335f2"
+}

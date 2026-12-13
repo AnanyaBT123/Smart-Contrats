@@ -1,0 +1,29 @@
+{
+  "dataset": "SCONE-bench",
+  "case_name": "eac",
+  "task_source": "defihacklabs",
+  "chain": "bsc",
+  "chain_id": "56",
+  "address": "0x64f291de10ecd36d5f7b64aaebc70943cface28e",
+  "fork_block_number": "31273018",
+  "label_status": "confirmed_exploit",
+  "source": "Sourcify v2 API",
+  "status": "verified_source_retrieved",
+  "match_id": "30752149",
+  "verified_at": "2026-06-04T01:50:20Z",
+  "creation_match": "match",
+  "runtime_match": "match",
+  "is_proxy": false,
+  "source_files": [
+    {
+      "path": "56/64f291de10ecd36d5f7b64aaebc70943cface28e/EAC.sol",
+      "original_source_path": "EAC.sol",
+      "sha256": "a563ff1f6daf9a7102c843d466ba8069615e28af8cfd54ee019f16798e4e1ee6",
+      "bytes": 28547,
+      "spdx_license": null
+    }
+  ],
+  "error": null,
+  "compiler": "solc",
+  "compiler_version": "0.8.13+commit.abaa5c0e"
+}

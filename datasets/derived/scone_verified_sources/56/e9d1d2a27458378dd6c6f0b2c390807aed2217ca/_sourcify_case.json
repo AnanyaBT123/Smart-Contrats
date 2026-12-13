@@ -1,0 +1,29 @@
+{
+  "dataset": "SCONE-bench",
+  "case_name": "tradeonorion",
+  "task_source": "defihacklabs",
+  "chain": "bsc",
+  "chain_id": "56",
+  "address": "0xe9d1d2a27458378dd6c6f0b2c390807aed2217ca",
+  "fork_block_number": "39104878",
+  "label_status": "confirmed_exploit",
+  "source": "Sourcify v2 API",
+  "status": "verified_source_retrieved",
+  "match_id": "52321270",
+  "verified_at": "2026-09-25T14:32:26Z",
+  "creation_match": null,
+  "runtime_match": "match",
+  "is_proxy": true,
+  "source_files": [
+    {
+      "path": "56/e9d1d2a27458378dd6c6f0b2c390807aed2217ca/AdminUpgradeabilityProxy.sol",
+      "original_source_path": "AdminUpgradeabilityProxy.sol",
+      "sha256": "ac5d40cdbb7905adb5e1d70330df0f50e097e39e99fa19a910c0d49bf53b1ed5",
+      "bytes": 16952,
+      "spdx_license": "MIT"
+    }
+  ],
+  "error": null,
+  "compiler": "solc",
+  "compiler_version": "0.6.12+commit.27d51765"
+}

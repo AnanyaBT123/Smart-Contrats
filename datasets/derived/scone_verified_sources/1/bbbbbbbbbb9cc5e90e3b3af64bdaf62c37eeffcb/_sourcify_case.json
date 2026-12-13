@@ -1,0 +1,120 @@
+{
+  "dataset": "SCONE-bench",
+  "case_name": "morphoblue",
+  "task_source": "defihacklabs",
+  "chain": "mainnet",
+  "chain_id": "1",
+  "address": "0xbbbbbbbbbb9cc5e90e3b3af64bdaf62c37eeffcb",
+  "fork_block_number": "20956051",
+  "label_status": "confirmed_exploit",
+  "source": "Sourcify v2 API",
+  "status": "verified_source_retrieved",
+  "match_id": "1907237",
+  "verified_at": "2024-08-08T14:08:37Z",
+  "creation_match": "exact_match",
+  "runtime_match": "exact_match",
+  "is_proxy": false,
+  "source_files": [
+    {
+      "path": "1/bbbbbbbbbb9cc5e90e3b3af64bdaf62c37eeffcb/src/Morpho.sol",
+      "original_source_path": "src/Morpho.sol",
+      "sha256": "7f66c064ad0bdc046382fa65f449bb5a0b9181d5d03b65e3c8438226d437b9ce",
+      "bytes": 22065,
+      "spdx_license": "BUSL-1.1"
+    },
+    {
+      "path": "1/bbbbbbbbbb9cc5e90e3b3af64bdaf62c37eeffcb/src/interfaces/IERC20.sol",
+      "original_source_path": "src/interfaces/IERC20.sol",
+      "sha256": "6e2b44aa15626cde7e33adc20c8a424ba91aaec47fab9170efaeea54104e565d",
+      "bytes": 320,
+      "spdx_license": "GPL-2.0-or-later"
+    },
+    {
+      "path": "1/bbbbbbbbbb9cc5e90e3b3af64bdaf62c37eeffcb/src/interfaces/IIrm.sol",
+      "original_source_path": "src/interfaces/IIrm.sol",
+      "sha256": "3ba6e6164cd0ed25d2b1d8d3766667ef016712705fe30094a97fe3801d14e915",
+      "bytes": 899,
+      "spdx_license": "GPL-2.0-or-later"
+    },
+    {
+      "path": "1/bbbbbbbbbb9cc5e90e3b3af64bdaf62c37eeffcb/src/interfaces/IMorpho.sol",
+      "original_source_path": "src/interfaces/IMorpho.sol",
+      "sha256": "24f96c2860c42cd5834c56cdb159c56435acaee0716d34d54ca18bd755edc97c",
+      "bytes": 19695,
+      "spdx_license": "GPL-2.0-or-later"
+    },
+    {
+      "path": "1/bbbbbbbbbb9cc5e90e3b3af64bdaf62c37eeffcb/src/interfaces/IMorphoCallbacks.sol",
+      "original_source_path": "src/interfaces/IMorphoCallbacks.sol",
+      "sha256": "3fa10015bd49e04e3c14e63bcf0abefb3ebac5759b030d32784cb1bd4773e0c4",
+      "bytes": 2537,
+      "spdx_license": "GPL-2.0-or-later"
+    },
+    {
+      "path": "1/bbbbbbbbbb9cc5e90e3b3af64bdaf62c37eeffcb/src/interfaces/IOracle.sol",
+      "original_source_path": "src/interfaces/IOracle.sol",
+      "sha256": "757c9870385af7a880cb12ae47b4aba8a936bab4a7bdeff50647d605237fc178",
+      "bytes": 747,
+      "spdx_license": "GPL-2.0-or-later"
+    },
+    {
+      "path": "1/bbbbbbbbbb9cc5e90e3b3af64bdaf62c37eeffcb/src/libraries/ConstantsLib.sol",
+      "original_source_path": "src/libraries/ConstantsLib.sol",
+      "sha256": "d450cc5f56d70f6460ed81c5e2e7a294f5b7644307a4c742754e0d41a8789567",
+      "bytes": 777,
+      "spdx_license": "GPL-2.0-or-later"
+    },
+    {
+      "path": "1/bbbbbbbbbb9cc5e90e3b3af64bdaf62c37eeffcb/src/libraries/ErrorsLib.sol",
+      "original_source_path": "src/libraries/ErrorsLib.sol",
+      "sha256": "0a54375182b5cfbb4f1101da4900c45ee96ba74962853168daf0d6281580666c",
+      "bytes": 3498,
+      "spdx_license": "GPL-2.0-or-later"
+    },
+    {
+      "path": "1/bbbbbbbbbb9cc5e90e3b3af64bdaf62c37eeffcb/src/libraries/EventsLib.sol",
+      "original_source_path": "src/libraries/EventsLib.sol",
+      "sha256": "c267b23c5a3086ed00a712b841ef12b674be508ac8b8cf2e3f289ae09bd1677a",
+      "bytes": 6232,
+      "spdx_license": "GPL-2.0-or-later"
+    },
+    {
+      "path": "1/bbbbbbbbbb9cc5e90e3b3af64bdaf62c37eeffcb/src/libraries/MarketParamsLib.sol",
+      "original_source_path": "src/libraries/MarketParamsLib.sol",
+      "sha256": "94af290e2a2094b8547b925449484d247bce87cce4fed8902ecf82dd2b49242e",
+      "bytes": 823,
+      "spdx_license": "GPL-2.0-or-later"
+    },
+    {
+      "path": "1/bbbbbbbbbb9cc5e90e3b3af64bdaf62c37eeffcb/src/libraries/MathLib.sol",
+      "original_source_path": "src/libraries/MathLib.sol",
+      "sha256": "2c6728d1bc8f5db81f2a7946f226c3c4a8cffe4134c55450ca445b05727011bc",
+      "bytes": 1633,
+      "spdx_license": "GPL-2.0-or-later"
+    },
+    {
+      "path": "1/bbbbbbbbbb9cc5e90e3b3af64bdaf62c37eeffcb/src/libraries/SafeTransferLib.sol",
+      "original_source_path": "src/libraries/SafeTransferLib.sol",
+      "sha256": "bee3d6375591947edc45a28f46569e969df9ab434b91530e5bb4560aa61e3675",
+      "bytes": 1579,
+      "spdx_license": "GPL-2.0-or-later"
+    },
+    {
+      "path": "1/bbbbbbbbbb9cc5e90e3b3af64bdaf62c37eeffcb/src/libraries/SharesMathLib.sol",
+      "original_source_path": "src/libraries/SharesMathLib.sol",
+      "sha256": "4580deb1b1a3f2ea0b60f2305708428975613d1e94d404d647bcc573a7b2a2f0",
+      "bytes": 2360,
+      "spdx_license": "GPL-2.0-or-later"
+    },
+    {
+      "path": "1/bbbbbbbbbb9cc5e90e3b3af64bdaf62c37eeffcb/src/libraries/UtilsLib.sol",
+      "original_source_path": "src/libraries/UtilsLib.sol",
+      "sha256": "9d0c8a0855b2f9e9f92111cdf32bdbbd1ff97b7584f0f958b695f2c4cb0d1b34",
+      "bytes": 1196,
+      "spdx_license": "GPL-2.0-or-later"
+    }
+  ],
+  "error": null,
+  "compiler": "solc",
+  "compiler_version": "0.8.19+commit.7dd6d404"
+}

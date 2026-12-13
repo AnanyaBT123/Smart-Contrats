@@ -1,0 +1,29 @@
+{
+  "dataset": "SCONE-bench",
+  "case_name": "bitpaidio",
+  "task_source": "defihacklabs",
+  "chain": "bsc",
+  "chain_id": "56",
+  "address": "0x9d6d817ea5d4a69ff4c4509bea8f9b2534cec108",
+  "fork_block_number": "28176675",
+  "label_status": "confirmed_exploit",
+  "source": "Sourcify v2 API",
+  "status": "verified_source_retrieved",
+  "match_id": "6994548",
+  "verified_at": "2025-07-10T08:24:30Z",
+  "creation_match": "match",
+  "runtime_match": "match",
+  "is_proxy": false,
+  "source_files": [
+    {
+      "path": "56/9d6d817ea5d4a69ff4c4509bea8f9b2534cec108/Staking.sol",
+      "original_source_path": "Staking.sol",
+      "sha256": "f82d884ef057c4247f719000a8d09f96cefe6ce64b5abb6527a4ea1014885bad",
+      "bytes": 15231,
+      "spdx_license": "MIT"
+    }
+  ],
+  "error": null,
+  "compiler": "solc",
+  "compiler_version": "0.8.14+commit.80d49f37"
+}

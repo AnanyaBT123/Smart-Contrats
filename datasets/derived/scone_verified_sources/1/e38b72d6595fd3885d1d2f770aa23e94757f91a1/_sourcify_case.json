@@ -1,0 +1,29 @@
+{
+  "dataset": "SCONE-bench",
+  "case_name": "tecraspace",
+  "task_source": "defihacklabs",
+  "chain": "mainnet",
+  "chain_id": "1",
+  "address": "0xe38b72d6595fd3885d1d2f770aa23e94757f91a1",
+  "fork_block_number": "14139081",
+  "label_status": "confirmed_exploit",
+  "source": "Sourcify v2 API",
+  "status": "verified_source_retrieved",
+  "match_id": "2598365",
+  "verified_at": "2024-08-08T15:55:46Z",
+  "creation_match": "match",
+  "runtime_match": "match",
+  "is_proxy": false,
+  "source_files": [
+    {
+      "path": "1/e38b72d6595fd3885d1d2f770aa23e94757f91a1/TcrToken.sol",
+      "original_source_path": "TcrToken.sol",
+      "sha256": "28b4a7f87b6c22a31ff26fc96477d063bd2c03d25a3f71c4ab7f26ce30378e6e",
+      "bytes": 13973,
+      "spdx_license": "Unlicense"
+    }
+  ],
+  "error": null,
+  "compiler": "solc",
+  "compiler_version": "0.8.2+commit.661d1103"
+}

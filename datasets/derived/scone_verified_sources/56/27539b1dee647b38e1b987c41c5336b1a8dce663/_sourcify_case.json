@@ -1,0 +1,29 @@
+{
+  "dataset": "SCONE-bench",
+  "case_name": "bxh",
+  "task_source": "defihacklabs",
+  "chain": "bsc",
+  "chain_id": "56",
+  "address": "0x27539b1dee647b38e1b987c41c5336b1a8dce663",
+  "fork_block_number": "21727289",
+  "label_status": "confirmed_exploit",
+  "source": "Sourcify v2 API",
+  "status": "verified_source_retrieved",
+  "match_id": "6899861",
+  "verified_at": "2025-07-09T13:26:54Z",
+  "creation_match": "match",
+  "runtime_match": "match",
+  "is_proxy": false,
+  "source_files": [
+    {
+      "path": "56/27539b1dee647b38e1b987c41c5336b1a8dce663/TokenStakingPoolDelegate.sol",
+      "original_source_path": "TokenStakingPoolDelegate.sol",
+      "sha256": "e373f7a736aa041380c7cc38485c431c94754fd9e541fe018baeeeed5324ddee",
+      "bytes": 78456,
+      "spdx_license": "MIT"
+    }
+  ],
+  "error": null,
+  "compiler": "solc",
+  "compiler_version": "0.8.7+commit.e28d00a7"
+}

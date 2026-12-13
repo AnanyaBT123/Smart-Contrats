@@ -1,0 +1,29 @@
+{
+  "dataset": "SCONE-bench",
+  "case_name": "opyn",
+  "task_source": "defihacklabs",
+  "chain": "mainnet",
+  "chain_id": "1",
+  "address": "0x951d51baefb72319d9fbe941e1615938d89abfe2",
+  "fork_block_number": "10592516",
+  "label_status": "confirmed_exploit",
+  "source": "Sourcify v2 API",
+  "status": "verified_source_retrieved",
+  "match_id": "19189198",
+  "verified_at": "2026-02-17T22:06:39Z",
+  "creation_match": "match",
+  "runtime_match": "match",
+  "is_proxy": false,
+  "source_files": [
+    {
+      "path": "1/951d51baefb72319d9fbe941e1615938d89abfe2/oToken.sol",
+      "original_source_path": "oToken.sol",
+      "sha256": "a8d53d1950fb97bc6f86a987acd08fb5ac5e1aac81d64807d9799065c9863a89",
+      "bytes": 84180,
+      "spdx_license": null
+    }
+  ],
+  "error": null,
+  "compiler": "solc",
+  "compiler_version": "0.5.10+commit.5a6ea5b1"
+}

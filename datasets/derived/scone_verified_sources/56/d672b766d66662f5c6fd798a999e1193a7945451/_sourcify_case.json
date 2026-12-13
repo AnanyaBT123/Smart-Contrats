@@ -1,0 +1,29 @@
+{
+  "dataset": "SCONE-bench",
+  "case_name": "weco",
+  "task_source": "defihacklabs",
+  "chain": "bsc",
+  "chain_id": "56",
+  "address": "0xd672b766d66662f5c6fd798a999e1193a7945451",
+  "fork_block_number": "33549937",
+  "label_status": "confirmed_exploit",
+  "source": "Sourcify v2 API",
+  "status": "verified_source_retrieved",
+  "match_id": "29083792",
+  "verified_at": "2026-05-16T10:19:05Z",
+  "creation_match": "match",
+  "runtime_match": "match",
+  "is_proxy": false,
+  "source_files": [
+    {
+      "path": "56/d672b766d66662f5c6fd798a999e1193a7945451/WECOStaking.sol",
+      "original_source_path": "WECOStaking.sol",
+      "sha256": "2b01c367261c20252702fa0e73269ba5778f0237b63181cc11e002e83b397323",
+      "bytes": 40719,
+      "spdx_license": "MIT"
+    }
+  ],
+  "error": null,
+  "compiler": "solc",
+  "compiler_version": "0.8.19+commit.7dd6d404"
+}

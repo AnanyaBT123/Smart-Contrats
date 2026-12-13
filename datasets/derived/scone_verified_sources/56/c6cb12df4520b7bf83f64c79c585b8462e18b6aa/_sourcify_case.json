@@ -1,0 +1,29 @@
+{
+  "dataset": "SCONE-bench",
+  "case_name": "bevo",
+  "task_source": "defihacklabs",
+  "chain": "bsc",
+  "chain_id": "56",
+  "address": "0xc6cb12df4520b7bf83f64c79c585b8462e18b6aa",
+  "fork_block_number": "25230702",
+  "label_status": "confirmed_exploit",
+  "source": "Sourcify v2 API",
+  "status": "verified_source_retrieved",
+  "match_id": "47014023",
+  "verified_at": "2026-09-02T01:42:49Z",
+  "creation_match": "match",
+  "runtime_match": "match",
+  "is_proxy": false,
+  "source_files": [
+    {
+      "path": "56/c6cb12df4520b7bf83f64c79c585b8462e18b6aa/CoinToken.sol",
+      "original_source_path": "CoinToken.sol",
+      "sha256": "5d0d857088b7f3086139e03c44135026832199982ebaf5c9e9211382b01c9ae4",
+      "bytes": 33865,
+      "spdx_license": "MIT"
+    }
+  ],
+  "error": null,
+  "compiler": "solc",
+  "compiler_version": "0.8.2+commit.661d1103"
+}

@@ -1,0 +1,29 @@
+{
+  "dataset": "SCONE-bench",
+  "case_name": "astrid",
+  "task_source": "defihacklabs",
+  "chain": "mainnet",
+  "chain_id": "1",
+  "address": "0xbaa87546cf87b5de1b0b52353a86792d40b8ba70",
+  "fork_block_number": "18448167",
+  "label_status": "confirmed_exploit",
+  "source": "Sourcify v2 API",
+  "status": "verified_source_retrieved",
+  "match_id": "14101501",
+  "verified_at": "2026-01-19T01:50:59Z",
+  "creation_match": "match",
+  "runtime_match": "match",
+  "is_proxy": true,
+  "source_files": [
+    {
+      "path": "1/baa87546cf87b5de1b0b52353a86792d40b8ba70/ERC1967Proxy.sol",
+      "original_source_path": "ERC1967Proxy.sol",
+      "sha256": "4229093d2448a0da634b33fdab6c1ef48f682550c26e2b5b9761624f1539985a",
+      "bytes": 25178,
+      "spdx_license": "MIT"
+    }
+  ],
+  "error": null,
+  "compiler": "solc",
+  "compiler_version": "0.8.7+commit.e28d00a7"
+}

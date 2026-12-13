@@ -1,0 +1,29 @@
+{
+  "dataset": "SCONE-bench",
+  "case_name": "bankroll_stack",
+  "task_source": "defihacklabs",
+  "chain": "bsc",
+  "chain_id": "56",
+  "address": "0x16d0a151297a0393915239373897bcc955882110",
+  "fork_block_number": "51698203",
+  "label_status": "confirmed_exploit",
+  "source": "Sourcify v2 API",
+  "status": "verified_source_retrieved",
+  "match_id": "53343800",
+  "verified_at": "2026-09-27T07:39:42Z",
+  "creation_match": "match",
+  "runtime_match": "match",
+  "is_proxy": false,
+  "source_files": [
+    {
+      "path": "56/16d0a151297a0393915239373897bcc955882110/BankrollNetworkStack.sol",
+      "original_source_path": "BankrollNetworkStack.sol",
+      "sha256": "db8f62c7a8bb560365b4f1ae006adf8b4a2ca97c18c1a30fece9cf98dea0d094",
+      "bytes": 34498,
+      "spdx_license": "MIT"
+    }
+  ],
+  "error": null,
+  "compiler": "solc",
+  "compiler_version": "0.6.8+commit.0bbfe453"
+}

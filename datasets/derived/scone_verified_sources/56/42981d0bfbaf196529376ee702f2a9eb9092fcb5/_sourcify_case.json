@@ -1,0 +1,29 @@
+{
+  "dataset": "SCONE-bench",
+  "case_name": "safemoon",
+  "task_source": "defihacklabs",
+  "chain": "bsc",
+  "chain_id": "56",
+  "address": "0x42981d0bfbaf196529376ee702f2a9eb9092fcb5",
+  "fork_block_number": "26854757",
+  "label_status": "confirmed_exploit",
+  "source": "Sourcify v2 API",
+  "status": "verified_source_retrieved",
+  "match_id": "5622015",
+  "verified_at": "2024-11-11T03:19:15Z",
+  "creation_match": "match",
+  "runtime_match": "match",
+  "is_proxy": true,
+  "source_files": [
+    {
+      "path": "56/42981d0bfbaf196529376ee702f2a9eb9092fcb5/TransparentUpgradeableProxy.sol",
+      "original_source_path": "TransparentUpgradeableProxy.sol",
+      "sha256": "5f58ed061e9081816e519d9dbfe79d85a06ac88351bebfa3c7b8349c3107199f",
+      "bytes": 20160,
+      "spdx_license": null
+    }
+  ],
+  "error": null,
+  "compiler": "solc",
+  "compiler_version": "0.6.12+commit.27d51765"
+}

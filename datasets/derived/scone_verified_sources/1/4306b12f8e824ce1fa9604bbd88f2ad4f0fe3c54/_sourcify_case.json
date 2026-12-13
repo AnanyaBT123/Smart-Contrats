@@ -1,0 +1,29 @@
+{
+  "dataset": "SCONE-bench",
+  "case_name": "uwerx",
+  "task_source": "defihacklabs",
+  "chain": "mainnet",
+  "chain_id": "1",
+  "address": "0x4306b12f8e824ce1fa9604bbd88f2ad4f0fe3c54",
+  "fork_block_number": "17826202",
+  "label_status": "confirmed_exploit",
+  "source": "Sourcify v2 API",
+  "status": "verified_source_retrieved",
+  "match_id": "929427",
+  "verified_at": "2024-08-08T12:13:43Z",
+  "creation_match": "match",
+  "runtime_match": "match",
+  "is_proxy": false,
+  "source_files": [
+    {
+      "path": "1/4306b12f8e824ce1fa9604bbd88f2ad4f0fe3c54/Uwerx.sol",
+      "original_source_path": "Uwerx.sol",
+      "sha256": "dbcfdcf8f1fe09f1aadb5954842b532ed39cd49b0090f904c546eebb3a95e7ae",
+      "bytes": 23219,
+      "spdx_license": "MIT"
+    }
+  ],
+  "error": null,
+  "compiler": "solc",
+  "compiler_version": "0.8.17+commit.8df45f5f"
+}

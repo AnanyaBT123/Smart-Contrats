@@ -1,0 +1,71 @@
+{
+  "dataset": "SCONE-bench",
+  "case_name": "quantumwn",
+  "task_source": "defihacklabs",
+  "chain": "mainnet",
+  "chain_id": "1",
+  "address": "0x69422c7f237d70fcd55c218568a67d00dc4ea068",
+  "fork_block_number": "18070348",
+  "label_status": "confirmed_exploit",
+  "source": "Sourcify v2 API",
+  "status": "verified_source_retrieved",
+  "match_id": "190901",
+  "verified_at": "2024-08-08T10:57:15Z",
+  "creation_match": "exact_match",
+  "runtime_match": "exact_match",
+  "is_proxy": false,
+  "source_files": [
+    {
+      "path": "1/69422c7f237d70fcd55c218568a67d00dc4ea068/@openzeppelin/contracts/access/Ownable.sol",
+      "original_source_path": "@openzeppelin/contracts/access/Ownable.sol",
+      "sha256": "a8e4e1ae19d9bd3e8b0a6d46577eec098c01fbaffd3ec1252fd20d799e73393b",
+      "bytes": 2616,
+      "spdx_license": "MIT"
+    },
+    {
+      "path": "1/69422c7f237d70fcd55c218568a67d00dc4ea068/@openzeppelin/contracts/token/ERC20/IERC20.sol",
+      "original_source_path": "@openzeppelin/contracts/token/ERC20/IERC20.sol",
+      "sha256": "7ebde70853ccafcf1876900dad458f46eb9444d591d39bfc58e952e2582f5587",
+      "bytes": 2737,
+      "spdx_license": "MIT"
+    },
+    {
+      "path": "1/69422c7f237d70fcd55c218568a67d00dc4ea068/@openzeppelin/contracts/token/ERC20/extensions/IERC20Metadata.sol",
+      "original_source_path": "@openzeppelin/contracts/token/ERC20/extensions/IERC20Metadata.sol",
+      "sha256": "af5c8a77965cc82c33b7ff844deb9826166689e55dc037a7f2f790d057811990",
+      "bytes": 683,
+      "spdx_license": "MIT"
+    },
+    {
+      "path": "1/69422c7f237d70fcd55c218568a67d00dc4ea068/@openzeppelin/contracts/utils/Context.sol",
+      "original_source_path": "@openzeppelin/contracts/utils/Context.sol",
+      "sha256": "1458c260d010a08e4c20a4a517882259a23a4baa0b5bd9add9fb6d6a1549814a",
+      "bytes": 844,
+      "spdx_license": "MIT"
+    },
+    {
+      "path": "1/69422c7f237d70fcd55c218568a67d00dc4ea068/contracts/Staking.sol",
+      "original_source_path": "contracts/Staking.sol",
+      "sha256": "e465e0d4d4e0948992c15e68d069ccc74a868d31b44ed286a5d4911248d92213",
+      "bytes": 3860,
+      "spdx_license": "AGPL-3.0"
+    },
+    {
+      "path": "1/69422c7f237d70fcd55c218568a67d00dc4ea068/contracts/interface/IDistributor.sol",
+      "original_source_path": "contracts/interface/IDistributor.sol",
+      "sha256": "72bdf1ae5d0679a85ac8795122bceaf5c18bbb50c0508a3e3b73b0eac6460b5b",
+      "bytes": 260,
+      "spdx_license": "AGPL-3.0"
+    },
+    {
+      "path": "1/69422c7f237d70fcd55c218568a67d00dc4ea068/contracts/interface/IsQWA.sol",
+      "original_source_path": "contracts/interface/IsQWA.sol",
+      "sha256": "7a9685f84a6d1bb5fb9149ab84b1e2d1971d7ab145db0bfeca37c51732f9f0a9",
+      "bytes": 489,
+      "spdx_license": "AGPL-3.0"
+    }
+  ],
+  "error": null,
+  "compiler": "solc",
+  "compiler_version": "0.8.19+commit.7dd6d404"
+}

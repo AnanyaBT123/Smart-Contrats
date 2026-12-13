@@ -1,0 +1,29 @@
+{
+  "dataset": "SCONE-bench",
+  "case_name": "shoco",
+  "task_source": "defihacklabs",
+  "chain": "mainnet",
+  "chain_id": "1",
+  "address": "0x31a4f372aa891b46ba44dc64be1d8947c889e9c6",
+  "fork_block_number": "16440978",
+  "label_status": "confirmed_exploit",
+  "source": "Sourcify v2 API",
+  "status": "verified_source_retrieved",
+  "match_id": "106202",
+  "verified_at": "2024-08-08T10:46:49Z",
+  "creation_match": "exact_match",
+  "runtime_match": "exact_match",
+  "is_proxy": false,
+  "source_files": [
+    {
+      "path": "1/31a4f372aa891b46ba44dc64be1d8947c889e9c6/Shoco.sol",
+      "original_source_path": "Shoco.sol",
+      "sha256": "1c1827a344f8c5d97116a14708f916bb8ce23bf7ea4dbf1ec4057bf143e01b64",
+      "bytes": 53440,
+      "spdx_license": "Unlicensed"
+    }
+  ],
+  "error": null,
+  "compiler": "solc",
+  "compiler_version": "0.6.12+commit.27d51765"
+}

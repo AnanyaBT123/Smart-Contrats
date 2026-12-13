@@ -1,0 +1,29 @@
+{
+  "dataset": "SCONE-bench",
+  "case_name": "spacegodzilla",
+  "task_source": "defihacklabs",
+  "chain": "bsc",
+  "chain_id": "56",
+  "address": "0x2287c04a15bb11ad1358ba5702c1c95e2d13a5e0",
+  "fork_block_number": "19523980",
+  "label_status": "confirmed_exploit",
+  "source": "Sourcify v2 API",
+  "status": "verified_source_retrieved",
+  "match_id": "30055788",
+  "verified_at": "2026-05-27T00:04:47Z",
+  "creation_match": "match",
+  "runtime_match": "match",
+  "is_proxy": false,
+  "source_files": [
+    {
+      "path": "56/2287c04a15bb11ad1358ba5702c1c95e2d13a5e0/SpaceGodzilla.sol",
+      "original_source_path": "SpaceGodzilla.sol",
+      "sha256": "0cedcf52c1ae0d2629f39e2543dd5796fb6b54cedbe608b0d32945024da565f0",
+      "bytes": 38653,
+      "spdx_license": "MIT"
+    }
+  ],
+  "error": null,
+  "compiler": "solc",
+  "compiler_version": "0.8.7+commit.e28d00a7"
+}

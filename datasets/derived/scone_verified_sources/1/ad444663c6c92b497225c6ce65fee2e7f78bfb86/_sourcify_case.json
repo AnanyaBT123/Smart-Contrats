@@ -1,0 +1,29 @@
+{
+  "dataset": "SCONE-bench",
+  "case_name": "curve_llamalend",
+  "task_source": "defihacklabs",
+  "chain": "mainnet",
+  "chain_id": "1",
+  "address": "0xad444663c6c92b497225c6ce65fee2e7f78bfb86",
+  "fork_block_number": "24566937",
+  "label_status": "confirmed_exploit",
+  "source": "Sourcify v2 API",
+  "status": "verified_source_retrieved",
+  "match_id": "6321669",
+  "verified_at": "2025-04-29T16:49:10Z",
+  "creation_match": "match",
+  "runtime_match": "match",
+  "is_proxy": false,
+  "source_files": [
+    {
+      "path": "1/ad444663c6c92b497225c6ce65fee2e7f78bfb86/crvUSDController.vy",
+      "original_source_path": "crvUSDController.vy",
+      "sha256": "ae5c56543a621159108997c202bfb3ca737ba89849269cc32cfa7c5b9e3dc014",
+      "bytes": 58115,
+      "spdx_license": null
+    }
+  ],
+  "error": null,
+  "compiler": "vyper",
+  "compiler_version": "0.3.10+commit.91361694"
+}

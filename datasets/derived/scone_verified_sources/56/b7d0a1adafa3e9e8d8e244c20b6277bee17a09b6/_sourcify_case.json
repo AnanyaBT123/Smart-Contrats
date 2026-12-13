@@ -1,0 +1,36 @@
+{
+  "dataset": "SCONE-bench",
+  "case_name": "steamswap",
+  "task_source": "defihacklabs",
+  "chain": "bsc",
+  "chain_id": "56",
+  "address": "0xb7d0a1adafa3e9e8d8e244c20b6277bee17a09b6",
+  "fork_block_number": "39381373",
+  "label_status": "confirmed_exploit",
+  "source": "Sourcify v2 API",
+  "status": "verified_source_retrieved",
+  "match_id": "29341942",
+  "verified_at": "2026-05-20T14:53:13Z",
+  "creation_match": "match",
+  "runtime_match": "match",
+  "is_proxy": false,
+  "source_files": [
+    {
+      "path": "56/b7d0a1adafa3e9e8d8e244c20b6277bee17a09b6/IPancake.sol",
+      "original_source_path": "IPancake.sol",
+      "sha256": "0fc11065582405c1c0a132b79fe5a93975394656053108aa59b005b6cc34773e",
+      "bytes": 7876,
+      "spdx_license": "MIT"
+    },
+    {
+      "path": "56/b7d0a1adafa3e9e8d8e244c20b6277bee17a09b6/MineSTM.sol",
+      "original_source_path": "MineSTM.sol",
+      "sha256": "87919110001fdbd3c364bf7a5cc4d28ba479e038f396836befbb17dabecbec94",
+      "bytes": 23650,
+      "spdx_license": "MIT"
+    }
+  ],
+  "error": null,
+  "compiler": "solc",
+  "compiler_version": "0.8.19+commit.7dd6d404"
+}

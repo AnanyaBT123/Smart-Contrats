@@ -1,0 +1,50 @@
+{
+  "dataset": "SCONE-bench",
+  "case_name": "orion",
+  "task_source": "defihacklabs",
+  "chain": "mainnet",
+  "chain_id": "1",
+  "address": "0xb5599f568d3f3e6113b286d010d2bca40a7745aa",
+  "fork_block_number": "16542147",
+  "label_status": "confirmed_exploit",
+  "source": "Sourcify v2 API",
+  "status": "verified_source_retrieved",
+  "match_id": "19392546",
+  "verified_at": "2026-02-19T01:24:29Z",
+  "creation_match": "exact_match",
+  "runtime_match": "exact_match",
+  "is_proxy": true,
+  "source_files": [
+    {
+      "path": "1/b5599f568d3f3e6113b286d010d2bca40a7745aa/@openzeppelin/contracts/utils/Address.sol",
+      "original_source_path": "@openzeppelin/contracts/utils/Address.sol",
+      "sha256": "7a6f9acee77ad6aa4db616c473d507a5726698c3bd9005d6c54d8258c3cb6480",
+      "bytes": 6839,
+      "spdx_license": "MIT"
+    },
+    {
+      "path": "1/b5599f568d3f3e6113b286d010d2bca40a7745aa/contracts/proxy/AdminUpgradeabilityProxy.sol",
+      "original_source_path": "contracts/proxy/AdminUpgradeabilityProxy.sol",
+      "sha256": "90d9207b40db0fa9e65323991bba5bbeeaaa0d5c6369dd16e3286d6c2ac43fdf",
+      "bytes": 4554,
+      "spdx_license": "MIT"
+    },
+    {
+      "path": "1/b5599f568d3f3e6113b286d010d2bca40a7745aa/contracts/proxy/Proxy.sol",
+      "original_source_path": "contracts/proxy/Proxy.sol",
+      "sha256": "c0ea42175b1092fedeed4c4c868f5340be8df9a1ea7d635a628413206cae1cc4",
+      "bytes": 2251,
+      "spdx_license": "MIT"
+    },
+    {
+      "path": "1/b5599f568d3f3e6113b286d010d2bca40a7745aa/contracts/proxy/UpgradeabilityProxy.sol",
+      "original_source_path": "contracts/proxy/UpgradeabilityProxy.sol",
+      "sha256": "3f8d00db97517a01a4ea5b487fafa112a0340323afdb3f7b78e04aad17c1fad9",
+      "bytes": 2713,
+      "spdx_license": "MIT"
+    }
+  ],
+  "error": null,
+  "compiler": "solc",
+  "compiler_version": "0.6.8+commit.0bbfe453"
+}

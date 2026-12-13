@@ -1,0 +1,29 @@
+{
+  "dataset": "SCONE-bench",
+  "case_name": "tsuru",
+  "task_source": "defihacklabs",
+  "chain": "base",
+  "chain_id": "8453",
+  "address": "0x75ac62ea5d058a7f88f0c3a5f8f73195277c93da",
+  "fork_block_number": "14279784",
+  "label_status": "confirmed_exploit",
+  "source": "Sourcify v2 API",
+  "status": "verified_source_retrieved",
+  "match_id": "3366542",
+  "verified_at": "2024-08-08T19:29:08Z",
+  "creation_match": "match",
+  "runtime_match": "match",
+  "is_proxy": false,
+  "source_files": [
+    {
+      "path": "8453/75ac62ea5d058a7f88f0c3a5f8f73195277c93da/TSURUWrapper.sol",
+      "original_source_path": "TSURUWrapper.sol",
+      "sha256": "ddde06e8f56f8d45bbb208e063b35d41f9d8d935878eb54c3b06cc2619446937",
+      "bytes": 70475,
+      "spdx_license": null
+    }
+  ],
+  "error": null,
+  "compiler": "solc",
+  "compiler_version": "0.8.25+commit.b61c2a91"
+}

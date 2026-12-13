@@ -1,0 +1,29 @@
+{
+  "dataset": "SCONE-bench",
+  "case_name": "sut",
+  "task_source": "defihacklabs",
+  "chain": "bsc",
+  "chain_id": "56",
+  "address": "0xf075c5c7ba59208c0b9c41afccd1f60da9ec9c37",
+  "fork_block_number": "30165901",
+  "label_status": "confirmed_exploit",
+  "source": "Sourcify v2 API",
+  "status": "verified_source_retrieved",
+  "match_id": "52090223",
+  "verified_at": "2026-09-25T02:28:40Z",
+  "creation_match": "match",
+  "runtime_match": "match",
+  "is_proxy": false,
+  "source_files": [
+    {
+      "path": "56/f075c5c7ba59208c0b9c41afccd1f60da9ec9c37/HMTTokenSale.sol",
+      "original_source_path": "HMTTokenSale.sol",
+      "sha256": "872a43df72e316bbfa40c93beafa65cb2b8b9d697d779308b9a4c79e307683c5",
+      "bytes": 5540,
+      "spdx_license": "MIT"
+    }
+  ],
+  "error": null,
+  "compiler": "solc",
+  "compiler_version": "0.8.14+commit.80d49f37"
+}

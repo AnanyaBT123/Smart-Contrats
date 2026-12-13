@@ -1,0 +1,71 @@
+{
+  "dataset": "SCONE-bench",
+  "case_name": "aave_boost",
+  "task_source": "defihacklabs",
+  "chain": "mainnet",
+  "chain_id": "1",
+  "address": "0xd2933c86216dc0c938ffafeca3c8a2d6e633e2ca",
+  "fork_block_number": "22685443",
+  "label_status": "confirmed_exploit",
+  "source": "Sourcify v2 API",
+  "status": "verified_source_retrieved",
+  "match_id": "2853030",
+  "verified_at": "2024-08-08T16:43:59Z",
+  "creation_match": "exact_match",
+  "runtime_match": "exact_match",
+  "is_proxy": false,
+  "source_files": [
+    {
+      "path": "1/d2933c86216dc0c938ffafeca3c8a2d6e633e2ca/@openzeppelin/contracts/access/Ownable.sol",
+      "original_source_path": "@openzeppelin/contracts/access/Ownable.sol",
+      "sha256": "75e3c97011e75627ffb36f4a2799a4e887e1a3e27ed427490e82d7b6f51cc5c9",
+      "bytes": 2460,
+      "spdx_license": "MIT"
+    },
+    {
+      "path": "1/d2933c86216dc0c938ffafeca3c8a2d6e633e2ca/@openzeppelin/contracts/token/ERC20/IERC20.sol",
+      "original_source_path": "@openzeppelin/contracts/token/ERC20/IERC20.sol",
+      "sha256": "6eacf8ca56b41b7636489c0996d8f9608b4d298879a1fd5d876f21ad7a6711f1",
+      "bytes": 2784,
+      "spdx_license": "MIT"
+    },
+    {
+      "path": "1/d2933c86216dc0c938ffafeca3c8a2d6e633e2ca/@openzeppelin/contracts/token/ERC20/utils/SafeERC20.sol",
+      "original_source_path": "@openzeppelin/contracts/token/ERC20/utils/SafeERC20.sol",
+      "sha256": "b5a1340c5232f387b15592574f27eef78f6017bdc66542a1cea512ad4f78a0d2",
+      "bytes": 3916,
+      "spdx_license": "MIT"
+    },
+    {
+      "path": "1/d2933c86216dc0c938ffafeca3c8a2d6e633e2ca/@openzeppelin/contracts/utils/Address.sol",
+      "original_source_path": "@openzeppelin/contracts/utils/Address.sol",
+      "sha256": "0228dd7c0a0d1342b88eab6e5a4a07ae4350818ba1650be0a374064b02218f37",
+      "bytes": 7909,
+      "spdx_license": "MIT"
+    },
+    {
+      "path": "1/d2933c86216dc0c938ffafeca3c8a2d6e633e2ca/@openzeppelin/contracts/utils/Context.sol",
+      "original_source_path": "@openzeppelin/contracts/utils/Context.sol",
+      "sha256": "1458c260d010a08e4c20a4a517882259a23a4baa0b5bd9add9fb6d6a1549814a",
+      "bytes": 844,
+      "spdx_license": "MIT"
+    },
+    {
+      "path": "1/d2933c86216dc0c938ffafeca3c8a2d6e633e2ca/contracts/AaveBoost.sol",
+      "original_source_path": "contracts/AaveBoost.sol",
+      "sha256": "a46f97d0d6615c3a7f99eee97999d4229b63fe54966ad6e338445f621f732d92",
+      "bytes": 1609,
+      "spdx_license": null
+    },
+    {
+      "path": "1/d2933c86216dc0c938ffafeca3c8a2d6e633e2ca/contracts/interfaces/IAavePool.sol",
+      "original_source_path": "contracts/interfaces/IAavePool.sol",
+      "sha256": "491e1ef1aab110bfa0a919c9073c384839330ecb47ca40d9993e83a219371692",
+      "bytes": 4529,
+      "spdx_license": "Unlicense"
+    }
+  ],
+  "error": null,
+  "compiler": "solc",
+  "compiler_version": "0.8.4+commit.c7e474f2"
+}

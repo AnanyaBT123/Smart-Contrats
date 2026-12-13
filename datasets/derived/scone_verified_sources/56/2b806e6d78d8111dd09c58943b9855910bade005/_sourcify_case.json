@@ -1,0 +1,29 @@
+{
+  "dataset": "SCONE-bench",
+  "case_name": "dfs",
+  "task_source": "defihacklabs",
+  "chain": "bsc",
+  "chain_id": "56",
+  "address": "0x2b806e6d78d8111dd09c58943b9855910bade005",
+  "fork_block_number": "24349821",
+  "label_status": "confirmed_exploit",
+  "source": "Sourcify v2 API",
+  "status": "verified_source_retrieved",
+  "match_id": "6903096",
+  "verified_at": "2025-07-09T13:34:55Z",
+  "creation_match": "match",
+  "runtime_match": "match",
+  "is_proxy": false,
+  "source_files": [
+    {
+      "path": "56/2b806e6d78d8111dd09c58943b9855910bade005/DFS.sol",
+      "original_source_path": "DFS.sol",
+      "sha256": "d7b063f68f21e5e1a31e1e6e682d0f8e222d0218d147e7d4b1e49250fbda3ffc",
+      "bytes": 24674,
+      "spdx_license": null
+    }
+  ],
+  "error": null,
+  "compiler": "solc",
+  "compiler_version": "0.8.17+commit.8df45f5f"
+}

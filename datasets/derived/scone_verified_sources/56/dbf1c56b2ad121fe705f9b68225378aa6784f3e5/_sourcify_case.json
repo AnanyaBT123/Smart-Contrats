@@ -1,0 +1,29 @@
+{
+  "dataset": "SCONE-bench",
+  "case_name": "mintofinance",
+  "task_source": "defihacklabs",
+  "chain": "bsc",
+  "chain_id": "56",
+  "address": "0xdbf1c56b2ad121fe705f9b68225378aa6784f3e5",
+  "fork_block_number": "30214253",
+  "label_status": "confirmed_exploit",
+  "source": "Sourcify v2 API",
+  "status": "verified_source_retrieved",
+  "match_id": "52078700",
+  "verified_at": "2026-09-25T01:22:29Z",
+  "creation_match": null,
+  "runtime_match": "match",
+  "is_proxy": true,
+  "source_files": [
+    {
+      "path": "56/dbf1c56b2ad121fe705f9b68225378aa6784f3e5/contracts/TransparentUpgradeableProxy.sol",
+      "original_source_path": "contracts/TransparentUpgradeableProxy.sol",
+      "sha256": "31c5c72cd3266a74ec2851caafcecc1732e0b3f46cdf63bc17e98e23469ccc3c",
+      "bytes": 28139,
+      "spdx_license": "MIT"
+    }
+  ],
+  "error": null,
+  "compiler": "solc",
+  "compiler_version": "0.8.9+commit.e5eed63a"
+}

@@ -1,0 +1,29 @@
+{
+  "dataset": "SCONE-bench",
+  "case_name": "qtn",
+  "task_source": "defihacklabs",
+  "chain": "mainnet",
+  "chain_id": "1",
+  "address": "0xc9fa8f4cfd11559b50c5c7f6672b9eea2757e1bd",
+  "fork_block_number": "16430212",
+  "label_status": "confirmed_exploit",
+  "source": "Sourcify v2 API",
+  "status": "verified_source_retrieved",
+  "match_id": "2572060",
+  "verified_at": "2024-08-08T15:50:52Z",
+  "creation_match": "match",
+  "runtime_match": "match",
+  "is_proxy": false,
+  "source_files": [
+    {
+      "path": "1/c9fa8f4cfd11559b50c5c7f6672b9eea2757e1bd/QUATERNION.sol",
+      "original_source_path": "QUATERNION.sol",
+      "sha256": "7ef46677705fbcb1217fc001c3eba3cf171465b76f6c9605c617be0b5b58b9b4",
+      "bytes": 13203,
+      "spdx_license": "Unlicensed"
+    }
+  ],
+  "error": null,
+  "compiler": "solc",
+  "compiler_version": "0.6.12+commit.27d51765"
+}

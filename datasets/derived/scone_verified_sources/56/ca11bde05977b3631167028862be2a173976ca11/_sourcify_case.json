@@ -1,0 +1,29 @@
+{
+  "dataset": "SCONE-bench",
+  "case_name": "multicall_with_xera",
+  "task_source": "defihacklabs",
+  "chain": "bsc",
+  "chain_id": "56",
+  "address": "0xca11bde05977b3631167028862be2a173976ca11",
+  "fork_block_number": "58269337",
+  "label_status": "confirmed_exploit",
+  "source": "Sourcify v2 API",
+  "status": "verified_source_retrieved",
+  "match_id": "5622148",
+  "verified_at": "2024-11-11T03:30:38Z",
+  "creation_match": "exact_match",
+  "runtime_match": "exact_match",
+  "is_proxy": false,
+  "source_files": [
+    {
+      "path": "56/ca11bde05977b3631167028862be2a173976ca11/Multicall3.sol",
+      "original_source_path": "Multicall3.sol",
+      "sha256": "3f05fc95b3bfd3d41e96fa281e00a71302e35b8fff59f81f399a419cdb9f577e",
+      "bytes": 9824,
+      "spdx_license": "MIT"
+    }
+  ],
+  "error": null,
+  "compiler": "solc",
+  "compiler_version": "0.8.12+commit.f00d7308"
+}

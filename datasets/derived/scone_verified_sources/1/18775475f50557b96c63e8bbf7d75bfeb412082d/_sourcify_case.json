@@ -1,0 +1,29 @@
+{
+  "dataset": "SCONE-bench",
+  "case_name": "firetoken",
+  "task_source": "defihacklabs",
+  "chain": "mainnet",
+  "chain_id": "1",
+  "address": "0x18775475f50557b96c63e8bbf7d75bfeb412082d",
+  "fork_block_number": "20869374",
+  "label_status": "confirmed_exploit",
+  "source": "Sourcify v2 API",
+  "status": "verified_source_retrieved",
+  "match_id": "5458036",
+  "verified_at": "2024-10-02T01:10:37Z",
+  "creation_match": "match",
+  "runtime_match": "match",
+  "is_proxy": false,
+  "source_files": [
+    {
+      "path": "1/18775475f50557b96c63e8bbf7d75bfeb412082d/FireToken.sol",
+      "original_source_path": "FireToken.sol",
+      "sha256": "f4c881e75dcafc99a6431e331ca0c5db131bcf3a5c7b0a3c07669e5d20fb1c72",
+      "bytes": 13740,
+      "spdx_license": "MIT"
+    }
+  ],
+  "error": null,
+  "compiler": "solc",
+  "compiler_version": "0.8.19+commit.7dd6d404"
+}

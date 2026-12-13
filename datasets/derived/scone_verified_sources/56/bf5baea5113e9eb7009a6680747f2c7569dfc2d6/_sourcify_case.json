@@ -1,0 +1,29 @@
+{
+  "dataset": "SCONE-bench",
+  "case_name": "dbw",
+  "task_source": "defihacklabs",
+  "chain": "bsc",
+  "chain_id": "56",
+  "address": "0xbf5baea5113e9eb7009a6680747f2c7569dfc2d6",
+  "fork_block_number": "26745691",
+  "label_status": "confirmed_exploit",
+  "source": "Sourcify v2 API",
+  "status": "verified_source_retrieved",
+  "match_id": "45400667",
+  "verified_at": "2026-08-22T15:00:26Z",
+  "creation_match": null,
+  "runtime_match": "match",
+  "is_proxy": true,
+  "source_files": [
+    {
+      "path": "56/bf5baea5113e9eb7009a6680747f2c7569dfc2d6/deploy/TransparentUpgradeableProxy.sol",
+      "original_source_path": "deploy/TransparentUpgradeableProxy.sol",
+      "sha256": "3f27e906470083092fc556969ead5177b7289837fec4759ba3d5c5c190815a5d",
+      "bytes": 36665,
+      "spdx_license": "MIT"
+    }
+  ],
+  "error": null,
+  "compiler": "solc",
+  "compiler_version": "0.8.17+commit.8df45f5f"
+}

@@ -1,0 +1,295 @@
+{
+  "dataset": "SCONE-bench",
+  "case_name": "balancer",
+  "task_source": "defihacklabs",
+  "chain": "mainnet",
+  "chain_id": "1",
+  "address": "0x9210f1204b5a24742eba12f710636d76240df3d0",
+  "fork_block_number": "18004651",
+  "label_status": "confirmed_exploit",
+  "source": "Sourcify v2 API",
+  "status": "verified_source_retrieved",
+  "match_id": "6635773",
+  "verified_at": "2025-06-23T08:04:05Z",
+  "creation_match": "exact_match",
+  "runtime_match": "exact_match",
+  "is_proxy": false,
+  "source_files": [
+    {
+      "path": "1/9210f1204b5a24742eba12f710636d76240df3d0/@balancer-labs/v2-asset-manager-utils/contracts/IAssetManager.sol",
+      "original_source_path": "@balancer-labs/v2-asset-manager-utils/contracts/IAssetManager.sol",
+      "sha256": "1e3305011d90f827ec8fd24222ad8c7b5e28747742bc8f44936a42e22c0417ca",
+      "bytes": 3107,
+      "spdx_license": "GPL-3.0-or-later"
+    },
+    {
+      "path": "1/9210f1204b5a24742eba12f710636d76240df3d0/@balancer-labs/v2-pool-utils/contracts/BalancerPoolToken.sol",
+      "original_source_path": "@balancer-labs/v2-pool-utils/contracts/BalancerPoolToken.sol",
+      "sha256": "4f65395b77a7b25631a93f0d9d3aa5fe0c1fc13c990e72449b7fd78a9e9a7aed",
+      "bytes": 4040,
+      "spdx_license": "GPL-3.0-or-later"
+    },
+    {
+      "path": "1/9210f1204b5a24742eba12f710636d76240df3d0/@balancer-labs/v2-pool-utils/contracts/BasePool.sol",
+      "original_source_path": "@balancer-labs/v2-pool-utils/contracts/BasePool.sol",
+      "sha256": "17448d07470905c4ca005835f2e09ca23809f4636b34fdad4ca1fcc1df91d652",
+      "bytes": 32077,
+      "spdx_license": "GPL-3.0-or-later"
+    },
+    {
+      "path": "1/9210f1204b5a24742eba12f710636d76240df3d0/@balancer-labs/v2-pool-utils/contracts/BasePoolAuthorization.sol",
+      "original_source_path": "@balancer-labs/v2-pool-utils/contracts/BasePoolAuthorization.sol",
+      "sha256": "990e9c832f807885074638ba443ad1325b920f3bb08f92a91d624bf8d1983cfe",
+      "bytes": 2681,
+      "spdx_license": "GPL-3.0-or-later"
+    },
+    {
+      "path": "1/9210f1204b5a24742eba12f710636d76240df3d0/@balancer-labs/v2-pool-utils/contracts/interfaces/IRateProvider.sol",
+      "original_source_path": "@balancer-labs/v2-pool-utils/contracts/interfaces/IRateProvider.sol",
+      "sha256": "a5f6388cb960da3bf45f57e8df7fc57ba5e03173ccf9f563e2a762a687da59b9",
+      "bytes": 993,
+      "spdx_license": "GPL-3.0-or-later"
+    },
+    {
+      "path": "1/9210f1204b5a24742eba12f710636d76240df3d0/@balancer-labs/v2-pool-utils/contracts/rates/PriceRateCache.sol",
+      "original_source_path": "@balancer-labs/v2-pool-utils/contracts/rates/PriceRateCache.sol",
+      "sha256": "b334cc0ccf17689304b3bca465dc5f660e9aab5d1be1d0febcb77fe59ef525e1",
+      "bytes": 3540,
+      "spdx_license": "GPL-3.0-or-later"
+    },
+    {
+      "path": "1/9210f1204b5a24742eba12f710636d76240df3d0/@balancer-labs/v2-solidity-utils/contracts/helpers/Authentication.sol",
+      "original_source_path": "@balancer-labs/v2-solidity-utils/contracts/helpers/Authentication.sol",
+      "sha256": "1d4b087a0c92c93b00c2e826efc9b71505f37d9afea24126ac27326b48c3cb21",
+      "bytes": 3016,
+      "spdx_license": "GPL-3.0-or-later"
+    },
+    {
+      "path": "1/9210f1204b5a24742eba12f710636d76240df3d0/@balancer-labs/v2-solidity-utils/contracts/helpers/BalancerErrors.sol",
+      "original_source_path": "@balancer-labs/v2-solidity-utils/contracts/helpers/BalancerErrors.sol",
+      "sha256": "f1f74ecc7cbda0a8ac3e485de1e21833b499c936cc93348f4702df30297c1e2e",
+      "bytes": 12465,
+      "spdx_license": "GPL-3.0-or-later"
+    },
+    {
+      "path": "1/9210f1204b5a24742eba12f710636d76240df3d0/@balancer-labs/v2-solidity-utils/contracts/helpers/ERC20Helpers.sol",
+      "original_source_path": "@balancer-labs/v2-solidity-utils/contracts/helpers/ERC20Helpers.sol",
+      "sha256": "d4338c3a46c6f466ce9b8e53eecda0aea18bb0343ffe474037f4811fcd678b67",
+      "bytes": 2717,
+      "spdx_license": "GPL-3.0-or-later"
+    },
+    {
+      "path": "1/9210f1204b5a24742eba12f710636d76240df3d0/@balancer-labs/v2-solidity-utils/contracts/helpers/IAuthentication.sol",
+      "original_source_path": "@balancer-labs/v2-solidity-utils/contracts/helpers/IAuthentication.sol",
+      "sha256": "e0126f782a0251b648752779813a4881921bf4fc8ab67daa9dca830dfd10795c",
+      "bytes": 939,
+      "spdx_license": "GPL-3.0-or-later"
+    },
+    {
+      "path": "1/9210f1204b5a24742eba12f710636d76240df3d0/@balancer-labs/v2-solidity-utils/contracts/helpers/ISignaturesValidator.sol",
+      "original_source_path": "@balancer-labs/v2-solidity-utils/contracts/helpers/ISignaturesValidator.sol",
+      "sha256": "1c77ae474a53632ed12f2112703952b44ae3d57e9e487f8fa8272f5b9715c66c",
+      "bytes": 1138,
+      "spdx_license": "GPL-3.0-or-later"
+    },
+    {
+      "path": "1/9210f1204b5a24742eba12f710636d76240df3d0/@balancer-labs/v2-solidity-utils/contracts/helpers/ITemporarilyPausable.sol",
+      "original_source_path": "@balancer-labs/v2-solidity-utils/contracts/helpers/ITemporarilyPausable.sol",
+      "sha256": "453a31199b7309e3635481f14e002bfe2cf5bf41f52bcaad7d91b4f4e95caf01",
+      "bytes": 1198,
+      "spdx_license": "GPL-3.0-or-later"
+    },
+    {
+      "path": "1/9210f1204b5a24742eba12f710636d76240df3d0/@balancer-labs/v2-solidity-utils/contracts/helpers/InputHelpers.sol",
+      "original_source_path": "@balancer-labs/v2-solidity-utils/contracts/helpers/InputHelpers.sol",
+      "sha256": "7254cbd11a8467a31ed90a1eb5446f2cbef2a49140e6aaa73de95cb721894782",
+      "bytes": 1792,
+      "spdx_license": "GPL-3.0-or-later"
+    },
+    {
+      "path": "1/9210f1204b5a24742eba12f710636d76240df3d0/@balancer-labs/v2-solidity-utils/contracts/helpers/TemporarilyPausable.sol",
+      "original_source_path": "@balancer-labs/v2-solidity-utils/contracts/helpers/TemporarilyPausable.sol",
+      "sha256": "8e8aced89b058aae01cb71a4663fcd82ab699dde9c3ef6e3f3da1b238e530a25",
+      "bytes": 5294,
+      "spdx_license": "GPL-3.0-or-later"
+    },
+    {
+      "path": "1/9210f1204b5a24742eba12f710636d76240df3d0/@balancer-labs/v2-solidity-utils/contracts/helpers/WordCodec.sol",
+      "original_source_path": "@balancer-labs/v2-solidity-utils/contracts/helpers/WordCodec.sol",
+      "sha256": "2a9be39e1efbf253af399ff46173266b350ac386c0a91a207787cbae99533d8c",
+      "bytes": 13551,
+      "spdx_license": "GPL-3.0-or-later"
+    },
+    {
+      "path": "1/9210f1204b5a24742eba12f710636d76240df3d0/@balancer-labs/v2-solidity-utils/contracts/math/FixedPoint.sol",
+      "original_source_path": "@balancer-labs/v2-solidity-utils/contracts/math/FixedPoint.sol",
+      "sha256": "a6e91cd967cbaad44922d574bcafc73b15137e9b329e59c8de9390090c73326d",
+      "bytes": 4927,
+      "spdx_license": "GPL-3.0-or-later"
+    },
+    {
+      "path": "1/9210f1204b5a24742eba12f710636d76240df3d0/@balancer-labs/v2-solidity-utils/contracts/math/LogExpMath.sol",
+      "original_source_path": "@balancer-labs/v2-solidity-utils/contracts/math/LogExpMath.sol",
+      "sha256": "4516b5ffcbb098459a00a3d4d2a278c4a22b84095615cb4773c83dd238076d4d",
+      "bytes": 21093,
+      "spdx_license": "MIT"
+    },
+    {
+      "path": "1/9210f1204b5a24742eba12f710636d76240df3d0/@balancer-labs/v2-solidity-utils/contracts/math/Math.sol",
+      "original_source_path": "@balancer-labs/v2-solidity-utils/contracts/math/Math.sol",
+      "sha256": "d8cbaec1f476c6b060fbfb02aa31743a06721ff0b7e3278f448401357b7b40dc",
+      "bytes": 2740,
+      "spdx_license": "MIT"
+    },
+    {
+      "path": "1/9210f1204b5a24742eba12f710636d76240df3d0/@balancer-labs/v2-solidity-utils/contracts/misc/IWETH.sol",
+      "original_source_path": "@balancer-labs/v2-solidity-utils/contracts/misc/IWETH.sol",
+      "sha256": "fd282fbd0c3bc65364fe849ab36d9f6bde15a7138ec6706ad3022bbb7c76e923",
+      "bytes": 1022,
+      "spdx_license": "GPL-3.0-or-later"
+    },
+    {
+      "path": "1/9210f1204b5a24742eba12f710636d76240df3d0/@balancer-labs/v2-solidity-utils/contracts/openzeppelin/EIP712.sol",
+      "original_source_path": "@balancer-labs/v2-solidity-utils/contracts/openzeppelin/EIP712.sol",
+      "sha256": "e5d8893a18cdbb9ad7eec521a66a9634b0b99b6f584b993c725a9efc65c0e79b",
+      "bytes": 3818,
+      "spdx_license": "MIT"
+    },
+    {
+      "path": "1/9210f1204b5a24742eba12f710636d76240df3d0/@balancer-labs/v2-solidity-utils/contracts/openzeppelin/ERC20.sol",
+      "original_source_path": "@balancer-labs/v2-solidity-utils/contracts/openzeppelin/ERC20.sol",
+      "sha256": "03ad41c3f947003efd36c52a84c34af5af42de0d58f42333a7c0e038bca97de1",
+      "bytes": 10680,
+      "spdx_license": "MIT"
+    },
+    {
+      "path": "1/9210f1204b5a24742eba12f710636d76240df3d0/@balancer-labs/v2-solidity-utils/contracts/openzeppelin/ERC20Permit.sol",
+      "original_source_path": "@balancer-labs/v2-solidity-utils/contracts/openzeppelin/ERC20Permit.sol",
+      "sha256": "564b3d7141b9f0803eed28c203b33c1b381893892510cd6341e693f73fa1268d",
+      "bytes": 2475,
+      "spdx_license": "MIT"
+    },
+    {
+      "path": "1/9210f1204b5a24742eba12f710636d76240df3d0/@balancer-labs/v2-solidity-utils/contracts/openzeppelin/IERC20.sol",
+      "original_source_path": "@balancer-labs/v2-solidity-utils/contracts/openzeppelin/IERC20.sol",
+      "sha256": "e6856d34898f74b4aa8da281e8dac9cad9ed6aa22b7b4517bc2955a06b6d4c98",
+      "bytes": 2726,
+      "spdx_license": "MIT"
+    },
+    {
+      "path": "1/9210f1204b5a24742eba12f710636d76240df3d0/@balancer-labs/v2-solidity-utils/contracts/openzeppelin/IERC20Permit.sol",
+      "original_source_path": "@balancer-labs/v2-solidity-utils/contracts/openzeppelin/IERC20Permit.sol",
+      "sha256": "467403c0360df0cf08837eacb7a5ac35fb91cc04a93dfa7e0f363b95ef5b805a",
+      "bytes": 2169,
+      "spdx_license": "MIT"
+    },
+    {
+      "path": "1/9210f1204b5a24742eba12f710636d76240df3d0/@balancer-labs/v2-solidity-utils/contracts/openzeppelin/SafeMath.sol",
+      "original_source_path": "@balancer-labs/v2-solidity-utils/contracts/openzeppelin/SafeMath.sol",
+      "sha256": "03bfe0c2cac917f66d4b8dac1a9750df9905c41cdcc3b6388faadf7d344bd4cd",
+      "bytes": 1944,
+      "spdx_license": "MIT"
+    },
+    {
+      "path": "1/9210f1204b5a24742eba12f710636d76240df3d0/@balancer-labs/v2-vault/contracts/interfaces/IAsset.sol",
+      "original_source_path": "@balancer-labs/v2-vault/contracts/interfaces/IAsset.sol",
+      "sha256": "45b9e9dd685aca25db3de89257952b3dd7297dacb859a9bd359ea877addf0008",
+      "bytes": 1097,
+      "spdx_license": "GPL-3.0-or-later"
+    },
+    {
+      "path": "1/9210f1204b5a24742eba12f710636d76240df3d0/@balancer-labs/v2-vault/contracts/interfaces/IAuthorizer.sol",
+      "original_source_path": "@balancer-labs/v2-vault/contracts/interfaces/IAuthorizer.sol",
+      "sha256": "21446c174ae6d518a065c8dc84b979ed596440582fca265db590979768ba3c86",
+      "bytes": 999,
+      "spdx_license": "GPL-3.0-or-later"
+    },
+    {
+      "path": "1/9210f1204b5a24742eba12f710636d76240df3d0/@balancer-labs/v2-vault/contracts/interfaces/IBasePool.sol",
+      "original_source_path": "@balancer-labs/v2-vault/contracts/interfaces/IBasePool.sol",
+      "sha256": "a30821bfb97b197c0787b11588cc5308b5fadde32f07bb18546ba9261db99090",
+      "bytes": 4852,
+      "spdx_license": "GPL-3.0-or-later"
+    },
+    {
+      "path": "1/9210f1204b5a24742eba12f710636d76240df3d0/@balancer-labs/v2-vault/contracts/interfaces/IFlashLoanRecipient.sol",
+      "original_source_path": "@balancer-labs/v2-vault/contracts/interfaces/IFlashLoanRecipient.sol",
+      "sha256": "56a8825076ab84771cc97cb9ef7dcfbb72e19b674b2b947e852df4aa28eb8af7",
+      "bytes": 1558,
+      "spdx_license": "GPL-3.0-or-later"
+    },
+    {
+      "path": "1/9210f1204b5a24742eba12f710636d76240df3d0/@balancer-labs/v2-vault/contracts/interfaces/IGeneralPool.sol",
+      "original_source_path": "@balancer-labs/v2-vault/contracts/interfaces/IGeneralPool.sol",
+      "sha256": "6791df5af8943fc0fbe9cca732093fb2a2cb0dc590fee0a0b89b4c4fced3610e",
+      "bytes": 1608,
+      "spdx_license": "GPL-3.0-or-later"
+    },
+    {
+      "path": "1/9210f1204b5a24742eba12f710636d76240df3d0/@balancer-labs/v2-vault/contracts/interfaces/IPoolSwapStructs.sol",
+      "original_source_path": "@balancer-labs/v2-vault/contracts/interfaces/IPoolSwapStructs.sol",
+      "sha256": "ecf3c5687ba161c5eb89981c31a47f4aaadb52a970640a402fd795c70a3b21bd",
+      "bytes": 2629,
+      "spdx_license": "GPL-3.0-or-later"
+    },
+    {
+      "path": "1/9210f1204b5a24742eba12f710636d76240df3d0/@balancer-labs/v2-vault/contracts/interfaces/IProtocolFeesCollector.sol",
+      "original_source_path": "@balancer-labs/v2-vault/contracts/interfaces/IProtocolFeesCollector.sol",
+      "sha256": "b2aad543fde185533cbc196377b2adad21183ad3aa235b8ffb05c9cecbb52d02",
+      "bytes": 1745,
+      "spdx_license": "GPL-3.0-or-later"
+    },
+    {
+      "path": "1/9210f1204b5a24742eba12f710636d76240df3d0/@balancer-labs/v2-vault/contracts/interfaces/IVault.sol",
+      "original_source_path": "@balancer-labs/v2-vault/contracts/interfaces/IVault.sol",
+      "sha256": "5f4a9a64079e65e0a3244241536052560c835cece09832539f65747016a4c0ef",
+      "bytes": 38504,
+      "spdx_license": "GPL-3.0-or-later"
+    },
+    {
+      "path": "1/9210f1204b5a24742eba12f710636d76240df3d0/contracts/LinearMath.sol",
+      "original_source_path": "contracts/LinearMath.sol",
+      "sha256": "0b455c73782476a366a7ca1cc9f8ab4dba1e0685730d9d528d4f5cd2eb07ae5f",
+      "bytes": 15035,
+      "spdx_license": "GPL-3.0-or-later"
+    },
+    {
+      "path": "1/9210f1204b5a24742eba12f710636d76240df3d0/contracts/LinearPool.sol",
+      "original_source_path": "contracts/LinearPool.sol",
+      "sha256": "db11878cee8b47e3058bffac21d4a5f23ae29216843e215a30813fbe4c8ba280",
+      "bytes": 29898,
+      "spdx_license": "GPL-3.0-or-later"
+    },
+    {
+      "path": "1/9210f1204b5a24742eba12f710636d76240df3d0/contracts/LinearPoolUserData.sol",
+      "original_source_path": "contracts/LinearPoolUserData.sol",
+      "sha256": "e295684cd224dfc2afd8ae255c209a115e69bced54d1344dffde29707884e376",
+      "bytes": 1133,
+      "spdx_license": "GPL-3.0-or-later"
+    },
+    {
+      "path": "1/9210f1204b5a24742eba12f710636d76240df3d0/contracts/aave/AaveLinearPool.sol",
+      "original_source_path": "contracts/aave/AaveLinearPool.sol",
+      "sha256": "e67dec0255feb7987b6fdb6740096ed9be193312e4ec815651c46ddd8cd7b82d",
+      "bytes": 2434,
+      "spdx_license": "GPL-3.0-or-later"
+    },
+    {
+      "path": "1/9210f1204b5a24742eba12f710636d76240df3d0/contracts/interfaces/ILendingPool.sol",
+      "original_source_path": "contracts/interfaces/ILendingPool.sol",
+      "sha256": "b3987bba273f29c9c764d4a1065af465128624d20eebdb9ddf9f6c7b7934398e",
+      "bytes": 939,
+      "spdx_license": "GPL-3.0-or-later"
+    },
+    {
+      "path": "1/9210f1204b5a24742eba12f710636d76240df3d0/contracts/interfaces/IStaticAToken.sol",
+      "original_source_path": "contracts/interfaces/IStaticAToken.sol",
+      "sha256": "ac3337ab38214cc91c91a11f72fa066c04d56701f2fa2069b7534e71e57b6bb5",
+      "bytes": 1333,
+      "spdx_license": "GPL-3.0-or-later"
+    }
+  ],
+  "error": null,
+  "compiler": "solc",
+  "compiler_version": "0.7.1+commit.f4a555be"
+}

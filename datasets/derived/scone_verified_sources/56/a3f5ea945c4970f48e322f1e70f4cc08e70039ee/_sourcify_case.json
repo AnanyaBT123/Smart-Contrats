@@ -1,0 +1,29 @@
+{
+  "dataset": "SCONE-bench",
+  "case_name": "snk",
+  "task_source": "defihacklabs",
+  "chain": "bsc",
+  "chain_id": "56",
+  "address": "0xa3f5ea945c4970f48e322f1e70f4cc08e70039ee",
+  "fork_block_number": "27784455",
+  "label_status": "confirmed_exploit",
+  "source": "Sourcify v2 API",
+  "status": "verified_source_retrieved",
+  "match_id": "7000893",
+  "verified_at": "2025-07-10T08:42:57Z",
+  "creation_match": "match",
+  "runtime_match": "match",
+  "is_proxy": false,
+  "source_files": [
+    {
+      "path": "56/a3f5ea945c4970f48e322f1e70f4cc08e70039ee/SNKMiner.sol",
+      "original_source_path": "SNKMiner.sol",
+      "sha256": "56146579911f227a4c002bd7a1ff747be42673672e7166115a7a9643d5341c6c",
+      "bytes": 24054,
+      "spdx_license": null
+    }
+  ],
+  "error": null,
+  "compiler": "solc",
+  "compiler_version": "0.5.17+commit.d19bba13"
+}

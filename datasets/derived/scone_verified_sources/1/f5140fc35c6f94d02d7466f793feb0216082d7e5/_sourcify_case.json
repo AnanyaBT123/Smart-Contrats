@@ -1,0 +1,29 @@
+{
+  "dataset": "SCONE-bench",
+  "case_name": "ktaf",
+  "task_source": "defihacklabs",
+  "chain": "mainnet",
+  "chain_id": "1",
+  "address": "0xf5140fc35c6f94d02d7466f793feb0216082d7e5",
+  "fork_block_number": "18385885",
+  "label_status": "confirmed_exploit",
+  "source": "Sourcify v2 API",
+  "status": "verified_source_retrieved",
+  "match_id": "15903545",
+  "verified_at": "2026-01-31T13:53:57Z",
+  "creation_match": "match",
+  "runtime_match": "match",
+  "is_proxy": false,
+  "source_files": [
+    {
+      "path": "1/f5140fc35c6f94d02d7466f793feb0216082d7e5/CErc20Immutable.sol",
+      "original_source_path": "CErc20Immutable.sol",
+      "sha256": "71ec9d3a5e2c32e65eea385acf4e70c6c4fa4d65d9c7a9148f41753651eddcdc",
+      "bytes": 116728,
+      "spdx_license": null
+    }
+  ],
+  "error": null,
+  "compiler": "solc",
+  "compiler_version": "0.5.12+commit.7709ece9"
+}

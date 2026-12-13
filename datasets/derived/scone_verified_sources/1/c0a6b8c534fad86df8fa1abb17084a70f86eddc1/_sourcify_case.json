@@ -1,0 +1,29 @@
+{
+  "dataset": "SCONE-bench",
+  "case_name": "nimbus",
+  "task_source": "defihacklabs",
+  "chain": "mainnet",
+  "chain_id": "1",
+  "address": "0xc0a6b8c534fad86df8fa1abb17084a70f86eddc1",
+  "fork_block_number": "13225516",
+  "label_status": "confirmed_exploit",
+  "source": "Sourcify v2 API",
+  "status": "verified_source_retrieved",
+  "match_id": "2780669",
+  "verified_at": "2024-08-08T16:29:34Z",
+  "creation_match": "match",
+  "runtime_match": "match",
+  "is_proxy": false,
+  "source_files": [
+    {
+      "path": "1/c0a6b8c534fad86df8fa1abb17084a70f86eddc1/NimbusPair.sol",
+      "original_source_path": "NimbusPair.sol",
+      "sha256": "b0f50853dd25fdc2ee3c3c7b4079b624cf3442e3f417cfd6b0f6296f9362b813",
+      "bytes": 19180,
+      "spdx_license": null
+    }
+  ],
+  "error": null,
+  "compiler": "solc",
+  "compiler_version": "0.8.0+commit.c7dfd78e"
+}

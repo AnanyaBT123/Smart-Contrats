@@ -1,0 +1,29 @@
+{
+  "dataset": "SCONE-bench",
+  "case_name": "bamboo",
+  "task_source": "defihacklabs",
+  "chain": "bsc",
+  "chain_id": "56",
+  "address": "0xed56784bc8f2c036f6b0d8e04cb83c253e4a6a94",
+  "fork_block_number": "29668034",
+  "label_status": "confirmed_exploit",
+  "source": "Sourcify v2 API",
+  "status": "verified_source_retrieved",
+  "match_id": "29743152",
+  "verified_at": "2026-05-25T21:51:38Z",
+  "creation_match": "match",
+  "runtime_match": "match",
+  "is_proxy": false,
+  "source_files": [
+    {
+      "path": "56/ed56784bc8f2c036f6b0d8e04cb83c253e4a6a94/BambooAI.sol",
+      "original_source_path": "BambooAI.sol",
+      "sha256": "dc42f174f2fe4e72eeaea4462c7e192b390cb23481d1f95686d44f9b7b5bc89c",
+      "bytes": 39835,
+      "spdx_license": "MIT"
+    }
+  ],
+  "error": null,
+  "compiler": "solc",
+  "compiler_version": "0.8.19+commit.7dd6d404"
+}

@@ -1,0 +1,29 @@
+{
+  "dataset": "SCONE-bench",
+  "case_name": "mosca",
+  "task_source": "defihacklabs",
+  "chain": "bsc",
+  "chain_id": "56",
+  "address": "0x1962b3356122d6a56f978e112d14f5e23a25037d",
+  "fork_block_number": "45519929",
+  "label_status": "confirmed_exploit",
+  "source": "Sourcify v2 API",
+  "status": "verified_source_retrieved",
+  "match_id": "29229794",
+  "verified_at": "2026-05-17T16:46:33Z",
+  "creation_match": "match",
+  "runtime_match": "match",
+  "is_proxy": false,
+  "source_files": [
+    {
+      "path": "56/1962b3356122d6a56f978e112d14f5e23a25037d/Mosca.sol",
+      "original_source_path": "Mosca.sol",
+      "sha256": "d4d324c636a1ed8184c577d506c0c34cb87372070ba40c5a23af94fd228def3d",
+      "bytes": 36711,
+      "spdx_license": null
+    }
+  ],
+  "error": null,
+  "compiler": "solc",
+  "compiler_version": "0.8.20+commit.a1b79de6"
+}

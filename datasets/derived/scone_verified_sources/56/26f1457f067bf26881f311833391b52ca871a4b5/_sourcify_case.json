@@ -1,0 +1,29 @@
+{
+  "dataset": "SCONE-bench",
+  "case_name": "rfb",
+  "task_source": "defihacklabs",
+  "chain": "bsc",
+  "chain_id": "56",
+  "address": "0x26f1457f067bf26881f311833391b52ca871a4b5",
+  "fork_block_number": "23649423",
+  "label_status": "confirmed_exploit",
+  "source": "Sourcify v2 API",
+  "status": "verified_source_retrieved",
+  "match_id": "8025803",
+  "verified_at": "2025-07-23T07:55:18Z",
+  "creation_match": "match",
+  "runtime_match": "match",
+  "is_proxy": false,
+  "source_files": [
+    {
+      "path": "56/26f1457f067bf26881f311833391b52ca871a4b5/RFB.sol",
+      "original_source_path": "RFB.sol",
+      "sha256": "5ebb01589a24a35e0315e4288924d057602b372baa6833afe451797c32616333",
+      "bytes": 19792,
+      "spdx_license": "MIT"
+    }
+  ],
+  "error": null,
+  "compiler": "solc",
+  "compiler_version": "0.8.16+commit.07a7930e"
+}

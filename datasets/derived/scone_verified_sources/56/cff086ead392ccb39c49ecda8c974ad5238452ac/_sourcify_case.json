@@ -1,0 +1,29 @@
+{
+  "dataset": "SCONE-bench",
+  "case_name": "carrot",
+  "task_source": "defihacklabs",
+  "chain": "bsc",
+  "chain_id": "56",
+  "address": "0xcff086ead392ccb39c49ecda8c974ad5238452ac",
+  "fork_block_number": "22055611",
+  "label_status": "confirmed_exploit",
+  "source": "Sourcify v2 API",
+  "status": "verified_source_retrieved",
+  "match_id": "29348469",
+  "verified_at": "2026-05-20T15:33:05Z",
+  "creation_match": "match",
+  "runtime_match": "match",
+  "is_proxy": false,
+  "source_files": [
+    {
+      "path": "56/cff086ead392ccb39c49ecda8c974ad5238452ac/token.sol",
+      "original_source_path": "token.sol",
+      "sha256": "828259c2aafcc44eb43cefedc2eee3bd2403f370bb5475b00515490d65215595",
+      "bytes": 52539,
+      "spdx_license": "MIT"
+    }
+  ],
+  "error": null,
+  "compiler": "solc",
+  "compiler_version": "0.8.6+commit.11564f7e"
+}

@@ -1,0 +1,29 @@
+{
+  "dataset": "SCONE-bench",
+  "case_name": "pledge",
+  "task_source": "defihacklabs",
+  "chain": "bsc",
+  "chain_id": "56",
+  "address": "0x061944c0f3c2d7dabafb50813efb05c4e0c952e1",
+  "fork_block_number": "44555337",
+  "label_status": "confirmed_exploit",
+  "source": "Sourcify v2 API",
+  "status": "verified_source_retrieved",
+  "match_id": "29954813",
+  "verified_at": "2026-05-26T15:39:19Z",
+  "creation_match": "match",
+  "runtime_match": "match",
+  "is_proxy": false,
+  "source_files": [
+    {
+      "path": "56/061944c0f3c2d7dabafb50813efb05c4e0c952e1/Pledge.sol",
+      "original_source_path": "Pledge.sol",
+      "sha256": "995a9f6af4966f538405d65382a23afd9a9604d23fea3942721da21ee7e7785a",
+      "bytes": 53640,
+      "spdx_license": "MIT"
+    }
+  ],
+  "error": null,
+  "compiler": "solc",
+  "compiler_version": "0.8.26+commit.8a97fa7a"
+}

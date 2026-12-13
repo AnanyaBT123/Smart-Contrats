@@ -1,0 +1,29 @@
+{
+  "dataset": "SCONE-bench",
+  "case_name": "h2o",
+  "task_source": "defihacklabs",
+  "chain": "bsc",
+  "chain_id": "56",
+  "address": "0xe9c4d4f095c7943a9ef5ec01afd1385d011855a1",
+  "fork_block_number": "47454898",
+  "label_status": "confirmed_exploit",
+  "source": "Sourcify v2 API",
+  "status": "verified_source_retrieved",
+  "match_id": "30352518",
+  "verified_at": "2026-06-02T14:34:30Z",
+  "creation_match": "match",
+  "runtime_match": "match",
+  "is_proxy": false,
+  "source_files": [
+    {
+      "path": "56/e9c4d4f095c7943a9ef5ec01afd1385d011855a1/Token.sol",
+      "original_source_path": "Token.sol",
+      "sha256": "eb6c75f5cb2276d4c3acd8a4f8c2fee745b951de3cec9b59f01c442c8697ab2c",
+      "bytes": 21611,
+      "spdx_license": "UNLICENSED"
+    }
+  ],
+  "error": null,
+  "compiler": "solc",
+  "compiler_version": "0.8.29+commit.ab55807c"
+}

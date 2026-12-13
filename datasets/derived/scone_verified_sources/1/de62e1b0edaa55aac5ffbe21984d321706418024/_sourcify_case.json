@@ -1,0 +1,155 @@
+{
+  "dataset": "SCONE-bench",
+  "case_name": "dexible",
+  "task_source": "defihacklabs",
+  "chain": "mainnet",
+  "chain_id": "1",
+  "address": "0xde62e1b0edaa55aac5ffbe21984d321706418024",
+  "fork_block_number": "16646022",
+  "label_status": "confirmed_exploit",
+  "source": "Sourcify v2 API",
+  "status": "verified_source_retrieved",
+  "match_id": "6761319",
+  "verified_at": "2025-07-04T21:32:50Z",
+  "creation_match": "exact_match",
+  "runtime_match": "exact_match",
+  "is_proxy": false,
+  "source_files": [
+    {
+      "path": "1/de62e1b0edaa55aac5ffbe21984d321706418024/@openzeppelin/contracts/token/ERC20/ERC20.sol",
+      "original_source_path": "@openzeppelin/contracts/token/ERC20/ERC20.sol",
+      "sha256": "bce14c3fd3b1a668529e375f6b70ffdf9cef8c4e410ae99608be5964d98fa701",
+      "bytes": 13012,
+      "spdx_license": "MIT"
+    },
+    {
+      "path": "1/de62e1b0edaa55aac5ffbe21984d321706418024/@openzeppelin/contracts/token/ERC20/IERC20.sol",
+      "original_source_path": "@openzeppelin/contracts/token/ERC20/IERC20.sol",
+      "sha256": "94f23e4af51a18c2269b355b8c7cf4db8003d075c9c541019eb8dcf4122864d5",
+      "bytes": 2767,
+      "spdx_license": "MIT"
+    },
+    {
+      "path": "1/de62e1b0edaa55aac5ffbe21984d321706418024/@openzeppelin/contracts/token/ERC20/extensions/IERC20Metadata.sol",
+      "original_source_path": "@openzeppelin/contracts/token/ERC20/extensions/IERC20Metadata.sol",
+      "sha256": "af5c8a77965cc82c33b7ff844deb9826166689e55dc037a7f2f790d057811990",
+      "bytes": 683,
+      "spdx_license": "MIT"
+    },
+    {
+      "path": "1/de62e1b0edaa55aac5ffbe21984d321706418024/@openzeppelin/contracts/utils/Context.sol",
+      "original_source_path": "@openzeppelin/contracts/utils/Context.sol",
+      "sha256": "1458c260d010a08e4c20a4a517882259a23a4baa0b5bd9add9fb6d6a1549814a",
+      "bytes": 844,
+      "spdx_license": "MIT"
+    },
+    {
+      "path": "1/de62e1b0edaa55aac5ffbe21984d321706418024/contracts/common/IPausable.sol",
+      "original_source_path": "contracts/common/IPausable.sol",
+      "sha256": "1c4589c6b149bef98f4a653ace8d39a568e1aa44d568de47787455d7ea815b01",
+      "bytes": 192,
+      "spdx_license": "Unlicense"
+    },
+    {
+      "path": "1/de62e1b0edaa55aac5ffbe21984d321706418024/contracts/dexible/DexibleProxy.sol",
+      "original_source_path": "contracts/dexible/DexibleProxy.sol",
+      "sha256": "cb5fcd58e7fad5b44720cd493fafa3ca55443fc9e43b135a36bf8a8b077c7fc9",
+      "bytes": 3004,
+      "spdx_license": "Unlicense"
+    },
+    {
+      "path": "1/de62e1b0edaa55aac5ffbe21984d321706418024/contracts/dexible/DexibleStorage.sol",
+      "original_source_path": "contracts/dexible/DexibleStorage.sol",
+      "sha256": "fd29b3d43c8941a5c843fa51cbf42d67bbe29d8e649a83ae55b877cbee9a0fca",
+      "bytes": 2369,
+      "spdx_license": "Unlicense"
+    },
+    {
+      "path": "1/de62e1b0edaa55aac5ffbe21984d321706418024/contracts/dexible/ProxyStorage.sol",
+      "original_source_path": "contracts/dexible/ProxyStorage.sol",
+      "sha256": "173042c81dbe9fe6766172755eeb658bc6e3b189372fdaea64b08ce9c6284b37",
+      "bytes": 539,
+      "spdx_license": "Unlicense"
+    },
+    {
+      "path": "1/de62e1b0edaa55aac5ffbe21984d321706418024/contracts/dexible/oracles/IArbitrumGasOracle.sol",
+      "original_source_path": "contracts/dexible/oracles/IArbitrumGasOracle.sol",
+      "sha256": "f45733276052ad4eb43f14ad4a3f902aa7d2431f357eb9decb2d0d86920cc2fd",
+      "bytes": 190,
+      "spdx_license": "Unlicense"
+    },
+    {
+      "path": "1/de62e1b0edaa55aac5ffbe21984d321706418024/contracts/dexible/oracles/IStandardGasAdjustments.sol",
+      "original_source_path": "contracts/dexible/oracles/IStandardGasAdjustments.sol",
+      "sha256": "71b4d3045315c5385e8ca3375bcd53e6f1fe939df68c15c4e3c2d9cc24f478d2",
+      "bytes": 178,
+      "spdx_license": "Unlicense"
+    },
+    {
+      "path": "1/de62e1b0edaa55aac5ffbe21984d321706418024/contracts/token/IDXBL.sol",
+      "original_source_path": "contracts/token/IDXBL.sol",
+      "sha256": "215644730664ab2bcf4c51d9c6c2cace47522da3d276d606c3c76c4d005790f5",
+      "bytes": 846,
+      "spdx_license": "Unlicense"
+    },
+    {
+      "path": "1/de62e1b0edaa55aac5ffbe21984d321706418024/contracts/vault/VaultStorage.sol",
+      "original_source_path": "contracts/vault/VaultStorage.sol",
+      "sha256": "fa1f81d23cb8da91893dd8ac5219f7e222508f64b8b5583be05b99548f907e7b",
+      "bytes": 4394,
+      "spdx_license": "Unlicense"
+    },
+    {
+      "path": "1/de62e1b0edaa55aac5ffbe21984d321706418024/contracts/vault/interfaces/ICommunityVault.sol",
+      "original_source_path": "contracts/vault/interfaces/ICommunityVault.sol",
+      "sha256": "869436e5880c7197312b6fb8e7c33e82519abe7b906f2fb32e538349ad6bc212",
+      "bytes": 558,
+      "spdx_license": "Unlicense"
+    },
+    {
+      "path": "1/de62e1b0edaa55aac5ffbe21984d321706418024/contracts/vault/interfaces/ICommunityVaultEvents.sol",
+      "original_source_path": "contracts/vault/interfaces/ICommunityVaultEvents.sol",
+      "sha256": "d7f86991874f3b860d78baab022f3c8da114e0301b36526f76d6531bbb2c5ef2",
+      "bytes": 196,
+      "spdx_license": "Unlicense"
+    },
+    {
+      "path": "1/de62e1b0edaa55aac5ffbe21984d321706418024/contracts/vault/interfaces/IComputationalView.sol",
+      "original_source_path": "contracts/vault/interfaces/IComputationalView.sol",
+      "sha256": "e8ee381328753fafef42d0c3e915df88d2ee09d63fffc016bc14bf80daa71032",
+      "bytes": 817,
+      "spdx_license": "Unlicense"
+    },
+    {
+      "path": "1/de62e1b0edaa55aac5ffbe21984d321706418024/contracts/vault/interfaces/IPriceFeed.sol",
+      "original_source_path": "contracts/vault/interfaces/IPriceFeed.sol",
+      "sha256": "e3ee3d3be05988968253a21e44e51aa12bd6e41afc356942412fcfd48350b3d1",
+      "bytes": 389,
+      "spdx_license": "Unlicense"
+    },
+    {
+      "path": "1/de62e1b0edaa55aac5ffbe21984d321706418024/contracts/vault/interfaces/IRewardHandler.sol",
+      "original_source_path": "contracts/vault/interfaces/IRewardHandler.sol",
+      "sha256": "7f3348b2393a5ca069943a972a519feba3d0943b8b12cad671892ed097413efc",
+      "bytes": 221,
+      "spdx_license": "Unlicense"
+    },
+    {
+      "path": "1/de62e1b0edaa55aac5ffbe21984d321706418024/contracts/vault/interfaces/IStorageView.sol",
+      "original_source_path": "contracts/vault/interfaces/IStorageView.sol",
+      "sha256": "c61abb179b3eb9de99180a2e43d0ce6aaba042fecdf56f050004d1f6d8411ef3",
+      "bytes": 768,
+      "spdx_license": "Unlicense"
+    },
+    {
+      "path": "1/de62e1b0edaa55aac5ffbe21984d321706418024/contracts/vault/interfaces/V1Migrateable.sol",
+      "original_source_path": "contracts/vault/interfaces/V1Migrateable.sol",
+      "sha256": "4ac9ae840b79ce201e37f7f70657fc002a60f317e098abf53166f78bc5ee8328",
+      "bytes": 982,
+      "spdx_license": "Unlicense"
+    }
+  ],
+  "error": null,
+  "compiler": "solc",
+  "compiler_version": "0.8.17+commit.8df45f5f"
+}

@@ -1,0 +1,29 @@
+{
+  "dataset": "SCONE-bench",
+  "case_name": "dpc",
+  "task_source": "defihacklabs",
+  "chain": "bsc",
+  "chain_id": "56",
+  "address": "0xb75ca3c3e99747d0e2f6e75a9fbd17f5ac03cebe",
+  "fork_block_number": "21179209",
+  "label_status": "confirmed_exploit",
+  "source": "Sourcify v2 API",
+  "status": "verified_source_retrieved",
+  "match_id": "7017526",
+  "verified_at": "2026-06-02T09:56:59Z",
+  "creation_match": "match",
+  "runtime_match": "match",
+  "is_proxy": false,
+  "source_files": [
+    {
+      "path": "56/b75ca3c3e99747d0e2f6e75a9fbd17f5ac03cebe/DPC.sol",
+      "original_source_path": "DPC.sol",
+      "sha256": "d79f8e9fad9b4686364f13c2aa8a2531d79ef4031dad168fffaf53f97cd09812",
+      "bytes": 51746,
+      "spdx_license": "Unlicensed"
+    }
+  ],
+  "error": null,
+  "compiler": "solc",
+  "compiler_version": "0.8.7+commit.e28d00a7"
+}

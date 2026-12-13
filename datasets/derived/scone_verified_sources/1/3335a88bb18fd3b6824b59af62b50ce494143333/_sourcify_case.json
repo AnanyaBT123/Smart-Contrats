@@ -1,0 +1,162 @@
+{
+  "dataset": "SCONE-bench",
+  "case_name": "rubic",
+  "task_source": "defihacklabs",
+  "chain": "mainnet",
+  "chain_id": "1",
+  "address": "0x3335a88bb18fd3b6824b59af62b50ce494143333",
+  "fork_block_number": "16260580",
+  "label_status": "confirmed_exploit",
+  "source": "Sourcify v2 API",
+  "status": "verified_source_retrieved",
+  "match_id": "6515612",
+  "verified_at": "2025-06-21T18:09:10Z",
+  "creation_match": "match",
+  "runtime_match": "match",
+  "is_proxy": false,
+  "source_files": [
+    {
+      "path": "1/3335a88bb18fd3b6824b59af62b50ce494143333/@openzeppelin/contracts-upgradeable/access/AccessControlUpgradeable.sol",
+      "original_source_path": "@openzeppelin/contracts-upgradeable/access/AccessControlUpgradeable.sol",
+      "sha256": "86752f503f326b20940831c24fd682d21767235c88dfd5960a43a17c148c93ed",
+      "bytes": 8736,
+      "spdx_license": "MIT"
+    },
+    {
+      "path": "1/3335a88bb18fd3b6824b59af62b50ce494143333/@openzeppelin/contracts-upgradeable/access/IAccessControlUpgradeable.sol",
+      "original_source_path": "@openzeppelin/contracts-upgradeable/access/IAccessControlUpgradeable.sol",
+      "sha256": "6d3fbd4566bc123db1ee6ba2a1b79544b572df9b9cc9be360ddb3244dd07c86b",
+      "bytes": 2931,
+      "spdx_license": "MIT"
+    },
+    {
+      "path": "1/3335a88bb18fd3b6824b59af62b50ce494143333/@openzeppelin/contracts-upgradeable/proxy/utils/Initializable.sol",
+      "original_source_path": "@openzeppelin/contracts-upgradeable/proxy/utils/Initializable.sol",
+      "sha256": "cd823c76cbf5f5b6ef1bda565d58be66c843c37707cd93eb8fb5425deebd6756",
+      "bytes": 5670,
+      "spdx_license": "MIT"
+    },
+    {
+      "path": "1/3335a88bb18fd3b6824b59af62b50ce494143333/@openzeppelin/contracts-upgradeable/security/PausableUpgradeable.sol",
+      "original_source_path": "@openzeppelin/contracts-upgradeable/security/PausableUpgradeable.sol",
+      "sha256": "c05b019a0b3bee8f3fac2da7c929f7d665b97d6d046aa35126615fff11205119",
+      "bytes": 3087,
+      "spdx_license": "MIT"
+    },
+    {
+      "path": "1/3335a88bb18fd3b6824b59af62b50ce494143333/@openzeppelin/contracts-upgradeable/security/ReentrancyGuardUpgradeable.sol",
+      "original_source_path": "@openzeppelin/contracts-upgradeable/security/ReentrancyGuardUpgradeable.sol",
+      "sha256": "b6adbe9bc075b15cfb4b90f1ae020da4c78e3feada056a4c75b875350285c915",
+      "bytes": 3195,
+      "spdx_license": "MIT"
+    },
+    {
+      "path": "1/3335a88bb18fd3b6824b59af62b50ce494143333/@openzeppelin/contracts-upgradeable/token/ERC20/IERC20Upgradeable.sol",
+      "original_source_path": "@openzeppelin/contracts-upgradeable/token/ERC20/IERC20Upgradeable.sol",
+      "sha256": "4e09a7479aa3e7c313f8fc141c4c8fc04e0abfeb8754615ef7d78ec94c298b07",
+      "bytes": 2778,
+      "spdx_license": "MIT"
+    },
+    {
+      "path": "1/3335a88bb18fd3b6824b59af62b50ce494143333/@openzeppelin/contracts-upgradeable/token/ERC20/extensions/draft-IERC20PermitUpgradeable.sol",
+      "original_source_path": "@openzeppelin/contracts-upgradeable/token/ERC20/extensions/draft-IERC20PermitUpgradeable.sol",
+      "sha256": "b97515a88e75c313eacf0a27c9439ef371d86d4c2730d3b13076640942f813df",
+      "bytes": 2263,
+      "spdx_license": "MIT"
+    },
+    {
+      "path": "1/3335a88bb18fd3b6824b59af62b50ce494143333/@openzeppelin/contracts-upgradeable/token/ERC20/utils/SafeERC20Upgradeable.sol",
+      "original_source_path": "@openzeppelin/contracts-upgradeable/token/ERC20/utils/SafeERC20Upgradeable.sol",
+      "sha256": "b7410d275fc7d26e36b0851541d6ff290593ba72d64b5c906978124b123915c1",
+      "bytes": 4588,
+      "spdx_license": "MIT"
+    },
+    {
+      "path": "1/3335a88bb18fd3b6824b59af62b50ce494143333/@openzeppelin/contracts-upgradeable/utils/AddressUpgradeable.sol",
+      "original_source_path": "@openzeppelin/contracts-upgradeable/utils/AddressUpgradeable.sol",
+      "sha256": "35fb271561f3dc72e91b3a42c6e40c2bb2e788cd8ca58014ac43f6198b8d32ca",
+      "bytes": 7367,
+      "spdx_license": "MIT"
+    },
+    {
+      "path": "1/3335a88bb18fd3b6824b59af62b50ce494143333/@openzeppelin/contracts-upgradeable/utils/ContextUpgradeable.sol",
+      "original_source_path": "@openzeppelin/contracts-upgradeable/utils/ContextUpgradeable.sol",
+      "sha256": "5fb301961e45cb482fe4e05646d2f529aa449fe0e90c6671475d6a32356fa2d4",
+      "bytes": 1345,
+      "spdx_license": "MIT"
+    },
+    {
+      "path": "1/3335a88bb18fd3b6824b59af62b50ce494143333/@openzeppelin/contracts-upgradeable/utils/StringsUpgradeable.sol",
+      "original_source_path": "@openzeppelin/contracts-upgradeable/utils/StringsUpgradeable.sol",
+      "sha256": "e7b950eee23563e23989a3b51a1456614a1838084eef1fad04eb2be0bc280f48",
+      "bytes": 2408,
+      "spdx_license": "MIT"
+    },
+    {
+      "path": "1/3335a88bb18fd3b6824b59af62b50ce494143333/@openzeppelin/contracts-upgradeable/utils/introspection/ERC165Upgradeable.sol",
+      "original_source_path": "@openzeppelin/contracts-upgradeable/utils/introspection/ERC165Upgradeable.sol",
+      "sha256": "fd84e5284eccc479268f0ef36b830019d4f7999ceb7959430d8d8d9e602dd4ef",
+      "bytes": 1520,
+      "spdx_license": "MIT"
+    },
+    {
+      "path": "1/3335a88bb18fd3b6824b59af62b50ce494143333/@openzeppelin/contracts-upgradeable/utils/introspection/IERC165Upgradeable.sol",
+      "original_source_path": "@openzeppelin/contracts-upgradeable/utils/introspection/IERC165Upgradeable.sol",
+      "sha256": "a39bc026ad6214e9ecd526bd4a1ddf9862d80bd4a9d0d031d9bafa4c3c147c0b",
+      "bytes": 864,
+      "spdx_license": "MIT"
+    },
+    {
+      "path": "1/3335a88bb18fd3b6824b59af62b50ce494143333/@openzeppelin/contracts-upgradeable/utils/structs/EnumerableSetUpgradeable.sol",
+      "original_source_path": "@openzeppelin/contracts-upgradeable/utils/structs/EnumerableSetUpgradeable.sol",
+      "sha256": "014846dc6c387e8fd6d31df636c28898eed601dc668725edbb1a0606c58d4b7e",
+      "bytes": 12694,
+      "spdx_license": "MIT"
+    },
+    {
+      "path": "1/3335a88bb18fd3b6824b59af62b50ce494143333/contracts/RubicProxy.sol",
+      "original_source_path": "contracts/RubicProxy.sol",
+      "sha256": "8e402573ea770407cf9d41d659236d899618c0176b85728c4162fd64e2071e7f",
+      "bytes": 4970,
+      "spdx_license": "MIT"
+    },
+    {
+      "path": "1/3335a88bb18fd3b6824b59af62b50ce494143333/rubic-bridge-base/contracts/BridgeBase.sol",
+      "original_source_path": "rubic-bridge-base/contracts/BridgeBase.sol",
+      "sha256": "3a28b43b3fb868b156f3698e85d40d2ae0b0ae7b0995abec3f602b6310ae2ddb",
+      "bytes": 15029,
+      "spdx_license": "MIT"
+    },
+    {
+      "path": "1/3335a88bb18fd3b6824b59af62b50ce494143333/rubic-bridge-base/contracts/architecture/OnlySourceFunctionality.sol",
+      "original_source_path": "rubic-bridge-base/contracts/architecture/OnlySourceFunctionality.sol",
+      "sha256": "c2bae214a19917d443e7cd9eab3ab8e0a20b8cf4082ae9985d390e7d5831eb4b",
+      "bytes": 738,
+      "spdx_license": "MIT"
+    },
+    {
+      "path": "1/3335a88bb18fd3b6824b59af62b50ce494143333/rubic-bridge-base/contracts/errors/Errors.sol",
+      "original_source_path": "rubic-bridge-base/contracts/errors/Errors.sol",
+      "sha256": "12047280063f992e3876ea14c4062749c30cce07022cb45921ff3be6043e1124",
+      "bytes": 404,
+      "spdx_license": "MIT"
+    },
+    {
+      "path": "1/3335a88bb18fd3b6824b59af62b50ce494143333/rubic-bridge-base/contracts/libraries/FullMath.sol",
+      "original_source_path": "rubic-bridge-base/contracts/libraries/FullMath.sol",
+      "sha256": "75b696569f3cdd7c6c4ff2a41fdbecd65578810cace5f5484dba736bb09a1c9e",
+      "bytes": 4872,
+      "spdx_license": "MIT"
+    },
+    {
+      "path": "1/3335a88bb18fd3b6824b59af62b50ce494143333/rubic-bridge-base/contracts/libraries/SmartApprove.sol",
+      "original_source_path": "rubic-bridge-base/contracts/libraries/SmartApprove.sol",
+      "sha256": "46de9a535d94b801879f489ead216424de4358b5471dc85c156ba4ad129069b5",
+      "bytes": 1112,
+      "spdx_license": "MIT"
+    }
+  ],
+  "error": null,
+  "compiler": "solc",
+  "compiler_version": "0.8.16+commit.07a7930e"
+}

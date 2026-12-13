@@ -1,0 +1,204 @@
+{
+  "dataset": "SCONE-bench",
+  "case_name": "silo_finance",
+  "task_source": "defihacklabs",
+  "chain": "mainnet",
+  "chain_id": "1",
+  "address": "0xcb3b879ab11f825885d5add8bf3672596d35197c",
+  "fork_block_number": "17139470",
+  "label_status": "confirmed_exploit",
+  "source": "Sourcify v2 API",
+  "status": "verified_source_retrieved",
+  "match_id": "2110750",
+  "verified_at": "2024-08-08T14:36:27Z",
+  "creation_match": "exact_match",
+  "runtime_match": "exact_match",
+  "is_proxy": false,
+  "source_files": [
+    {
+      "path": "1/cb3b879ab11f825885d5add8bf3672596d35197c/@openzeppelin/contracts/security/ReentrancyGuard.sol",
+      "original_source_path": "@openzeppelin/contracts/security/ReentrancyGuard.sol",
+      "sha256": "aa73590d5265031c5bb64b5c0e7f84c44cf5f8539e6d8606b763adac784e8b2e",
+      "bytes": 2660,
+      "spdx_license": "MIT"
+    },
+    {
+      "path": "1/cb3b879ab11f825885d5add8bf3672596d35197c/@openzeppelin/contracts/token/ERC20/ERC20.sol",
+      "original_source_path": "@openzeppelin/contracts/token/ERC20/ERC20.sol",
+      "sha256": "bea6ecb4a800d648b1f77708cbb12a7e86a5547965a0a4e041925dbff07d13e9",
+      "bytes": 11805,
+      "spdx_license": "MIT"
+    },
+    {
+      "path": "1/cb3b879ab11f825885d5add8bf3672596d35197c/@openzeppelin/contracts/token/ERC20/IERC20.sol",
+      "original_source_path": "@openzeppelin/contracts/token/ERC20/IERC20.sol",
+      "sha256": "6eacf8ca56b41b7636489c0996d8f9608b4d298879a1fd5d876f21ad7a6711f1",
+      "bytes": 2784,
+      "spdx_license": "MIT"
+    },
+    {
+      "path": "1/cb3b879ab11f825885d5add8bf3672596d35197c/@openzeppelin/contracts/token/ERC20/extensions/IERC20Metadata.sol",
+      "original_source_path": "@openzeppelin/contracts/token/ERC20/extensions/IERC20Metadata.sol",
+      "sha256": "af5c8a77965cc82c33b7ff844deb9826166689e55dc037a7f2f790d057811990",
+      "bytes": 683,
+      "spdx_license": "MIT"
+    },
+    {
+      "path": "1/cb3b879ab11f825885d5add8bf3672596d35197c/@openzeppelin/contracts/token/ERC20/utils/SafeERC20.sol",
+      "original_source_path": "@openzeppelin/contracts/token/ERC20/utils/SafeERC20.sol",
+      "sha256": "b5a1340c5232f387b15592574f27eef78f6017bdc66542a1cea512ad4f78a0d2",
+      "bytes": 3916,
+      "spdx_license": "MIT"
+    },
+    {
+      "path": "1/cb3b879ab11f825885d5add8bf3672596d35197c/@openzeppelin/contracts/utils/Address.sol",
+      "original_source_path": "@openzeppelin/contracts/utils/Address.sol",
+      "sha256": "0228dd7c0a0d1342b88eab6e5a4a07ae4350818ba1650be0a374064b02218f37",
+      "bytes": 7909,
+      "spdx_license": "MIT"
+    },
+    {
+      "path": "1/cb3b879ab11f825885d5add8bf3672596d35197c/@openzeppelin/contracts/utils/Context.sol",
+      "original_source_path": "@openzeppelin/contracts/utils/Context.sol",
+      "sha256": "1458c260d010a08e4c20a4a517882259a23a4baa0b5bd9add9fb6d6a1549814a",
+      "bytes": 844,
+      "spdx_license": "MIT"
+    },
+    {
+      "path": "1/cb3b879ab11f825885d5add8bf3672596d35197c/contracts/BaseSilo.sol",
+      "original_source_path": "contracts/BaseSilo.sol",
+      "sha256": "044881e9369e30c3a3f40f7d487895443aff146a0c96924c019480fe95087ec2",
+      "bytes": 32681,
+      "spdx_license": "BUSL-1.1"
+    },
+    {
+      "path": "1/cb3b879ab11f825885d5add8bf3672596d35197c/contracts/Silo.sol",
+      "original_source_path": "contracts/Silo.sol",
+      "sha256": "97976d8ebae4c523876fffb810ecc34431420a9f22a46fa773f51154f3c1d5e5",
+      "bytes": 5075,
+      "spdx_license": "BUSL-1.1"
+    },
+    {
+      "path": "1/cb3b879ab11f825885d5add8bf3672596d35197c/contracts/interfaces/IBaseSilo.sol",
+      "original_source_path": "contracts/interfaces/IBaseSilo.sol",
+      "sha256": "f59f033980d17854061ade8958c3c56a890284cfa1734733381c1b9b988c0f5c",
+      "bytes": 8339,
+      "spdx_license": "BUSL-1.1"
+    },
+    {
+      "path": "1/cb3b879ab11f825885d5add8bf3672596d35197c/contracts/interfaces/IFlashLiquidationReceiver.sol",
+      "original_source_path": "contracts/interfaces/IFlashLiquidationReceiver.sol",
+      "sha256": "63be5d2b1498976fce0019f821ee35aed1d8557426d1b6d28534f49b6f4433e9",
+      "bytes": 1473,
+      "spdx_license": "MIT"
+    },
+    {
+      "path": "1/cb3b879ab11f825885d5add8bf3672596d35197c/contracts/interfaces/IGuardedLaunch.sol",
+      "original_source_path": "contracts/interfaces/IGuardedLaunch.sol",
+      "sha256": "d0477558f73c80ad66d78b62f50518eab1135805c3a3823329412e818a6e8554",
+      "bytes": 4457,
+      "spdx_license": "BUSL-1.1"
+    },
+    {
+      "path": "1/cb3b879ab11f825885d5add8bf3672596d35197c/contracts/interfaces/IInterestRateModel.sol",
+      "original_source_path": "contracts/interfaces/IInterestRateModel.sol",
+      "sha256": "2c424e80055f60d68f0ad0cd05d70a7c080a6891d2dee194190ae70a81182e8b",
+      "bytes": 6759,
+      "spdx_license": "BUSL-1.1"
+    },
+    {
+      "path": "1/cb3b879ab11f825885d5add8bf3672596d35197c/contracts/interfaces/INotificationReceiver.sol",
+      "original_source_path": "contracts/interfaces/INotificationReceiver.sol",
+      "sha256": "876bef46ebbc8def7cf2822911961b1e62a12f5c6950cfb2cc406cc6721a5aa0",
+      "bytes": 616,
+      "spdx_license": "BUSL-1.1"
+    },
+    {
+      "path": "1/cb3b879ab11f825885d5add8bf3672596d35197c/contracts/interfaces/IPriceProvider.sol",
+      "original_source_path": "contracts/interfaces/IPriceProvider.sol",
+      "sha256": "a66685f3344cae4fe3e115300c483e3847b3cab4085bd42327eb90e6cb02711c",
+      "bytes": 1647,
+      "spdx_license": "BUSL-1.1"
+    },
+    {
+      "path": "1/cb3b879ab11f825885d5add8bf3672596d35197c/contracts/interfaces/IPriceProvidersRepository.sol",
+      "original_source_path": "contracts/interfaces/IPriceProvidersRepository.sol",
+      "sha256": "b52adbe46d0c4f6ed403ee262db321ab28444146b66495d3e2a1bb2ee5c697e3",
+      "bytes": 3399,
+      "spdx_license": "BUSL-1.1"
+    },
+    {
+      "path": "1/cb3b879ab11f825885d5add8bf3672596d35197c/contracts/interfaces/IShareToken.sol",
+      "original_source_path": "contracts/interfaces/IShareToken.sol",
+      "sha256": "3229ca779cfe395c93134f56446d9b84f51f281384c22ef6e0735cb7c71438c9",
+      "bytes": 1022,
+      "spdx_license": "BUSL-1.1"
+    },
+    {
+      "path": "1/cb3b879ab11f825885d5add8bf3672596d35197c/contracts/interfaces/ISilo.sol",
+      "original_source_path": "contracts/interfaces/ISilo.sol",
+      "sha256": "bc6a7d01969e2334656c9ef9addbb0a4dbf9dc2c30d8494af03b81975ae0f2a9",
+      "bytes": 6496,
+      "spdx_license": "BUSL-1.1"
+    },
+    {
+      "path": "1/cb3b879ab11f825885d5add8bf3672596d35197c/contracts/interfaces/ISiloFactory.sol",
+      "original_source_path": "contracts/interfaces/ISiloFactory.sol",
+      "sha256": "e3034799e021b2d6de5b4bc10415fa586288838b617d7c6ecd27510f5e7acfef",
+      "bytes": 1084,
+      "spdx_license": "BUSL-1.1"
+    },
+    {
+      "path": "1/cb3b879ab11f825885d5add8bf3672596d35197c/contracts/interfaces/ISiloRepository.sol",
+      "original_source_path": "contracts/interfaces/ISiloRepository.sol",
+      "sha256": "3b9eedc4ef4fcda908e34669afa15e56687c8afee059041acca1aee664ef9652",
+      "bytes": 17131,
+      "spdx_license": "BUSL-1.1"
+    },
+    {
+      "path": "1/cb3b879ab11f825885d5add8bf3672596d35197c/contracts/interfaces/ITokensFactory.sol",
+      "original_source_path": "contracts/interfaces/ITokensFactory.sol",
+      "sha256": "adad8ea45d453af517b8e557f1b411caac16cd0de30b997f354f18fc415ad030",
+      "bytes": 1632,
+      "spdx_license": "BUSL-1.1"
+    },
+    {
+      "path": "1/cb3b879ab11f825885d5add8bf3672596d35197c/contracts/lib/EasyMath.sol",
+      "original_source_path": "contracts/lib/EasyMath.sol",
+      "sha256": "f789785bc5bba67942422952a95e66fc9f981d6db2a3cd37db588ec4ed717f67",
+      "bytes": 2905,
+      "spdx_license": "BUSL-1.1"
+    },
+    {
+      "path": "1/cb3b879ab11f825885d5add8bf3672596d35197c/contracts/lib/Ping.sol",
+      "original_source_path": "contracts/lib/Ping.sol",
+      "sha256": "252c6994d769f0bd2cf73b6c185ebe9370817fe9fba76896bbca5eae854bb8c4",
+      "bytes": 292,
+      "spdx_license": "BUSL-1.1"
+    },
+    {
+      "path": "1/cb3b879ab11f825885d5add8bf3672596d35197c/contracts/lib/Solvency.sol",
+      "original_source_path": "contracts/lib/Solvency.sol",
+      "sha256": "2ecf2593993182738c8685a1ad7ae19195fab6606475409fc7f1768ad308ae3f",
+      "bytes": 17678,
+      "spdx_license": "BUSL-1.1"
+    },
+    {
+      "path": "1/cb3b879ab11f825885d5add8bf3672596d35197c/contracts/lib/TokenHelper.sol",
+      "original_source_path": "contracts/lib/TokenHelper.sol",
+      "sha256": "9115310fa0fa63e54db706d417cbd3291d16bc59da350fe0b8cfe36b18984032",
+      "bytes": 2621,
+      "spdx_license": "BUSL-1.1"
+    },
+    {
+      "path": "1/cb3b879ab11f825885d5add8bf3672596d35197c/contracts/utils/LiquidationReentrancyGuard.sol",
+      "original_source_path": "contracts/utils/LiquidationReentrancyGuard.sol",
+      "sha256": "58ae2dfee3336ecefca70e621f6c1aa114bd68b70cb97698ff435e02a4c0107f",
+      "bytes": 761,
+      "spdx_license": "BUSL-1.1"
+    }
+  ],
+  "error": null,
+  "compiler": "solc",
+  "compiler_version": "0.8.13+commit.abaa5c0e"
+}

@@ -1,0 +1,99 @@
+{
+  "dataset": "SCONE-bench",
+  "case_name": "mrp",
+  "task_source": "defihacklabs",
+  "chain": "bsc",
+  "chain_id": "56",
+  "address": "0x35f5cef517317694df8c50c894080caa8c92af7d",
+  "fork_block_number": "40122169",
+  "label_status": "confirmed_exploit",
+  "source": "Sourcify v2 API",
+  "status": "verified_source_retrieved",
+  "match_id": "30868943",
+  "verified_at": "2026-06-04T13:35:28Z",
+  "creation_match": "exact_match",
+  "runtime_match": "exact_match",
+  "is_proxy": false,
+  "source_files": [
+    {
+      "path": "56/35f5cef517317694df8c50c894080caa8c92af7d/@openzeppelin/contracts/access/Ownable.sol",
+      "original_source_path": "@openzeppelin/contracts/access/Ownable.sol",
+      "sha256": "38578bd71c0a909840e67202db527cc6b4e6b437e0f39f0c909da32c1e30cb81",
+      "bytes": 3102,
+      "spdx_license": "MIT"
+    },
+    {
+      "path": "56/35f5cef517317694df8c50c894080caa8c92af7d/@openzeppelin/contracts/interfaces/draft-IERC6093.sol",
+      "original_source_path": "@openzeppelin/contracts/interfaces/draft-IERC6093.sol",
+      "sha256": "4aea87243e6de38804bf8737bf86f750443d3b5e63dd0fd0b7ad92f77cdbd3e3",
+      "bytes": 6532,
+      "spdx_license": "MIT"
+    },
+    {
+      "path": "56/35f5cef517317694df8c50c894080caa8c92af7d/@openzeppelin/contracts/token/ERC20/ERC20.sol",
+      "original_source_path": "@openzeppelin/contracts/token/ERC20/ERC20.sol",
+      "sha256": "2d874da1c1478ed22a2d30dcf1a6ec0d09a13f897ca680d55fb49fbcc0e0c5b1",
+      "bytes": 11143,
+      "spdx_license": "MIT"
+    },
+    {
+      "path": "56/35f5cef517317694df8c50c894080caa8c92af7d/@openzeppelin/contracts/token/ERC20/IERC20.sol",
+      "original_source_path": "@openzeppelin/contracts/token/ERC20/IERC20.sol",
+      "sha256": "6f2faae462e286e24e091d7718575179644dc60e79936ef0c92e2d1ab3ca3cee",
+      "bytes": 2779,
+      "spdx_license": "MIT"
+    },
+    {
+      "path": "56/35f5cef517317694df8c50c894080caa8c92af7d/@openzeppelin/contracts/token/ERC20/extensions/IERC20Metadata.sol",
+      "original_source_path": "@openzeppelin/contracts/token/ERC20/extensions/IERC20Metadata.sol",
+      "sha256": "1d079c20a192a135308e99fa5515c27acfbb071e6cdb0913b13634e630865939",
+      "bytes": 683,
+      "spdx_license": "MIT"
+    },
+    {
+      "path": "56/35f5cef517317694df8c50c894080caa8c92af7d/@openzeppelin/contracts/utils/Context.sol",
+      "original_source_path": "@openzeppelin/contracts/utils/Context.sol",
+      "sha256": "847fda5460fee70f56f4200f59b82ae622bb03c79c77e67af010e31b7e2cc5b6",
+      "bytes": 963,
+      "spdx_license": "MIT"
+    },
+    {
+      "path": "56/35f5cef517317694df8c50c894080caa8c92af7d/contracts/WMRP.sol",
+      "original_source_path": "contracts/WMRP.sol",
+      "sha256": "5ba632dc1d40807d93c1878ea3dc852bfb64bc060c8e112d93442200a1952834",
+      "bytes": 13631,
+      "spdx_license": "UNLICENSED"
+    },
+    {
+      "path": "56/35f5cef517317694df8c50c894080caa8c92af7d/contracts/interface/IERC20Receiver.sol",
+      "original_source_path": "contracts/interface/IERC20Receiver.sol",
+      "sha256": "bd8d3ec40190dcc377a7aaeea0c256dd83c84f17b7e4a78a53f058bcc6f73619",
+      "bytes": 176,
+      "spdx_license": "UNLICENSED"
+    },
+    {
+      "path": "56/35f5cef517317694df8c50c894080caa8c92af7d/contracts/interface/IERC314.sol",
+      "original_source_path": "contracts/interface/IERC314.sol",
+      "sha256": "b88e34287b22f27d4f90b8ca6e85b93990344f31c0bc450f36d6d99c3c7d79c5",
+      "bytes": 644,
+      "spdx_license": "MIT"
+    },
+    {
+      "path": "56/35f5cef517317694df8c50c894080caa8c92af7d/contracts/interface/ITrigger.sol",
+      "original_source_path": "contracts/interface/ITrigger.sol",
+      "sha256": "087448125c7b34d11ad7214af60cdb8b16ce30498b6289bdc812b2ec15b791cf",
+      "bytes": 162,
+      "spdx_license": "UNLICENSED"
+    },
+    {
+      "path": "56/35f5cef517317694df8c50c894080caa8c92af7d/contracts/library/Helper.sol",
+      "original_source_path": "contracts/library/Helper.sol",
+      "sha256": "2581dd0289421853a39cbe57191e9a7d57f4d067bce84100945bebc3bcea5d56",
+      "bytes": 1622,
+      "spdx_license": "UNLICENSED"
+    }
+  ],
+  "error": null,
+  "compiler": "solc",
+  "compiler_version": "0.8.24+commit.e11b9ed9"
+}

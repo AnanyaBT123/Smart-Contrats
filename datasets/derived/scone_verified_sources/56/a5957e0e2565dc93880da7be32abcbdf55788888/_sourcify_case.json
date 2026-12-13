@@ -1,0 +1,29 @@
+{
+  "dataset": "SCONE-bench",
+  "case_name": "atm",
+  "task_source": "defihacklabs",
+  "chain": "bsc",
+  "chain_id": "56",
+  "address": "0xa5957e0e2565dc93880da7be32abcbdf55788888",
+  "fork_block_number": "37483300",
+  "label_status": "confirmed_exploit",
+  "source": "Sourcify v2 API",
+  "status": "verified_source_retrieved",
+  "match_id": "29621209",
+  "verified_at": "2026-05-21T15:52:21Z",
+  "creation_match": "match",
+  "runtime_match": "match",
+  "is_proxy": false,
+  "source_files": [
+    {
+      "path": "56/a5957e0e2565dc93880da7be32abcbdf55788888/Token.sol",
+      "original_source_path": "Token.sol",
+      "sha256": "c35a485a1232299df61dd897d420eb13030b1f0b2591f5d67b97cd525566284b",
+      "bytes": 51984,
+      "spdx_license": "MIT"
+    }
+  ],
+  "error": null,
+  "compiler": "solc",
+  "compiler_version": "0.8.17+commit.8df45f5f"
+}

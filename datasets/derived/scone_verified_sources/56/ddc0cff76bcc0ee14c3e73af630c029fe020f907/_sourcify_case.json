@@ -1,0 +1,29 @@
+{
+  "dataset": "SCONE-bench",
+  "case_name": "aes",
+  "task_source": "defihacklabs",
+  "chain": "bsc",
+  "chain_id": "56",
+  "address": "0xddc0cff76bcc0ee14c3e73af630c029fe020f907",
+  "fork_block_number": "23695904",
+  "label_status": "confirmed_exploit",
+  "source": "Sourcify v2 API",
+  "status": "verified_source_retrieved",
+  "match_id": "29544930",
+  "verified_at": "2026-05-21T09:27:18Z",
+  "creation_match": "match",
+  "runtime_match": "match",
+  "is_proxy": false,
+  "source_files": [
+    {
+      "path": "56/ddc0cff76bcc0ee14c3e73af630c029fe020f907/AEST.sol",
+      "original_source_path": "AEST.sol",
+      "sha256": "a0e52d860c748f0e56aa79df633f6fe8e8165aebd33fe99ed0292938ee45cf27",
+      "bytes": 42115,
+      "spdx_license": "MIT"
+    }
+  ],
+  "error": null,
+  "compiler": "solc",
+  "compiler_version": "0.8.4+commit.c7e474f2"
+}

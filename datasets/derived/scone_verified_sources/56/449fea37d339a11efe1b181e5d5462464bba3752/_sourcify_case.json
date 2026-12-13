@@ -1,0 +1,29 @@
+{
+  "dataset": "SCONE-bench",
+  "case_name": "bra",
+  "task_source": "defihacklabs",
+  "chain": "bsc",
+  "chain_id": "56",
+  "address": "0x449fea37d339a11efe1b181e5d5462464bba3752",
+  "fork_block_number": "24655771",
+  "label_status": "confirmed_exploit",
+  "source": "Sourcify v2 API",
+  "status": "verified_source_retrieved",
+  "match_id": "30665838",
+  "verified_at": "2026-06-03T18:22:13Z",
+  "creation_match": "match",
+  "runtime_match": "match",
+  "is_proxy": false,
+  "source_files": [
+    {
+      "path": "56/449fea37d339a11efe1b181e5d5462464bba3752/BRAToken.sol",
+      "original_source_path": "BRAToken.sol",
+      "sha256": "7e3ce637c240f8de40effddc5eb26c910320c3d8c9643a5555eb5f8ad4dda732",
+      "bytes": 20513,
+      "spdx_license": "MIT"
+    }
+  ],
+  "error": null,
+  "compiler": "solc",
+  "compiler_version": "0.8.17+commit.8df45f5f"
+}

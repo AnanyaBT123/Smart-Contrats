@@ -1,0 +1,316 @@
+{
+  "dataset": "SCONE-bench",
+  "case_name": "mahalend",
+  "task_source": "defihacklabs",
+  "chain": "mainnet",
+  "chain_id": "1",
+  "address": "0xfd11aba71c06061f446ade4eec057179f19c23c4",
+  "fork_block_number": "18544604",
+  "label_status": "confirmed_exploit",
+  "source": "Sourcify v2 API",
+  "status": "verified_source_retrieved",
+  "match_id": "6802915",
+  "verified_at": "2025-07-05T02:42:15Z",
+  "creation_match": "match",
+  "runtime_match": "match",
+  "is_proxy": false,
+  "source_files": [
+    {
+      "path": "1/fd11aba71c06061f446ade4eec057179f19c23c4/@mahalend/core-v3/contracts/dependencies/gnosis/contracts/GPv2SafeERC20.sol",
+      "original_source_path": "@mahalend/core-v3/contracts/dependencies/gnosis/contracts/GPv2SafeERC20.sol",
+      "sha256": "306d2fa79f383dfbffc9e875a2b8b8999b3d6fffde21c6c665f2d6e3f5fe31de",
+      "bytes": 4761,
+      "spdx_license": "LGPL-3.0-or-later"
+    },
+    {
+      "path": "1/fd11aba71c06061f446ade4eec057179f19c23c4/@mahalend/core-v3/contracts/dependencies/openzeppelin/contracts/Address.sol",
+      "original_source_path": "@mahalend/core-v3/contracts/dependencies/openzeppelin/contracts/Address.sol",
+      "sha256": "1f51942e089845c816946ca24ff2a5e8bbd7c750a594ca11eabeab8dc154b3f0",
+      "bytes": 2529,
+      "spdx_license": "agpl-3.0"
+    },
+    {
+      "path": "1/fd11aba71c06061f446ade4eec057179f19c23c4/@mahalend/core-v3/contracts/dependencies/openzeppelin/contracts/IERC20.sol",
+      "original_source_path": "@mahalend/core-v3/contracts/dependencies/openzeppelin/contracts/IERC20.sol",
+      "sha256": "78c0acd602e4a646ef72982d9b110cec2a85df2795f595eda30641ed399546fb",
+      "bytes": 2594,
+      "spdx_license": "agpl-3.0"
+    },
+    {
+      "path": "1/fd11aba71c06061f446ade4eec057179f19c23c4/@mahalend/core-v3/contracts/dependencies/openzeppelin/contracts/SafeCast.sol",
+      "original_source_path": "@mahalend/core-v3/contracts/dependencies/openzeppelin/contracts/SafeCast.sol",
+      "sha256": "c432dd78f44898343009ca8374a94c3f3f0500f3a0ea9be15955eaefcfd7ffbe",
+      "bytes": 7437,
+      "spdx_license": "MIT"
+    },
+    {
+      "path": "1/fd11aba71c06061f446ade4eec057179f19c23c4/@mahalend/core-v3/contracts/flashloan/interfaces/IFlashLoanReceiver.sol",
+      "original_source_path": "@mahalend/core-v3/contracts/flashloan/interfaces/IFlashLoanReceiver.sol",
+      "sha256": "0d6047b9a7191b99d97eb92131425f0fb2955e99e1740a1d7e455b4b7e030933",
+      "bytes": 1433,
+      "spdx_license": "AGPL-3.0"
+    },
+    {
+      "path": "1/fd11aba71c06061f446ade4eec057179f19c23c4/@mahalend/core-v3/contracts/flashloan/interfaces/IFlashLoanSimpleReceiver.sol",
+      "original_source_path": "@mahalend/core-v3/contracts/flashloan/interfaces/IFlashLoanSimpleReceiver.sol",
+      "sha256": "a146d12874965139585bb2d12390994ab223438ce41ebadcaeaf5fc9a1ce4d80",
+      "bytes": 1399,
+      "spdx_license": "AGPL-3.0"
+    },
+    {
+      "path": "1/fd11aba71c06061f446ade4eec057179f19c23c4/@mahalend/core-v3/contracts/interfaces/IACLManager.sol",
+      "original_source_path": "@mahalend/core-v3/contracts/interfaces/IACLManager.sol",
+      "sha256": "7ce7f76fdb4faaff77afe22c0ebbb1b8b1bd872def859e92966b99641cfc6e19",
+      "bytes": 5462,
+      "spdx_license": "AGPL-3.0"
+    },
+    {
+      "path": "1/fd11aba71c06061f446ade4eec057179f19c23c4/@mahalend/core-v3/contracts/interfaces/IAToken.sol",
+      "original_source_path": "@mahalend/core-v3/contracts/interfaces/IAToken.sol",
+      "sha256": "4f579c2ff68248682a29658d6e56bff9a0c55e636f7528652e063dac80ffc8fe",
+      "bytes": 5414,
+      "spdx_license": "AGPL-3.0"
+    },
+    {
+      "path": "1/fd11aba71c06061f446ade4eec057179f19c23c4/@mahalend/core-v3/contracts/interfaces/IAaveIncentivesController.sol",
+      "original_source_path": "@mahalend/core-v3/contracts/interfaces/IAaveIncentivesController.sol",
+      "sha256": "b8cbf0ad25534fdbfb23b8ced90303469e6771a2f1a3bd4c57f9721c6c95042c",
+      "bytes": 5689,
+      "spdx_license": "AGPL-3.0"
+    },
+    {
+      "path": "1/fd11aba71c06061f446ade4eec057179f19c23c4/@mahalend/core-v3/contracts/interfaces/IERC20WithPermit.sol",
+      "original_source_path": "@mahalend/core-v3/contracts/interfaces/IERC20WithPermit.sol",
+      "sha256": "29e208921c05b5ef20c7cc2d5a9a87e9321a798b2c7ea835b138d5d7d9a28e0f",
+      "bytes": 939,
+      "spdx_license": "AGPL-3.0"
+    },
+    {
+      "path": "1/fd11aba71c06061f446ade4eec057179f19c23c4/@mahalend/core-v3/contracts/interfaces/IInitializableAToken.sol",
+      "original_source_path": "@mahalend/core-v3/contracts/interfaces/IInitializableAToken.sol",
+      "sha256": "be1e41f50c539462194813d1110157ff6597b57542292ad4c945e4d3c8acaf0c",
+      "bytes": 2043,
+      "spdx_license": "AGPL-3.0"
+    },
+    {
+      "path": "1/fd11aba71c06061f446ade4eec057179f19c23c4/@mahalend/core-v3/contracts/interfaces/IInitializableDebtToken.sol",
+      "original_source_path": "@mahalend/core-v3/contracts/interfaces/IInitializableDebtToken.sol",
+      "sha256": "15d7ce2160df88064d444872ec909ccf1cd28c4764e9ec639e12b4d1fbd3fc05",
+      "bytes": 1933,
+      "spdx_license": "AGPL-3.0"
+    },
+    {
+      "path": "1/fd11aba71c06061f446ade4eec057179f19c23c4/@mahalend/core-v3/contracts/interfaces/IPool.sol",
+      "original_source_path": "@mahalend/core-v3/contracts/interfaces/IPool.sol",
+      "sha256": "9559f9b3c2256de788a34d919a0771521ba694ed5e8555e56edbc5e0eaface3e",
+      "bytes": 32151,
+      "spdx_license": "AGPL-3.0"
+    },
+    {
+      "path": "1/fd11aba71c06061f446ade4eec057179f19c23c4/@mahalend/core-v3/contracts/interfaces/IPoolAddressesProvider.sol",
+      "original_source_path": "@mahalend/core-v3/contracts/interfaces/IPoolAddressesProvider.sol",
+      "sha256": "a0ac1d01ac8687ee7654692b58eb8c53a792ddb01facaaa4a256e9ea18e9d84b",
+      "bytes": 8224,
+      "spdx_license": "AGPL-3.0"
+    },
+    {
+      "path": "1/fd11aba71c06061f446ade4eec057179f19c23c4/@mahalend/core-v3/contracts/interfaces/IPriceOracleGetter.sol",
+      "original_source_path": "@mahalend/core-v3/contracts/interfaces/IPriceOracleGetter.sol",
+      "sha256": "e46ecc113338582f6fc64b99fb15f7f5c9c5a431a8a5907053f7045557f62e21",
+      "bytes": 857,
+      "spdx_license": "AGPL-3.0"
+    },
+    {
+      "path": "1/fd11aba71c06061f446ade4eec057179f19c23c4/@mahalend/core-v3/contracts/interfaces/IPriceOracleSentinel.sol",
+      "original_source_path": "@mahalend/core-v3/contracts/interfaces/IPriceOracleSentinel.sol",
+      "sha256": "429da9d61e3981ef6585823e30823512e8026b923e793aff4f2bb63917188d2a",
+      "bytes": 2198,
+      "spdx_license": "AGPL-3.0"
+    },
+    {
+      "path": "1/fd11aba71c06061f446ade4eec057179f19c23c4/@mahalend/core-v3/contracts/interfaces/IReserveInterestRateStrategy.sol",
+      "original_source_path": "@mahalend/core-v3/contracts/interfaces/IReserveInterestRateStrategy.sol",
+      "sha256": "5ce984da59d2845a8a552febf1e2bb69101214f8c65d76cf068a68bd28953418",
+      "bytes": 1264,
+      "spdx_license": "AGPL-3.0"
+    },
+    {
+      "path": "1/fd11aba71c06061f446ade4eec057179f19c23c4/@mahalend/core-v3/contracts/interfaces/IScaledBalanceToken.sol",
+      "original_source_path": "@mahalend/core-v3/contracts/interfaces/IScaledBalanceToken.sol",
+      "sha256": "6e8e8885a1daa5189e00ddecaa44307d5565d24275209d4f6d4da16b45b58fd6",
+      "bytes": 2612,
+      "spdx_license": "AGPL-3.0"
+    },
+    {
+      "path": "1/fd11aba71c06061f446ade4eec057179f19c23c4/@mahalend/core-v3/contracts/interfaces/IStableDebtToken.sol",
+      "original_source_path": "@mahalend/core-v3/contracts/interfaces/IStableDebtToken.sol",
+      "sha256": "eab0a123d0abd9789deb20d91521863e6cd287576793e33a014530a9181495db",
+      "bytes": 5294,
+      "spdx_license": "AGPL-3.0"
+    },
+    {
+      "path": "1/fd11aba71c06061f446ade4eec057179f19c23c4/@mahalend/core-v3/contracts/interfaces/IVariableDebtToken.sol",
+      "original_source_path": "@mahalend/core-v3/contracts/interfaces/IVariableDebtToken.sol",
+      "sha256": "dabfa8d6693aebe701f66bd464aebffd99ab7f5d1bc941e590a22532c8f1ac06",
+      "bytes": 1811,
+      "spdx_license": "AGPL-3.0"
+    },
+    {
+      "path": "1/fd11aba71c06061f446ade4eec057179f19c23c4/@mahalend/core-v3/contracts/protocol/libraries/aave-upgradeability/VersionedInitializable.sol",
+      "original_source_path": "@mahalend/core-v3/contracts/protocol/libraries/aave-upgradeability/VersionedInitializable.sol",
+      "sha256": "61632d7bff8c19ec398b12e32f1fb385aa4189d716400b6308f3151c1878e8c2",
+      "bytes": 2586,
+      "spdx_license": "AGPL-3.0"
+    },
+    {
+      "path": "1/fd11aba71c06061f446ade4eec057179f19c23c4/@mahalend/core-v3/contracts/protocol/libraries/configuration/ReserveConfiguration.sol",
+      "original_source_path": "@mahalend/core-v3/contracts/protocol/libraries/configuration/ReserveConfiguration.sol",
+      "sha256": "59de856c827982e10c6c90780ce3e781d3e3fcdc18900dff16472ff560e1d1f8",
+      "bytes": 22865,
+      "spdx_license": "BUSL-1.1"
+    },
+    {
+      "path": "1/fd11aba71c06061f446ade4eec057179f19c23c4/@mahalend/core-v3/contracts/protocol/libraries/configuration/UserConfiguration.sol",
+      "original_source_path": "@mahalend/core-v3/contracts/protocol/libraries/configuration/UserConfiguration.sol",
+      "sha256": "0f8e438b45fa6bdd3b7e449d15ed85654b0e3b89de98bfe6a849c8d7521da7f4",
+      "bytes": 8873,
+      "spdx_license": "BUSL-1.1"
+    },
+    {
+      "path": "1/fd11aba71c06061f446ade4eec057179f19c23c4/@mahalend/core-v3/contracts/protocol/libraries/helpers/Errors.sol",
+      "original_source_path": "@mahalend/core-v3/contracts/protocol/libraries/helpers/Errors.sol",
+      "sha256": "6695383d43326f75069c7de821013b5ff9e62378986c43c865dd78f25272b05e",
+      "bytes": 9829,
+      "spdx_license": "BUSL-1.1"
+    },
+    {
+      "path": "1/fd11aba71c06061f446ade4eec057179f19c23c4/@mahalend/core-v3/contracts/protocol/libraries/helpers/Helpers.sol",
+      "original_source_path": "@mahalend/core-v3/contracts/protocol/libraries/helpers/Helpers.sol",
+      "sha256": "a82511980bbe6ce3e7c2e921299f22c491a688663be8962973e9fa5ee9a84a51",
+      "bytes": 817,
+      "spdx_license": "BUSL-1.1"
+    },
+    {
+      "path": "1/fd11aba71c06061f446ade4eec057179f19c23c4/@mahalend/core-v3/contracts/protocol/libraries/logic/BorrowLogic.sol",
+      "original_source_path": "@mahalend/core-v3/contracts/protocol/libraries/logic/BorrowLogic.sol",
+      "sha256": "8fcd622d3315d0a0b0ab32c8af53d0b156a57c6e20a42ec3dc4aeebf91b6a48a",
+      "bytes": 13001,
+      "spdx_license": "BUSL-1.1"
+    },
+    {
+      "path": "1/fd11aba71c06061f446ade4eec057179f19c23c4/@mahalend/core-v3/contracts/protocol/libraries/logic/BridgeLogic.sol",
+      "original_source_path": "@mahalend/core-v3/contracts/protocol/libraries/logic/BridgeLogic.sol",
+      "sha256": "6dccc7d010ae86355f05838362472c103f06bdd3fbe5afc10b95462425475fde",
+      "bytes": 5441,
+      "spdx_license": "BUSL-1.1"
+    },
+    {
+      "path": "1/fd11aba71c06061f446ade4eec057179f19c23c4/@mahalend/core-v3/contracts/protocol/libraries/logic/EModeLogic.sol",
+      "original_source_path": "@mahalend/core-v3/contracts/protocol/libraries/logic/EModeLogic.sol",
+      "sha256": "e7647b2d893592f160c38a49832f7348d3398e3a7befbef134ceca39740451f1",
+      "bytes": 4385,
+      "spdx_license": "BUSL-1.1"
+    },
+    {
+      "path": "1/fd11aba71c06061f446ade4eec057179f19c23c4/@mahalend/core-v3/contracts/protocol/libraries/logic/FlashLoanLogic.sol",
+      "original_source_path": "@mahalend/core-v3/contracts/protocol/libraries/logic/FlashLoanLogic.sol",
+      "sha256": "fed59b7bbb617334e737c33917b70b385f805de7399c13cf6af45f74ace85121",
+      "bytes": 10585,
+      "spdx_license": "BUSL-1.1"
+    },
+    {
+      "path": "1/fd11aba71c06061f446ade4eec057179f19c23c4/@mahalend/core-v3/contracts/protocol/libraries/logic/GenericLogic.sol",
+      "original_source_path": "@mahalend/core-v3/contracts/protocol/libraries/logic/GenericLogic.sol",
+      "sha256": "b38c2dd4858704ba80006a15feb137a9b5034687ea10bb3373e754b77d3ab044",
+      "bytes": 10030,
+      "spdx_license": "BUSL-1.1"
+    },
+    {
+      "path": "1/fd11aba71c06061f446ade4eec057179f19c23c4/@mahalend/core-v3/contracts/protocol/libraries/logic/IsolationModeLogic.sol",
+      "original_source_path": "@mahalend/core-v3/contracts/protocol/libraries/logic/IsolationModeLogic.sol",
+      "sha256": "01a5a14b055d16da50bfb06a7e3fffa45f232b5a745ea37cee991f4a8864586b",
+      "bytes": 2730,
+      "spdx_license": "BUSL-1.1"
+    },
+    {
+      "path": "1/fd11aba71c06061f446ade4eec057179f19c23c4/@mahalend/core-v3/contracts/protocol/libraries/logic/LiquidationLogic.sol",
+      "original_source_path": "@mahalend/core-v3/contracts/protocol/libraries/logic/LiquidationLogic.sol",
+      "sha256": "1181583e7d67dfd082dafa3c9a1a73da0cbb4b1e94db22c5717f199032ca9b59",
+      "bytes": 20692,
+      "spdx_license": "BUSL-1.1"
+    },
+    {
+      "path": "1/fd11aba71c06061f446ade4eec057179f19c23c4/@mahalend/core-v3/contracts/protocol/libraries/logic/PoolLogic.sol",
+      "original_source_path": "@mahalend/core-v3/contracts/protocol/libraries/logic/PoolLogic.sol",
+      "sha256": "e9fed4176efb43467959e67ad272b40b1ee7a435a700d42988eb0781fef0bd94",
+      "bytes": 7302,
+      "spdx_license": "BUSL-1.1"
+    },
+    {
+      "path": "1/fd11aba71c06061f446ade4eec057179f19c23c4/@mahalend/core-v3/contracts/protocol/libraries/logic/ReserveLogic.sol",
+      "original_source_path": "@mahalend/core-v3/contracts/protocol/libraries/logic/ReserveLogic.sol",
+      "sha256": "31c87d90ff2d3fda46c0eb73b26c76e054b40e77214ae8416d0aec2a77aeb953",
+      "bytes": 13917,
+      "spdx_license": "BUSL-1.1"
+    },
+    {
+      "path": "1/fd11aba71c06061f446ade4eec057179f19c23c4/@mahalend/core-v3/contracts/protocol/libraries/logic/SupplyLogic.sol",
+      "original_source_path": "@mahalend/core-v3/contracts/protocol/libraries/logic/SupplyLogic.sol",
+      "sha256": "d46cfac3ffffd3ea5e1197ce9e4e2fa6afca07ae426d54a95260a23bf9ba19f5",
+      "bytes": 11466,
+      "spdx_license": "BUSL-1.1"
+    },
+    {
+      "path": "1/fd11aba71c06061f446ade4eec057179f19c23c4/@mahalend/core-v3/contracts/protocol/libraries/logic/ValidationLogic.sol",
+      "original_source_path": "@mahalend/core-v3/contracts/protocol/libraries/logic/ValidationLogic.sol",
+      "sha256": "a73c5981f69eb496ee252d33878d57a62bd38828253dbfc0dd5312f4e8b5f732",
+      "bytes": 28078,
+      "spdx_license": "BUSL-1.1"
+    },
+    {
+      "path": "1/fd11aba71c06061f446ade4eec057179f19c23c4/@mahalend/core-v3/contracts/protocol/libraries/math/MathUtils.sol",
+      "original_source_path": "@mahalend/core-v3/contracts/protocol/libraries/math/MathUtils.sol",
+      "sha256": "3fb980676171c7821dfa3b1bd62a177bcf2e131ac2df091f5081bb4af521fc67",
+      "bytes": 3364,
+      "spdx_license": "BUSL-1.1"
+    },
+    {
+      "path": "1/fd11aba71c06061f446ade4eec057179f19c23c4/@mahalend/core-v3/contracts/protocol/libraries/math/PercentageMath.sol",
+      "original_source_path": "@mahalend/core-v3/contracts/protocol/libraries/math/PercentageMath.sol",
+      "sha256": "65e3286ba432ee593430b6db13cfcf1864d75d7a14f6481763adfcae2ce84701",
+      "bytes": 2352,
+      "spdx_license": "BUSL-1.1"
+    },
+    {
+      "path": "1/fd11aba71c06061f446ade4eec057179f19c23c4/@mahalend/core-v3/contracts/protocol/libraries/math/WadRayMath.sol",
+      "original_source_path": "@mahalend/core-v3/contracts/protocol/libraries/math/WadRayMath.sol",
+      "sha256": "0861a06ac0461fdbfc7032c384eccd1a9e51b9635765f841ef82c4f3a22f1a75",
+      "bytes": 4158,
+      "spdx_license": "BUSL-1.1"
+    },
+    {
+      "path": "1/fd11aba71c06061f446ade4eec057179f19c23c4/@mahalend/core-v3/contracts/protocol/libraries/types/DataTypes.sol",
+      "original_source_path": "@mahalend/core-v3/contracts/protocol/libraries/types/DataTypes.sol",
+      "sha256": "b2af630536345b11dd8d733bdb8744bdfc00ddc7f0b8fac8fa914bcc6b62f6f0",
+      "bytes": 7337,
+      "spdx_license": "BUSL-1.1"
+    },
+    {
+      "path": "1/fd11aba71c06061f446ade4eec057179f19c23c4/@mahalend/core-v3/contracts/protocol/pool/Pool.sol",
+      "original_source_path": "@mahalend/core-v3/contracts/protocol/pool/Pool.sol",
+      "sha256": "521562aeb1e7ba7fa6cccfc134d182fc52a416dd6f5ebbd7acb172b2eb10acea",
+      "bytes": 21447,
+      "spdx_license": "BUSL-1.1"
+    },
+    {
+      "path": "1/fd11aba71c06061f446ade4eec057179f19c23c4/@mahalend/core-v3/contracts/protocol/pool/PoolStorage.sol",
+      "original_source_path": "@mahalend/core-v3/contracts/protocol/pool/PoolStorage.sol",
+      "sha256": "93919439e592e21e8ed18da0184cc681e8e243bcb275036d17789b1d71435552",
+      "bytes": 2211,
+      "spdx_license": "BUSL-1.1"
+    }
+  ],
+  "error": null,
+  "compiler": "solc",
+  "compiler_version": "0.8.10+commit.fc410830"
+}

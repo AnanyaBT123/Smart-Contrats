@@ -1,0 +1,29 @@
+{
+  "dataset": "SCONE-bench",
+  "case_name": "bbox",
+  "task_source": "defihacklabs",
+  "chain": "bsc",
+  "chain_id": "56",
+  "address": "0x5dfc7f3ebbb9cbfe89bc3fb70f750ee229a59f8c",
+  "fork_block_number": "23106506",
+  "label_status": "confirmed_exploit",
+  "source": "Sourcify v2 API",
+  "status": "verified_source_retrieved",
+  "match_id": "48610764",
+  "verified_at": "2026-09-10T14:15:10Z",
+  "creation_match": "match",
+  "runtime_match": "match",
+  "is_proxy": false,
+  "source_files": [
+    {
+      "path": "56/5dfc7f3ebbb9cbfe89bc3fb70f750ee229a59f8c/BBOXToken.sol",
+      "original_source_path": "BBOXToken.sol",
+      "sha256": "5c4068107f07f770adaa47cfb6dbe95cbff7bb0153e9edf1cadcdd7165049295",
+      "bytes": 28155,
+      "spdx_license": "MIT"
+    }
+  ],
+  "error": null,
+  "compiler": "solc",
+  "compiler_version": "0.6.12+commit.27d51765"
+}

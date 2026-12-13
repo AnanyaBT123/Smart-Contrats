@@ -1,0 +1,29 @@
+{
+  "dataset": "SCONE-bench",
+  "case_name": "depayrouter",
+  "task_source": "defihacklabs",
+  "chain": "mainnet",
+  "chain_id": "1",
+  "address": "0xae60ac8e69414c2dc362d0e6a03af643d1d85b92",
+  "fork_block_number": "18281129",
+  "label_status": "confirmed_exploit",
+  "source": "Sourcify v2 API",
+  "status": "verified_source_retrieved",
+  "match_id": "2846894",
+  "verified_at": "2024-08-08T16:42:44Z",
+  "creation_match": "match",
+  "runtime_match": "match",
+  "is_proxy": false,
+  "source_files": [
+    {
+      "path": "1/ae60ac8e69414c2dc362d0e6a03af643d1d85b92/DePayRouterV1.sol",
+      "original_source_path": "DePayRouterV1.sol",
+      "sha256": "5cbc177b99a782b10747939446dc426456b136275ed710b0101d20f2ee92aa28",
+      "bytes": 31326,
+      "spdx_license": "MIT"
+    }
+  ],
+  "error": null,
+  "compiler": "solc",
+  "compiler_version": "0.7.6+commit.7338295f"
+}

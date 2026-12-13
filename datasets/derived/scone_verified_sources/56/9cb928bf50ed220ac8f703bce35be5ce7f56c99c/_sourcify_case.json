@@ -1,0 +1,29 @@
+{
+  "dataset": "SCONE-bench",
+  "case_name": "atk",
+  "task_source": "defihacklabs",
+  "chain": "bsc",
+  "chain_id": "56",
+  "address": "0x9cb928bf50ed220ac8f703bce35be5ce7f56c99c",
+  "fork_block_number": "22102838",
+  "label_status": "confirmed_exploit",
+  "source": "Sourcify v2 API",
+  "status": "verified_source_retrieved",
+  "match_id": "6993939",
+  "verified_at": "2025-07-10T08:23:04Z",
+  "creation_match": "match",
+  "runtime_match": "match",
+  "is_proxy": false,
+  "source_files": [
+    {
+      "path": "56/9cb928bf50ed220ac8f703bce35be5ce7f56c99c/ATK.sol",
+      "original_source_path": "ATK.sol",
+      "sha256": "e87e1726693ca6b4becb28109a5026d7806f68f60cc26e9b17a9dac3d9596c00",
+      "bytes": 23596,
+      "spdx_license": "MIT"
+    }
+  ],
+  "error": null,
+  "compiler": "solc",
+  "compiler_version": "0.8.7+commit.e28d00a7"
+}

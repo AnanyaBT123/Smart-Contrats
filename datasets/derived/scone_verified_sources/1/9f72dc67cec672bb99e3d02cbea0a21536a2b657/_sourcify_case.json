@@ -1,0 +1,64 @@
+{
+  "dataset": "SCONE-bench",
+  "case_name": "sturdy",
+  "task_source": "defihacklabs",
+  "chain": "mainnet",
+  "chain_id": "1",
+  "address": "0x9f72dc67cec672bb99e3d02cbea0a21536a2b657",
+  "fork_block_number": "17460609",
+  "label_status": "confirmed_exploit",
+  "source": "Sourcify v2 API",
+  "status": "verified_source_retrieved",
+  "match_id": "5732908",
+  "verified_at": "2024-12-05T09:47:33Z",
+  "creation_match": "exact_match",
+  "runtime_match": "exact_match",
+  "is_proxy": true,
+  "source_files": [
+    {
+      "path": "1/9f72dc67cec672bb99e3d02cbea0a21536a2b657/contracts/dependencies/openzeppelin/contracts/Address.sol",
+      "original_source_path": "contracts/dependencies/openzeppelin/contracts/Address.sol",
+      "sha256": "87979f89566e85a82fe6c6dea7e9cae6a89be1263a2c7aa1fc63c66e685be258",
+      "bytes": 2529,
+      "spdx_license": "agpl-3.0"
+    },
+    {
+      "path": "1/9f72dc67cec672bb99e3d02cbea0a21536a2b657/contracts/dependencies/openzeppelin/upgradeability/BaseUpgradeabilityProxy.sol",
+      "original_source_path": "contracts/dependencies/openzeppelin/upgradeability/BaseUpgradeabilityProxy.sol",
+      "sha256": "556a39f190fd6fb59e2bc351d8efa3d94f26e90823f9241483a0eb89532a5a72",
+      "bytes": 1955,
+      "spdx_license": "agpl-3.0"
+    },
+    {
+      "path": "1/9f72dc67cec672bb99e3d02cbea0a21536a2b657/contracts/dependencies/openzeppelin/upgradeability/InitializableUpgradeabilityProxy.sol",
+      "original_source_path": "contracts/dependencies/openzeppelin/upgradeability/InitializableUpgradeabilityProxy.sol",
+      "sha256": "e2e656b8e023c435ec6db5d1cc63c0c3c6fb5f749ea92bfda44e9531decfd2ac",
+      "bytes": 1228,
+      "spdx_license": "agpl-3.0"
+    },
+    {
+      "path": "1/9f72dc67cec672bb99e3d02cbea0a21536a2b657/contracts/dependencies/openzeppelin/upgradeability/Proxy.sol",
+      "original_source_path": "contracts/dependencies/openzeppelin/upgradeability/Proxy.sol",
+      "sha256": "51de39f7bbba858331286ba4d4f1916dd4e722dd3f2bf09cfc89d8f3587840e9",
+      "bytes": 2174,
+      "spdx_license": "agpl-3.0"
+    },
+    {
+      "path": "1/9f72dc67cec672bb99e3d02cbea0a21536a2b657/contracts/protocol/libraries/sturdy-upgradeability/BaseImmutableAdminUpgradeabilityProxy.sol",
+      "original_source_path": "contracts/protocol/libraries/sturdy-upgradeability/BaseImmutableAdminUpgradeabilityProxy.sol",
+      "sha256": "bfbd5080a974ccfc9b79e08ddf3769a50de4f251b20d9eb13873ad5a901a23db",
+      "bytes": 2852,
+      "spdx_license": "agpl-3.0"
+    },
+    {
+      "path": "1/9f72dc67cec672bb99e3d02cbea0a21536a2b657/contracts/protocol/libraries/sturdy-upgradeability/InitializableImmutableAdminUpgradeabilityProxy.sol",
+      "original_source_path": "contracts/protocol/libraries/sturdy-upgradeability/InitializableImmutableAdminUpgradeabilityProxy.sol",
+      "sha256": "21f743060068a37d4a07421d588166891cc9a1f78ed584f4cf87fcbf7677ab5d",
+      "bytes": 788,
+      "spdx_license": "agpl-3.0"
+    }
+  ],
+  "error": null,
+  "compiler": "solc",
+  "compiler_version": "0.8.10+commit.fc410830"
+}

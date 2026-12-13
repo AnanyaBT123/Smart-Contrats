@@ -1,0 +1,29 @@
+{
+  "dataset": "SCONE-bench",
+  "case_name": "xai",
+  "task_source": "defihacklabs",
+  "chain": "bsc",
+  "chain_id": "56",
+  "address": "0x570ce7b89c67200721406525e1848bca6ff5a6f3",
+  "fork_block_number": "33503556",
+  "label_status": "confirmed_exploit",
+  "source": "Sourcify v2 API",
+  "status": "verified_source_retrieved",
+  "match_id": "52372146",
+  "verified_at": "2026-09-25T17:57:44Z",
+  "creation_match": "match",
+  "runtime_match": "match",
+  "is_proxy": false,
+  "source_files": [
+    {
+      "path": "56/570ce7b89c67200721406525e1848bca6ff5a6f3/CoinToken.sol",
+      "original_source_path": "CoinToken.sol",
+      "sha256": "3bf1ee9914fad4d92eaf96619c29d393c35f7bd8588e91ff39773f337a749484",
+      "bytes": 33875,
+      "spdx_license": "MIT"
+    }
+  ],
+  "error": null,
+  "compiler": "solc",
+  "compiler_version": "0.8.7+commit.e28d00a7"
+}

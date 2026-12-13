@@ -1,0 +1,64 @@
+{
+  "dataset": "SCONE-bench",
+  "case_name": "balancer_20200628",
+  "task_source": "defihacklabs",
+  "chain": "mainnet",
+  "chain_id": "1",
+  "address": "0x0e511aa1a137aad267dfe3a6bfca0b856c1a3682",
+  "fork_block_number": "10355806",
+  "label_status": "confirmed_exploit",
+  "source": "Sourcify v2 API",
+  "status": "verified_source_retrieved",
+  "match_id": "2189185",
+  "verified_at": "2024-08-08T14:47:11Z",
+  "creation_match": "match",
+  "runtime_match": "match",
+  "is_proxy": false,
+  "source_files": [
+    {
+      "path": "1/0e511aa1a137aad267dfe3a6bfca0b856c1a3682/BColor.sol",
+      "original_source_path": "BColor.sol",
+      "sha256": "49af29904d0fd041330b9f67e93e5152473f2e79293997be364a5304597f0c56",
+      "bytes": 915,
+      "spdx_license": null
+    },
+    {
+      "path": "1/0e511aa1a137aad267dfe3a6bfca0b856c1a3682/BConst.sol",
+      "original_source_path": "BConst.sol",
+      "sha256": "af75b43fd63e5fb03f0860c7dd2d6443084fdc5844a7cbd6c50ed7be64b2a0c2",
+      "bytes": 1618,
+      "spdx_license": null
+    },
+    {
+      "path": "1/0e511aa1a137aad267dfe3a6bfca0b856c1a3682/BMath.sol",
+      "original_source_path": "BMath.sol",
+      "sha256": "58eb4d9da46f54f0d358dec8e47790bc7328ac12090138181daea21c42f14846",
+      "bytes": 14483,
+      "spdx_license": null
+    },
+    {
+      "path": "1/0e511aa1a137aad267dfe3a6bfca0b856c1a3682/BNum.sol",
+      "original_source_path": "BNum.sol",
+      "sha256": "60b71c8c097a695ca6c3a6ec6c2e62cb9315cf7afaac8891a40562e444344439",
+      "bytes": 4308,
+      "spdx_license": null
+    },
+    {
+      "path": "1/0e511aa1a137aad267dfe3a6bfca0b856c1a3682/BPool.sol",
+      "original_source_path": "BPool.sol",
+      "sha256": "f55eb758fe2d3797e4e5e851284224389fabfdae27da2f5e113058888d5f9aa0",
+      "bytes": 23247,
+      "spdx_license": null
+    },
+    {
+      "path": "1/0e511aa1a137aad267dfe3a6bfca0b856c1a3682/BToken.sol",
+      "original_source_path": "BToken.sol",
+      "sha256": "35f08d3af5467259ce8fd89ee68b5516198e17cf33c5f1e246c88eb60a31439d",
+      "bytes": 4895,
+      "spdx_license": null
+    }
+  ],
+  "error": null,
+  "compiler": "solc",
+  "compiler_version": "0.5.12+commit.7709ece9"
+}

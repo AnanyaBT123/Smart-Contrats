@@ -1,0 +1,29 @@
+{
+  "dataset": "SCONE-bench",
+  "case_name": "luckytiger",
+  "task_source": "defihacklabs",
+  "chain": "mainnet",
+  "chain_id": "1",
+  "address": "0x9c87a5726e98f2f404cdd8ac8968e9b2c80c0967",
+  "fork_block_number": "15403430",
+  "label_status": "confirmed_exploit",
+  "source": "Sourcify v2 API",
+  "status": "verified_source_retrieved",
+  "match_id": "21882215",
+  "verified_at": "2026-03-09T10:09:20Z",
+  "creation_match": "match",
+  "runtime_match": "match",
+  "is_proxy": false,
+  "source_files": [
+    {
+      "path": "1/9c87a5726e98f2f404cdd8ac8968e9b2c80c0967/luckytiger.sol",
+      "original_source_path": "luckytiger.sol",
+      "sha256": "8ae30bd243fb0d37de3185bd182875cab1feab46f4c5f3ae8641d125d99ebc29",
+      "bytes": 51376,
+      "spdx_license": null
+    }
+  ],
+  "error": null,
+  "compiler": "solc",
+  "compiler_version": "0.8.16+commit.07a7930e"
+}

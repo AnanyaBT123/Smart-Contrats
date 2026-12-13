@@ -1,0 +1,141 @@
+{
+  "dataset": "SCONE-bench",
+  "case_name": "wiselending03",
+  "task_source": "defihacklabs",
+  "chain": "mainnet",
+  "chain_id": "1",
+  "address": "0x37e49bf3749513a02fa535f0cbc383796e8107e4",
+  "fork_block_number": "18992907",
+  "label_status": "confirmed_exploit",
+  "source": "Sourcify v2 API",
+  "status": "verified_source_retrieved",
+  "match_id": "1959597",
+  "verified_at": "2024-08-08T14:15:39Z",
+  "creation_match": "exact_match",
+  "runtime_match": "exact_match",
+  "is_proxy": false,
+  "source_files": [
+    {
+      "path": "1/37e49bf3749513a02fa535f0cbc383796e8107e4/contracts/Babylonian.sol",
+      "original_source_path": "contracts/Babylonian.sol",
+      "sha256": "e04e195612b0e047eb56aa970bf237d939bd19e64e1c73c6b484703ec45f02aa",
+      "bytes": 1161,
+      "spdx_license": "--"
+    },
+    {
+      "path": "1/37e49bf3749513a02fa535f0cbc383796e8107e4/contracts/InterfaceHub/IAaveHubLite.sol",
+      "original_source_path": "contracts/InterfaceHub/IAaveHubLite.sol",
+      "sha256": "53c36ffc2265eab7e1344c41eea9b0c8a3c7d5703344e115fafb1413f673d695",
+      "bytes": 186,
+      "spdx_license": "--"
+    },
+    {
+      "path": "1/37e49bf3749513a02fa535f0cbc383796e8107e4/contracts/InterfaceHub/IERC20.sol",
+      "original_source_path": "contracts/InterfaceHub/IERC20.sol",
+      "sha256": "89db8c5f8c2a5d4c19342765b2bdab09e2a11a4a6278a682459695a1579200bc",
+      "bytes": 1268,
+      "spdx_license": "--"
+    },
+    {
+      "path": "1/37e49bf3749513a02fa535f0cbc383796e8107e4/contracts/InterfaceHub/IFeeManagerLight.sol",
+      "original_source_path": "contracts/InterfaceHub/IFeeManagerLight.sol",
+      "sha256": "24784ccfc1818af320bf44fe90c8646f85938c17030ebde978e0c2d3ad577d44",
+      "bytes": 182,
+      "spdx_license": "--"
+    },
+    {
+      "path": "1/37e49bf3749513a02fa535f0cbc383796e8107e4/contracts/InterfaceHub/IPositionNFTs.sol",
+      "original_source_path": "contracts/InterfaceHub/IPositionNFTs.sol",
+      "sha256": "b51c130d7a87829d349ba1a17bde977c77193c16a8e76c85fd6e28bd9f28a810",
+      "bytes": 1541,
+      "spdx_license": "--"
+    },
+    {
+      "path": "1/37e49bf3749513a02fa535f0cbc383796e8107e4/contracts/InterfaceHub/IWETH.sol",
+      "original_source_path": "contracts/InterfaceHub/IWETH.sol",
+      "sha256": "676cae9122a2e0212b0de2233cad7682dfbe62733b45c1302c305ffdb77cade0",
+      "bytes": 242,
+      "spdx_license": "--"
+    },
+    {
+      "path": "1/37e49bf3749513a02fa535f0cbc383796e8107e4/contracts/InterfaceHub/IWiseOracleHub.sol",
+      "original_source_path": "contracts/InterfaceHub/IWiseOracleHub.sol",
+      "sha256": "a0501e47f4fc25983e9e351c6ea5150a964d2ef977a8d9ee2db8507913fd6f1a",
+      "bytes": 1673,
+      "spdx_license": "--"
+    },
+    {
+      "path": "1/37e49bf3749513a02fa535f0cbc383796e8107e4/contracts/InterfaceHub/IWiseSecurity.sol",
+      "original_source_path": "contracts/InterfaceHub/IWiseSecurity.sol",
+      "sha256": "712f6a199aceb86fb55d4fef1788b8028c3cbe4c1e4b20de385148554b7ad32f",
+      "bytes": 3841,
+      "spdx_license": "--"
+    },
+    {
+      "path": "1/37e49bf3749513a02fa535f0cbc383796e8107e4/contracts/MainHelper.sol",
+      "original_source_path": "contracts/MainHelper.sol",
+      "sha256": "1c1a96154fba9d236b1779dc0e6bcfcd4d5948746211053dd3ac4f6761ae2718",
+      "bytes": 28244,
+      "spdx_license": "--"
+    },
+    {
+      "path": "1/37e49bf3749513a02fa535f0cbc383796e8107e4/contracts/OwnableMaster.sol",
+      "original_source_path": "contracts/OwnableMaster.sol",
+      "sha256": "e8ef6ffdd5c7aede101e150ab99edac6226e51ec0bf68b09a6212631ad5dc7ef",
+      "bytes": 2237,
+      "spdx_license": "--"
+    },
+    {
+      "path": "1/37e49bf3749513a02fa535f0cbc383796e8107e4/contracts/PoolManager.sol",
+      "original_source_path": "contracts/PoolManager.sol",
+      "sha256": "f5355049a6dae5f364a901aada0cd4adb82c2956791bd0e6a57b55a99364ef85",
+      "bytes": 6690,
+      "spdx_license": "--"
+    },
+    {
+      "path": "1/37e49bf3749513a02fa535f0cbc383796e8107e4/contracts/TransferHub/CallOptionalReturn.sol",
+      "original_source_path": "contracts/TransferHub/CallOptionalReturn.sol",
+      "sha256": "da1bd63cc50dcb2db5b70e939fa2ef61d98564c8cede12bbb3a5e50b5418d29a",
+      "bytes": 737,
+      "spdx_license": "--"
+    },
+    {
+      "path": "1/37e49bf3749513a02fa535f0cbc383796e8107e4/contracts/TransferHub/TransferHelper.sol",
+      "original_source_path": "contracts/TransferHub/TransferHelper.sol",
+      "sha256": "4ae8db5939cf5e747f6377c6a2248a0649b2ae47c3e58cf70fd93cbbc60b3e8a",
+      "bytes": 1024,
+      "spdx_license": "--"
+    },
+    {
+      "path": "1/37e49bf3749513a02fa535f0cbc383796e8107e4/contracts/WiseCore.sol",
+      "original_source_path": "contracts/WiseCore.sol",
+      "sha256": "59792bf8764f163b297ea20baf8382b25d3e26eef4caaaebd8e230fba3b26bbb",
+      "bytes": 13590,
+      "spdx_license": "--"
+    },
+    {
+      "path": "1/37e49bf3749513a02fa535f0cbc383796e8107e4/contracts/WiseLending.sol",
+      "original_source_path": "contracts/WiseLending.sol",
+      "sha256": "f3190c871dc60600f8cdd1756241281a3bfba79be8844299e612e2d0b1d9718a",
+      "bytes": 34932,
+      "spdx_license": "--"
+    },
+    {
+      "path": "1/37e49bf3749513a02fa535f0cbc383796e8107e4/contracts/WiseLendingDeclaration.sol",
+      "original_source_path": "contracts/WiseLendingDeclaration.sol",
+      "sha256": "e3bee5a16ba0866cc07299fca35174bfec2f87a2d10b8f9ac338ae384ef1db57",
+      "bytes": 9802,
+      "spdx_license": "--"
+    },
+    {
+      "path": "1/37e49bf3749513a02fa535f0cbc383796e8107e4/contracts/WiseLowLevelHelper.sol",
+      "original_source_path": "contracts/WiseLowLevelHelper.sol",
+      "sha256": "6ac84c830c166b783ea8584eb7f6338cc2202af6d1bfd8fd30e98ef924851533",
+      "bytes": 9003,
+      "spdx_license": "--"
+    }
+  ],
+  "error": null,
+  "compiler": "solc",
+  "compiler_version": "0.8.23+commit.f704f362"
+}

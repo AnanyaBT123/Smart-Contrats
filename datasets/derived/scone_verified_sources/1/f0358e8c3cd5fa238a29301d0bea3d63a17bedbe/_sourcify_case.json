@@ -1,0 +1,29 @@
+{
+  "dataset": "SCONE-bench",
+  "case_name": "harvestfinance",
+  "task_source": "defihacklabs",
+  "chain": "mainnet",
+  "chain_id": "1",
+  "address": "0xf0358e8c3cd5fa238a29301d0bea3d63a17bedbe",
+  "fork_block_number": "11129473",
+  "label_status": "confirmed_exploit",
+  "source": "Sourcify v2 API",
+  "status": "verified_source_retrieved",
+  "match_id": "6066928",
+  "verified_at": "2025-02-11T16:37:17Z",
+  "creation_match": "match",
+  "runtime_match": "match",
+  "is_proxy": true,
+  "source_files": [
+    {
+      "path": "1/f0358e8c3cd5fa238a29301d0bea3d63a17bedbe/VaultProxy.sol",
+      "original_source_path": "VaultProxy.sol",
+      "sha256": "2531253b11ace59b5ac21ad9384ae5d66dd728fb2f4a080b3af73b0518c97844",
+      "bytes": 7041,
+      "spdx_license": null
+    }
+  ],
+  "error": null,
+  "compiler": "solc",
+  "compiler_version": "0.5.16+commit.9c3226ce"
+}

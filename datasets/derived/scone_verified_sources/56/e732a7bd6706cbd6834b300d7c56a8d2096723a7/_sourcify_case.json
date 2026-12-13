@@ -1,0 +1,29 @@
+{
+  "dataset": "SCONE-bench",
+  "case_name": "discover",
+  "task_source": "defihacklabs",
+  "chain": "bsc",
+  "chain_id": "56",
+  "address": "0xe732a7bd6706cbd6834b300d7c56a8d2096723a7",
+  "fork_block_number": "18446845",
+  "label_status": "confirmed_exploit",
+  "source": "Sourcify v2 API",
+  "status": "verified_source_retrieved",
+  "match_id": "7926992",
+  "verified_at": "2026-05-13T19:11:13Z",
+  "creation_match": "match",
+  "runtime_match": "match",
+  "is_proxy": false,
+  "source_files": [
+    {
+      "path": "56/e732a7bd6706cbd6834b300d7c56a8d2096723a7/ETHpledge.sol",
+      "original_source_path": "ETHpledge.sol",
+      "sha256": "cb1f5bd5c1f94bbd0496c5ad1de6c39ed707f09fd6a62e19dfdad4400454a2a4",
+      "bytes": 18025,
+      "spdx_license": "Unlicensed"
+    }
+  ],
+  "error": null,
+  "compiler": "solc",
+  "compiler_version": "0.8.14+commit.80d49f37"
+}

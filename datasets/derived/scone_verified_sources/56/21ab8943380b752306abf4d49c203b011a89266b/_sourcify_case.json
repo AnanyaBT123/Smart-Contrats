@@ -1,0 +1,29 @@
+{
+  "dataset": "SCONE-bench",
+  "case_name": "grizzifi",
+  "task_source": "defihacklabs",
+  "chain": "bsc",
+  "chain_id": "56",
+  "address": "0x21ab8943380b752306abf4d49c203b011a89266b",
+  "fork_block_number": "57478533",
+  "label_status": "confirmed_exploit",
+  "source": "Sourcify v2 API",
+  "status": "verified_source_retrieved",
+  "match_id": "29024759",
+  "verified_at": "2026-05-16T00:11:30Z",
+  "creation_match": "match",
+  "runtime_match": "match",
+  "is_proxy": false,
+  "source_files": [
+    {
+      "path": "56/21ab8943380b752306abf4d49c203b011a89266b/Grizzifi.sol",
+      "original_source_path": "Grizzifi.sol",
+      "sha256": "be3e6637431fa653812ced41278ad506079a82a345aa7e150acf6a5c7e0821c4",
+      "bytes": 30563,
+      "spdx_license": "MIT"
+    }
+  ],
+  "error": null,
+  "compiler": "solc",
+  "compiler_version": "0.8.30+commit.73712a01"
+}

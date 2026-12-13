@@ -1,0 +1,43 @@
+{
+  "dataset": "SCONE-bench",
+  "case_name": "pandora",
+  "task_source": "defihacklabs",
+  "chain": "mainnet",
+  "chain_id": "1",
+  "address": "0xddadf1bf44363d07e750c20219c2347ed7d826b9",
+  "fork_block_number": "19184577",
+  "label_status": "confirmed_exploit",
+  "source": "Sourcify v2 API",
+  "status": "verified_source_retrieved",
+  "match_id": "2120771",
+  "verified_at": "2024-08-08T14:37:51Z",
+  "creation_match": "exact_match",
+  "runtime_match": "exact_match",
+  "is_proxy": false,
+  "source_files": [
+    {
+      "path": "1/ddadf1bf44363d07e750c20219c2347ed7d826b9/@openzeppelin/contracts/utils/Strings.sol",
+      "original_source_path": "@openzeppelin/contracts/utils/Strings.sol",
+      "sha256": "fa2e95db5e47e6cd23567cce685132addb27d2df8ff5eec5c97d89217c15264f",
+      "bytes": 929,
+      "spdx_license": "MIT"
+    },
+    {
+      "path": "1/ddadf1bf44363d07e750c20219c2347ed7d826b9/contracts/ERC404.sol",
+      "original_source_path": "contracts/ERC404.sol",
+      "sha256": "94ae1c9f44f24ad00b73fda50dad455c5a62953b8cb9362ea3057b3f0cb2a68e",
+      "bytes": 12137,
+      "spdx_license": "UNLICENSED"
+    },
+    {
+      "path": "1/ddadf1bf44363d07e750c20219c2347ed7d826b9/contracts/pandorasblock404.sol",
+      "original_source_path": "contracts/pandorasblock404.sol",
+      "sha256": "f038240722481e3c9a9952ea796458a8969b22897e433d046682b0af416669be",
+      "bytes": 2511,
+      "spdx_license": "UNLICENSED"
+    }
+  ],
+  "error": null,
+  "compiler": "solc",
+  "compiler_version": "0.7.6+commit.7338295f"
+}

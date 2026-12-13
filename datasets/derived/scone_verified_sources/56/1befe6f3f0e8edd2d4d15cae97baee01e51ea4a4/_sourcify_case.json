@@ -1,0 +1,64 @@
+{
+  "dataset": "SCONE-bench",
+  "case_name": "gym_1",
+  "task_source": "defihacklabs",
+  "chain": "bsc",
+  "chain_id": "56",
+  "address": "0x1befe6f3f0e8edd2d4d15cae97baee01e51ea4a4",
+  "fork_block_number": "16798806",
+  "label_status": "confirmed_exploit",
+  "source": "Sourcify v2 API",
+  "status": "verified_source_retrieved",
+  "match_id": "29897805",
+  "verified_at": "2026-05-26T10:38:07Z",
+  "creation_match": "exact_match",
+  "runtime_match": "exact_match",
+  "is_proxy": false,
+  "source_files": [
+    {
+      "path": "56/1befe6f3f0e8edd2d4d15cae97baee01e51ea4a4/@openzeppelin/contracts/access/Ownable.sol",
+      "original_source_path": "@openzeppelin/contracts/access/Ownable.sol",
+      "sha256": "75e3c97011e75627ffb36f4a2799a4e887e1a3e27ed427490e82d7b6f51cc5c9",
+      "bytes": 2460,
+      "spdx_license": "MIT"
+    },
+    {
+      "path": "56/1befe6f3f0e8edd2d4d15cae97baee01e51ea4a4/@openzeppelin/contracts/security/ReentrancyGuard.sol",
+      "original_source_path": "@openzeppelin/contracts/security/ReentrancyGuard.sol",
+      "sha256": "aa73590d5265031c5bb64b5c0e7f84c44cf5f8539e6d8606b763adac784e8b2e",
+      "bytes": 2660,
+      "spdx_license": "MIT"
+    },
+    {
+      "path": "56/1befe6f3f0e8edd2d4d15cae97baee01e51ea4a4/@openzeppelin/contracts/token/ERC20/IERC20.sol",
+      "original_source_path": "@openzeppelin/contracts/token/ERC20/IERC20.sol",
+      "sha256": "c2b06bb4572bb4f84bfc5477dadc0fcc497cb66c3a1bd53480e68bedc2e154a6",
+      "bytes": 2767,
+      "spdx_license": "MIT"
+    },
+    {
+      "path": "56/1befe6f3f0e8edd2d4d15cae97baee01e51ea4a4/@openzeppelin/contracts/utils/Context.sol",
+      "original_source_path": "@openzeppelin/contracts/utils/Context.sol",
+      "sha256": "1458c260d010a08e4c20a4a517882259a23a4baa0b5bd9add9fb6d6a1549814a",
+      "bytes": 844,
+      "spdx_license": "MIT"
+    },
+    {
+      "path": "56/1befe6f3f0e8edd2d4d15cae97baee01e51ea4a4/@openzeppelin/contracts/utils/math/SafeMath.sol",
+      "original_source_path": "@openzeppelin/contracts/utils/math/SafeMath.sol",
+      "sha256": "15941f3904992a62ed117e93d9e2d5c4c22bd09a7ff97fdd5f49273cf09703ac",
+      "bytes": 6769,
+      "spdx_license": "MIT"
+    },
+    {
+      "path": "56/1befe6f3f0e8edd2d4d15cae97baee01e51ea4a4/contracts/LpMigration.sol",
+      "original_source_path": "contracts/LpMigration.sol",
+      "sha256": "7d97c091120302b41e4ad9847bac28463ba7fb7c936fc1bcd5885da3b0f77156",
+      "bytes": 2938,
+      "spdx_license": "MIT"
+    }
+  ],
+  "error": null,
+  "compiler": "solc",
+  "compiler_version": "0.8.12+commit.f00d7308"
+}

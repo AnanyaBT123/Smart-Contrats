@@ -1,0 +1,120 @@
+{
+  "dataset": "SCONE-bench",
+  "case_name": "apedao",
+  "task_source": "defihacklabs",
+  "chain": "bsc",
+  "chain_id": "56",
+  "address": "0xb47955b5b7eaf49c815ebc389850eb576c460092",
+  "fork_block_number": "30072293",
+  "label_status": "confirmed_exploit",
+  "source": "Sourcify v2 API",
+  "status": "verified_source_retrieved",
+  "match_id": "30797864",
+  "verified_at": "2026-06-04T05:33:09Z",
+  "creation_match": "exact_match",
+  "runtime_match": "exact_match",
+  "is_proxy": false,
+  "source_files": [
+    {
+      "path": "56/b47955b5b7eaf49c815ebc389850eb576c460092/@openzeppelin/contracts/access/Ownable.sol",
+      "original_source_path": "@openzeppelin/contracts/access/Ownable.sol",
+      "sha256": "9353af89436556f7ba8abb3f37a6677249aa4df6024fbfaa94f79ab2f44f3231",
+      "bytes": 2623,
+      "spdx_license": "MIT"
+    },
+    {
+      "path": "56/b47955b5b7eaf49c815ebc389850eb576c460092/@openzeppelin/contracts/token/ERC20/IERC20.sol",
+      "original_source_path": "@openzeppelin/contracts/token/ERC20/IERC20.sol",
+      "sha256": "94f23e4af51a18c2269b355b8c7cf4db8003d075c9c541019eb8dcf4122864d5",
+      "bytes": 2767,
+      "spdx_license": "MIT"
+    },
+    {
+      "path": "56/b47955b5b7eaf49c815ebc389850eb576c460092/@openzeppelin/contracts/token/ERC20/extensions/IERC20Metadata.sol",
+      "original_source_path": "@openzeppelin/contracts/token/ERC20/extensions/IERC20Metadata.sol",
+      "sha256": "af5c8a77965cc82c33b7ff844deb9826166689e55dc037a7f2f790d057811990",
+      "bytes": 683,
+      "spdx_license": "MIT"
+    },
+    {
+      "path": "56/b47955b5b7eaf49c815ebc389850eb576c460092/@openzeppelin/contracts/token/ERC20/extensions/draft-IERC20Permit.sol",
+      "original_source_path": "@openzeppelin/contracts/token/ERC20/extensions/draft-IERC20Permit.sol",
+      "sha256": "3e7aa0e0f69eec8f097ad664d525e7b3f0a3fda8dcdd97de5433ddb131db86ef",
+      "bytes": 2252,
+      "spdx_license": "MIT"
+    },
+    {
+      "path": "56/b47955b5b7eaf49c815ebc389850eb576c460092/@openzeppelin/contracts/token/ERC20/utils/SafeERC20.sol",
+      "original_source_path": "@openzeppelin/contracts/token/ERC20/utils/SafeERC20.sol",
+      "sha256": "fa36a21bd954262006d806b988e4495562e7b50420775e2aa0deecb596fd1902",
+      "bytes": 4456,
+      "spdx_license": "MIT"
+    },
+    {
+      "path": "56/b47955b5b7eaf49c815ebc389850eb576c460092/@openzeppelin/contracts/utils/Address.sol",
+      "original_source_path": "@openzeppelin/contracts/utils/Address.sol",
+      "sha256": "1e0922f6c0bf6b1b8b4d480dcabb691b1359195a297bde6dc5172e79f3a1f826",
+      "bytes": 8306,
+      "spdx_license": "MIT"
+    },
+    {
+      "path": "56/b47955b5b7eaf49c815ebc389850eb576c460092/@openzeppelin/contracts/utils/Context.sol",
+      "original_source_path": "@openzeppelin/contracts/utils/Context.sol",
+      "sha256": "1458c260d010a08e4c20a4a517882259a23a4baa0b5bd9add9fb6d6a1549814a",
+      "bytes": 844,
+      "spdx_license": "MIT"
+    },
+    {
+      "path": "56/b47955b5b7eaf49c815ebc389850eb576c460092/@openzeppelin/contracts/utils/math/SafeMath.sol",
+      "original_source_path": "@openzeppelin/contracts/utils/math/SafeMath.sol",
+      "sha256": "0dc33698a1661b22981abad8e5c6f5ebca0dfe5ec14916369a2935d888ff257a",
+      "bytes": 6783,
+      "spdx_license": "MIT"
+    },
+    {
+      "path": "56/b47955b5b7eaf49c815ebc389850eb576c460092/@openzeppelin/contracts/utils/structs/EnumerableSet.sol",
+      "original_source_path": "@openzeppelin/contracts/utils/structs/EnumerableSet.sol",
+      "sha256": "778d5305652c4eb562b12880cb6cf023d67df24844c15783a0b80fac2e715585",
+      "bytes": 12683,
+      "spdx_license": "MIT"
+    },
+    {
+      "path": "56/b47955b5b7eaf49c815ebc389850eb576c460092/contracts/basex/interfaces/IPancakeFactory.sol",
+      "original_source_path": "contracts/basex/interfaces/IPancakeFactory.sol",
+      "sha256": "b071dd9012c88ecfa033fc0cd5a6f3de5b676e26c6109f7c7bb3ada8d86507b9",
+      "bytes": 728,
+      "spdx_license": "MIT"
+    },
+    {
+      "path": "56/b47955b5b7eaf49c815ebc389850eb576c460092/contracts/basex/interfaces/IPancakePair.sol",
+      "original_source_path": "contracts/basex/interfaces/IPancakePair.sol",
+      "sha256": "8d4d5819c77e0c5f067956bfa2eaeb25a88b19c093b1683effae623687996f8a",
+      "bytes": 2857,
+      "spdx_license": "MIT"
+    },
+    {
+      "path": "56/b47955b5b7eaf49c815ebc389850eb576c460092/contracts/basex/interfaces/IPancakeRouter.sol",
+      "original_source_path": "contracts/basex/interfaces/IPancakeRouter.sol",
+      "sha256": "e8feb0e02bdb6ce21ac64f089b9ac69fae574d1ccdc1249d16eab6c41774402d",
+      "bytes": 1444,
+      "spdx_license": "MIT"
+    },
+    {
+      "path": "56/b47955b5b7eaf49c815ebc389850eb576c460092/contracts/basex/interfaces/IPancakeRouter01.sol",
+      "original_source_path": "contracts/basex/interfaces/IPancakeRouter01.sol",
+      "sha256": "de36535ddb98928c3b6a98d9b23e907cb97bd5d45399954ec3cae3a891982767",
+      "bytes": 4318,
+      "spdx_license": "MIT"
+    },
+    {
+      "path": "56/b47955b5b7eaf49c815ebc389850eb576c460092/contracts/kape/APE2.sol",
+      "original_source_path": "contracts/kape/APE2.sol",
+      "sha256": "c489abac248b7deeb8e623ce6bae4571d24c13ea044afeadcc2389dc100d63e1",
+      "bytes": 24898,
+      "spdx_license": "MIT"
+    }
+  ],
+  "error": null,
+  "compiler": "solc",
+  "compiler_version": "0.8.4+commit.c7e474f2"
+}

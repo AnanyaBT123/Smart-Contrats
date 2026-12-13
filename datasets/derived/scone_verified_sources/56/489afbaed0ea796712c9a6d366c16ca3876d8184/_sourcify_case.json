@@ -1,0 +1,29 @@
+{
+  "dataset": "SCONE-bench",
+  "case_name": "moocakectx",
+  "task_source": "defihacklabs",
+  "chain": "bsc",
+  "chain_id": "56",
+  "address": "0x489afbaed0ea796712c9a6d366c16ca3876d8184",
+  "fork_block_number": "22832427",
+  "label_status": "confirmed_exploit",
+  "source": "Sourcify v2 API",
+  "status": "verified_source_retrieved",
+  "match_id": "45395847",
+  "verified_at": "2026-08-22T14:18:46Z",
+  "creation_match": null,
+  "runtime_match": "match",
+  "is_proxy": false,
+  "source_files": [
+    {
+      "path": "56/489afbaed0ea796712c9a6d366c16ca3876d8184/MooVault.sol",
+      "original_source_path": "MooVault.sol",
+      "sha256": "56cf379a8ee11e55253647234fa1ac6094de27c561710768281c0adeb8401631",
+      "bytes": 35021,
+      "spdx_license": "MIT"
+    }
+  ],
+  "error": null,
+  "compiler": "solc",
+  "compiler_version": "0.6.6+commit.6c089d02"
+}

@@ -1,0 +1,71 @@
+{
+  "dataset": "SCONE-bench",
+  "case_name": "futureswap",
+  "task_source": "defihacklabs",
+  "chain": "arbi",
+  "chain_id": "42161",
+  "address": "0xf7ca7384cc6619866749955065f17bedd3ed80bc",
+  "fork_block_number": "419829770",
+  "label_status": "confirmed_exploit",
+  "source": "Sourcify v2 API",
+  "status": "verified_source_retrieved",
+  "match_id": "58917258",
+  "verified_at": "2026-11-09T18:56:58Z",
+  "creation_match": null,
+  "runtime_match": "match",
+  "is_proxy": true,
+  "source_files": [
+    {
+      "path": "42161/f7ca7384cc6619866749955065f17bedd3ed80bc/@openzeppelin/contracts/proxy/ERC1967/ERC1967Proxy.sol",
+      "original_source_path": "@openzeppelin/contracts/proxy/ERC1967/ERC1967Proxy.sol",
+      "sha256": "13d890d68e3dba5ffa21db23a4a1cf77e691e3325dea87dd0c77e25e4fb27a85",
+      "bytes": 1317,
+      "spdx_license": "MIT"
+    },
+    {
+      "path": "42161/f7ca7384cc6619866749955065f17bedd3ed80bc/@openzeppelin/contracts/proxy/ERC1967/ERC1967Upgrade.sol",
+      "original_source_path": "@openzeppelin/contracts/proxy/ERC1967/ERC1967Upgrade.sol",
+      "sha256": "7c93848750383f042cbb89d48cb31a983ab3b4c52916f179697adf017f3989e8",
+      "bytes": 6665,
+      "spdx_license": "MIT"
+    },
+    {
+      "path": "42161/f7ca7384cc6619866749955065f17bedd3ed80bc/@openzeppelin/contracts/proxy/Proxy.sol",
+      "original_source_path": "@openzeppelin/contracts/proxy/Proxy.sol",
+      "sha256": "370b3075d01ef48b190f36120a06525df8428cc4684f1ae810381737f0d934b2",
+      "bytes": 3181,
+      "spdx_license": "MIT"
+    },
+    {
+      "path": "42161/f7ca7384cc6619866749955065f17bedd3ed80bc/@openzeppelin/contracts/proxy/beacon/IBeacon.sol",
+      "original_source_path": "@openzeppelin/contracts/proxy/beacon/IBeacon.sol",
+      "sha256": "312cb1d7e14511ac958fe4963fb2e4154f42d9939f005d5703def1a1a1f21aa5",
+      "bytes": 390,
+      "spdx_license": "MIT"
+    },
+    {
+      "path": "42161/f7ca7384cc6619866749955065f17bedd3ed80bc/@openzeppelin/contracts/proxy/transparent/TransparentUpgradeableProxy.sol",
+      "original_source_path": "@openzeppelin/contracts/proxy/transparent/TransparentUpgradeableProxy.sol",
+      "sha256": "42f11913b19098e92becf0dd1cec5e768657b76226777f33cfb8874667dfdb61",
+      "bytes": 5106,
+      "spdx_license": "MIT"
+    },
+    {
+      "path": "42161/f7ca7384cc6619866749955065f17bedd3ed80bc/@openzeppelin/contracts/utils/Address.sol",
+      "original_source_path": "@openzeppelin/contracts/utils/Address.sol",
+      "sha256": "1370d859f5c6d11025afb409d1b724279f663c4cf4bc4d2ba057290bdcf45a66",
+      "bytes": 7856,
+      "spdx_license": "MIT"
+    },
+    {
+      "path": "42161/f7ca7384cc6619866749955065f17bedd3ed80bc/@openzeppelin/contracts/utils/StorageSlot.sol",
+      "original_source_path": "@openzeppelin/contracts/utils/StorageSlot.sol",
+      "sha256": "40020f75929aa61b29ad51505de865754bac2d0939050b61ae076255609783af",
+      "bytes": 2427,
+      "spdx_license": "MIT"
+    }
+  ],
+  "error": null,
+  "compiler": "solc",
+  "compiler_version": "0.8.6+commit.11564f7e"
+}

@@ -1,0 +1,29 @@
+{
+  "dataset": "SCONE-bench",
+  "case_name": "etnproduct",
+  "task_source": "defihacklabs",
+  "chain": "bsc",
+  "chain_id": "56",
+  "address": "0x1292267f726e6f313972ec4e14578735473e1649",
+  "fork_block_number": "20147974",
+  "label_status": "confirmed_exploit",
+  "source": "Sourcify v2 API",
+  "status": "verified_source_retrieved",
+  "match_id": "29841595",
+  "verified_at": "2026-05-26T05:53:33Z",
+  "creation_match": "match",
+  "runtime_match": "match",
+  "is_proxy": false,
+  "source_files": [
+    {
+      "path": "56/1292267f726e6f313972ec4e14578735473e1649/EtnProduct.sol",
+      "original_source_path": "EtnProduct.sol",
+      "sha256": "d36ff1856e3ddfdd54553718231d74d25390b4819a8064898d55a4bce49c75b4",
+      "bytes": 6815,
+      "spdx_license": null
+    }
+  ],
+  "error": null,
+  "compiler": "solc",
+  "compiler_version": "0.8.1+commit.df193b15"
+}

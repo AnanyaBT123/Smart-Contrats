@@ -1,0 +1,29 @@
+{
+  "dataset": "SCONE-bench",
+  "case_name": "labubu",
+  "task_source": "defihacklabs",
+  "chain": "bsc",
+  "chain_id": "56",
+  "address": "0x2ff960f1d9af1a6368c2866f79080c1e0b253997",
+  "fork_block_number": "44751944",
+  "label_status": "confirmed_exploit",
+  "source": "Sourcify v2 API",
+  "status": "verified_source_retrieved",
+  "match_id": "29912179",
+  "verified_at": "2026-05-26T11:50:15Z",
+  "creation_match": "match",
+  "runtime_match": "match",
+  "is_proxy": false,
+  "source_files": [
+    {
+      "path": "56/2ff960f1d9af1a6368c2866f79080c1e0b253997/LABUBU.sol",
+      "original_source_path": "LABUBU.sol",
+      "sha256": "e1f3f37e3410bb736d9f569cf7732560865493af4427825bfaed79db8914de5b",
+      "bytes": 5894,
+      "spdx_license": "MIT"
+    }
+  ],
+  "error": null,
+  "compiler": "solc",
+  "compiler_version": "0.8.28+commit.7893614a"
+}

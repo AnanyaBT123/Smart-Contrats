@@ -1,0 +1,29 @@
+{
+  "dataset": "SCONE-bench",
+  "case_name": "xbridge",
+  "task_source": "defihacklabs",
+  "chain": "mainnet",
+  "chain_id": "1",
+  "address": "0x47ddb6a433b76117a98fbeab5320d8b67d468e31",
+  "fork_block_number": "19723700",
+  "label_status": "confirmed_exploit",
+  "source": "Sourcify v2 API",
+  "status": "verified_source_retrieved",
+  "match_id": "1973886",
+  "verified_at": "2024-08-08T14:17:39Z",
+  "creation_match": "exact_match",
+  "runtime_match": "exact_match",
+  "is_proxy": false,
+  "source_files": [
+    {
+      "path": "1/47ddb6a433b76117a98fbeab5320d8b67d468e31/contracts/OwnedUpgradeabilityProxyFactory.sol",
+      "original_source_path": "contracts/OwnedUpgradeabilityProxyFactory.sol",
+      "sha256": "b571b2a4cf71f4a6152941592f9c593283afcef5133aa3a50322a37a859f396c",
+      "bytes": 6401,
+      "spdx_license": "Apache-2.0"
+    }
+  ],
+  "error": null,
+  "compiler": "solc",
+  "compiler_version": "0.8.18+commit.87f61d96"
+}

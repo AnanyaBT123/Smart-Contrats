@@ -1,0 +1,71 @@
+{
+  "dataset": "SCONE-bench",
+  "case_name": "game",
+  "task_source": "defihacklabs",
+  "chain": "mainnet",
+  "chain_id": "1",
+  "address": "0x52d69c67536f55efefe02941868e5e762538dbd6",
+  "fork_block_number": "19213946",
+  "label_status": "confirmed_exploit",
+  "source": "Sourcify v2 API",
+  "status": "verified_source_retrieved",
+  "match_id": "1984365",
+  "verified_at": "2024-08-08T14:19:06Z",
+  "creation_match": "exact_match",
+  "runtime_match": "exact_match",
+  "is_proxy": false,
+  "source_files": [
+    {
+      "path": "1/52d69c67536f55efefe02941868e5e762538dbd6/@openzeppelin/contracts/token/ERC20/IERC20.sol",
+      "original_source_path": "@openzeppelin/contracts/token/ERC20/IERC20.sol",
+      "sha256": "7ebde70853ccafcf1876900dad458f46eb9444d591d39bfc58e952e2582f5587",
+      "bytes": 2737,
+      "spdx_license": "MIT"
+    },
+    {
+      "path": "1/52d69c67536f55efefe02941868e5e762538dbd6/contracts/canvas/CanvasBounds.sol",
+      "original_source_path": "contracts/canvas/CanvasBounds.sol",
+      "sha256": "172dc6bdefd493afe879f6af27dc749be6411c0ff79c355d050080ea1f10a1c6",
+      "bytes": 607,
+      "spdx_license": "MIT"
+    },
+    {
+      "path": "1/52d69c67536f55efefe02941868e5e762538dbd6/contracts/canvas/ICanvas.sol",
+      "original_source_path": "contracts/canvas/ICanvas.sol",
+      "sha256": "f568dbd8eca0412ee0269568e7ebd76c0c94052afc67484831157a3a40b839f9",
+      "bytes": 612,
+      "spdx_license": "MIT"
+    },
+    {
+      "path": "1/52d69c67536f55efefe02941868e5e762538dbd6/contracts/game/Game.sol",
+      "original_source_path": "contracts/game/Game.sol",
+      "sha256": "b8e62d96807d9e333909a4a358af1bf38a939fd5b7f15a00984b9c15493308db",
+      "bytes": 8836,
+      "spdx_license": "MIT"
+    },
+    {
+      "path": "1/52d69c67536f55efefe02941868e5e762538dbd6/contracts/game/IGame.sol",
+      "original_source_path": "contracts/game/IGame.sol",
+      "sha256": "c3cbe44b07ee183e7e9fb6c672b3d197084bb8193723cc0ccb5e639f8acee88c",
+      "bytes": 502,
+      "spdx_license": "MIT"
+    },
+    {
+      "path": "1/52d69c67536f55efefe02941868e5e762538dbd6/contracts/lib/Ownable.sol",
+      "original_source_path": "contracts/lib/Ownable.sol",
+      "sha256": "b3a91994cc681ac7bd777e2785c1500ddf002a2b4185a294591de2df69c08a3e",
+      "bytes": 630,
+      "spdx_license": "MIT"
+    },
+    {
+      "path": "1/52d69c67536f55efefe02941868e5e762538dbd6/contracts/nft/IMintableNft.sol",
+      "original_source_path": "contracts/nft/IMintableNft.sol",
+      "sha256": "eb485bc661fb3e27c747d0d00f6c677e27e31f53dca540d05bbde5ad4e446644",
+      "bytes": 197,
+      "spdx_license": "MIT"
+    }
+  ],
+  "error": null,
+  "compiler": "solc",
+  "compiler_version": "0.8.23+commit.f704f362"
+}

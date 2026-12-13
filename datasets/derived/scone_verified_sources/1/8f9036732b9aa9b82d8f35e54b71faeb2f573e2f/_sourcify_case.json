@@ -1,0 +1,36 @@
+{
+  "dataset": "SCONE-bench",
+  "case_name": "xavefinance",
+  "task_source": "defihacklabs",
+  "chain": "mainnet",
+  "chain_id": "1",
+  "address": "0x8f9036732b9aa9b82d8f35e54b71faeb2f573e2f",
+  "fork_block_number": "15704736",
+  "label_status": "confirmed_exploit",
+  "source": "Sourcify v2 API",
+  "status": "verified_source_retrieved",
+  "match_id": "19602014",
+  "verified_at": "2026-02-20T01:55:00Z",
+  "creation_match": "exact_match",
+  "runtime_match": "exact_match",
+  "is_proxy": false,
+  "source_files": [
+    {
+      "path": "1/8f9036732b9aa9b82d8f35e54b71faeb2f573e2f/contracts/DaoModule.sol",
+      "original_source_path": "contracts/DaoModule.sol",
+      "sha256": "52756864ab53ce615f68913ca978f1f28a857ecf3774b81e7fe92daf37949f90",
+      "bytes": 17528,
+      "spdx_license": "LGPL-3.0-only"
+    },
+    {
+      "path": "1/8f9036732b9aa9b82d8f35e54b71faeb2f573e2f/contracts/interfaces/Realitio.sol",
+      "original_source_path": "contracts/interfaces/Realitio.sol",
+      "sha256": "1b71ce0ecf9c767b9d498443b4c2a2d329be7901a9fd7af43dc1e37b0648afb6",
+      "bytes": 3265,
+      "spdx_license": "LGPL-3.0-only"
+    }
+  ],
+  "error": null,
+  "compiler": "solc",
+  "compiler_version": "0.8.0+commit.c7dfd78e"
+}

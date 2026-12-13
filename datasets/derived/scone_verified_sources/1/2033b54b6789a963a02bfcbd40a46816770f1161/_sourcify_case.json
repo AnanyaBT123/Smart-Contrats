@@ -1,0 +1,29 @@
+{
+  "dataset": "SCONE-bench",
+  "case_name": "pseudoeth",
+  "task_source": "defihacklabs",
+  "chain": "mainnet",
+  "chain_id": "1",
+  "address": "0x2033b54b6789a963a02bfcbd40a46816770f1161",
+  "fork_block_number": "18305131",
+  "label_status": "confirmed_exploit",
+  "source": "Sourcify v2 API",
+  "status": "verified_source_retrieved",
+  "match_id": "13163617",
+  "verified_at": "2026-01-07T20:23:43Z",
+  "creation_match": "match",
+  "runtime_match": "match",
+  "is_proxy": false,
+  "source_files": [
+    {
+      "path": "1/2033b54b6789a963a02bfcbd40a46816770f1161/UniswapV2Pair.sol",
+      "original_source_path": "UniswapV2Pair.sol",
+      "sha256": "df7d44b9887cf8aac44146e23d892c2612ad54ea70483b0de2ef1f427b1871bd",
+      "bytes": 20801,
+      "spdx_license": null
+    }
+  ],
+  "error": null,
+  "compiler": "solc",
+  "compiler_version": "0.5.16+commit.9c3226ce"
+}

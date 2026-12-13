@@ -1,0 +1,932 @@
+{
+  "dataset": "SCONE-bench",
+  "case_name": "size_credit",
+  "task_source": "defihacklabs",
+  "chain": "mainnet",
+  "chain_id": "1",
+  "address": "0xf4a21ac7e51d17a0e1c8b59f7a98bb7a97806f14",
+  "fork_block_number": "23145763",
+  "label_status": "confirmed_exploit",
+  "source": "Sourcify v2 API",
+  "status": "verified_source_retrieved",
+  "match_id": "16396077",
+  "verified_at": "2026-02-03T00:46:17Z",
+  "creation_match": "exact_match",
+  "runtime_match": "exact_match",
+  "is_proxy": false,
+  "source_files": [
+    {
+      "path": "1/f4a21ac7e51d17a0e1c8b59f7a98bb7a97806f14/lib/size-solidity/lib/aave-v3-core/contracts/dependencies/openzeppelin/contracts/IERC20.sol",
+      "original_source_path": "lib/size-solidity/lib/aave-v3-core/contracts/dependencies/openzeppelin/contracts/IERC20.sol",
+      "sha256": "759a199d2ea04216c994204e46efe2bc561b2553ba65e3d2a9cb8c55e2c2a7a9",
+      "bytes": 2578,
+      "spdx_license": "AGPL-3.0"
+    },
+    {
+      "path": "1/f4a21ac7e51d17a0e1c8b59f7a98bb7a97806f14/lib/size-solidity/lib/aave-v3-core/contracts/interfaces/IAToken.sol",
+      "original_source_path": "lib/size-solidity/lib/aave-v3-core/contracts/interfaces/IAToken.sol",
+      "sha256": "733f1d6bb69f95d7a67b2eab85df53f25f63c7de109b673de7159d235488e127",
+      "bytes": 5469,
+      "spdx_license": "AGPL-3.0"
+    },
+    {
+      "path": "1/f4a21ac7e51d17a0e1c8b59f7a98bb7a97806f14/lib/size-solidity/lib/aave-v3-core/contracts/interfaces/IAaveIncentivesController.sol",
+      "original_source_path": "lib/size-solidity/lib/aave-v3-core/contracts/interfaces/IAaveIncentivesController.sol",
+      "sha256": "32b0077aa798eb53a41c058e4198d88a8701b8845e4cf959384e0f87cdd82c98",
+      "bytes": 847,
+      "spdx_license": "AGPL-3.0"
+    },
+    {
+      "path": "1/f4a21ac7e51d17a0e1c8b59f7a98bb7a97806f14/lib/size-solidity/lib/aave-v3-core/contracts/interfaces/IInitializableAToken.sol",
+      "original_source_path": "lib/size-solidity/lib/aave-v3-core/contracts/interfaces/IInitializableAToken.sol",
+      "sha256": "a5c0f77b8803344e1b74bb6a675e95a7d88a2fe61b32f10bbc5f1da77de577b1",
+      "bytes": 2041,
+      "spdx_license": "AGPL-3.0"
+    },
+    {
+      "path": "1/f4a21ac7e51d17a0e1c8b59f7a98bb7a97806f14/lib/size-solidity/lib/aave-v3-core/contracts/interfaces/IPool.sol",
+      "original_source_path": "lib/size-solidity/lib/aave-v3-core/contracts/interfaces/IPool.sol",
+      "sha256": "d708ba2c3cf29fe81083b7b8127ef61b7d750dc017399ebaa2951d6f61a93dda",
+      "bytes": 32693,
+      "spdx_license": "AGPL-3.0"
+    },
+    {
+      "path": "1/f4a21ac7e51d17a0e1c8b59f7a98bb7a97806f14/lib/size-solidity/lib/aave-v3-core/contracts/interfaces/IPoolAddressesProvider.sol",
+      "original_source_path": "lib/size-solidity/lib/aave-v3-core/contracts/interfaces/IPoolAddressesProvider.sol",
+      "sha256": "419371fd89901f852ad2e6ed2a043c88db00f73394266857ece39e769e2242e4",
+      "bytes": 8215,
+      "spdx_license": "AGPL-3.0"
+    },
+    {
+      "path": "1/f4a21ac7e51d17a0e1c8b59f7a98bb7a97806f14/lib/size-solidity/lib/aave-v3-core/contracts/interfaces/IScaledBalanceToken.sol",
+      "original_source_path": "lib/size-solidity/lib/aave-v3-core/contracts/interfaces/IScaledBalanceToken.sol",
+      "sha256": "6dbe39f0e2e0855e1fe4d8944a068b365d19132d817e38352011ce865448fc21",
+      "bytes": 2740,
+      "spdx_license": "AGPL-3.0"
+    },
+    {
+      "path": "1/f4a21ac7e51d17a0e1c8b59f7a98bb7a97806f14/lib/size-solidity/lib/aave-v3-core/contracts/protocol/libraries/math/WadRayMath.sol",
+      "original_source_path": "lib/size-solidity/lib/aave-v3-core/contracts/protocol/libraries/math/WadRayMath.sol",
+      "sha256": "fae5b995ec613cc213050c99ea6352c9c18ceebba106d03b1726cfa8f1f0124e",
+      "bytes": 4151,
+      "spdx_license": "BUSL-1.1"
+    },
+    {
+      "path": "1/f4a21ac7e51d17a0e1c8b59f7a98bb7a97806f14/lib/size-solidity/lib/aave-v3-core/contracts/protocol/libraries/types/DataTypes.sol",
+      "original_source_path": "lib/size-solidity/lib/aave-v3-core/contracts/protocol/libraries/types/DataTypes.sol",
+      "sha256": "76d90509a0e359b071acd82729c76a406d63f23cfdcc1d60001b939c61efe4a1",
+      "bytes": 7369,
+      "spdx_license": "BUSL-1.1"
+    },
+    {
+      "path": "1/f4a21ac7e51d17a0e1c8b59f7a98bb7a97806f14/lib/size-solidity/lib/chainlink/contracts/src/v0.8/interfaces/AggregatorV3Interface.sol",
+      "original_source_path": "lib/size-solidity/lib/chainlink/contracts/src/v0.8/interfaces/AggregatorV3Interface.sol",
+      "sha256": "62d0c0c753b724d3450723960ca4d256a16613a8c50ca42755610a951b772c7d",
+      "bytes": 592,
+      "spdx_license": "MIT"
+    },
+    {
+      "path": "1/f4a21ac7e51d17a0e1c8b59f7a98bb7a97806f14/lib/size-solidity/lib/openzeppelin-contracts-upgradeable/contracts/access/Ownable2StepUpgradeable.sol",
+      "original_source_path": "lib/size-solidity/lib/openzeppelin-contracts-upgradeable/contracts/access/Ownable2StepUpgradeable.sol",
+      "sha256": "6c12fae191c6b21e13bb6f44779fc068e1f05cbd302800d07cef858bdcb98a97",
+      "bytes": 3006,
+      "spdx_license": "MIT"
+    },
+    {
+      "path": "1/f4a21ac7e51d17a0e1c8b59f7a98bb7a97806f14/lib/size-solidity/lib/openzeppelin-contracts-upgradeable/contracts/access/OwnableUpgradeable.sol",
+      "original_source_path": "lib/size-solidity/lib/openzeppelin-contracts-upgradeable/contracts/access/OwnableUpgradeable.sol",
+      "sha256": "9247b9ad7939d23990dbdc9274917c3762ffb37e5137ef7bbfcc2e2fba1b8dd2",
+      "bytes": 4025,
+      "spdx_license": "MIT"
+    },
+    {
+      "path": "1/f4a21ac7e51d17a0e1c8b59f7a98bb7a97806f14/lib/size-solidity/lib/openzeppelin-contracts-upgradeable/contracts/proxy/utils/Initializable.sol",
+      "original_source_path": "lib/size-solidity/lib/openzeppelin-contracts-upgradeable/contracts/proxy/utils/Initializable.sol",
+      "sha256": "a8b7eafa0fdc7cb5a644c8c61a8e4c51e031d5e1e6f268f72dbe18b768ead56e",
+      "bytes": 8910,
+      "spdx_license": "MIT"
+    },
+    {
+      "path": "1/f4a21ac7e51d17a0e1c8b59f7a98bb7a97806f14/lib/size-solidity/lib/openzeppelin-contracts-upgradeable/contracts/proxy/utils/UUPSUpgradeable.sol",
+      "original_source_path": "lib/size-solidity/lib/openzeppelin-contracts-upgradeable/contracts/proxy/utils/UUPSUpgradeable.sol",
+      "sha256": "da01ed1f405af955a840cdbf698547faf0d607b49e338cdcad47ad615159d82f",
+      "bytes": 6593,
+      "spdx_license": "MIT"
+    },
+    {
+      "path": "1/f4a21ac7e51d17a0e1c8b59f7a98bb7a97806f14/lib/size-solidity/lib/openzeppelin-contracts-upgradeable/contracts/utils/ContextUpgradeable.sol",
+      "original_source_path": "lib/size-solidity/lib/openzeppelin-contracts-upgradeable/contracts/utils/ContextUpgradeable.sol",
+      "sha256": "a08e16324da33a9d666dc07a22ae58031c242a3869f6808e55b4b82fc70cb209",
+      "bytes": 1194,
+      "spdx_license": "MIT"
+    },
+    {
+      "path": "1/f4a21ac7e51d17a0e1c8b59f7a98bb7a97806f14/lib/size-solidity/lib/openzeppelin-contracts/contracts/access/Ownable.sol",
+      "original_source_path": "lib/size-solidity/lib/openzeppelin-contracts/contracts/access/Ownable.sol",
+      "sha256": "38578bd71c0a909840e67202db527cc6b4e6b437e0f39f0c909da32c1e30cb81",
+      "bytes": 3102,
+      "spdx_license": "MIT"
+    },
+    {
+      "path": "1/f4a21ac7e51d17a0e1c8b59f7a98bb7a97806f14/lib/size-solidity/lib/openzeppelin-contracts/contracts/interfaces/IERC20Metadata.sol",
+      "original_source_path": "lib/size-solidity/lib/openzeppelin-contracts/contracts/interfaces/IERC20Metadata.sol",
+      "sha256": "5fb70a9fa6d8e6193c557ea59dd18415bfe7facdf93fcf8ca1a415a9b7ff6706",
+      "bytes": 216,
+      "spdx_license": "MIT"
+    },
+    {
+      "path": "1/f4a21ac7e51d17a0e1c8b59f7a98bb7a97806f14/lib/size-solidity/lib/openzeppelin-contracts/contracts/interfaces/draft-IERC1822.sol",
+      "original_source_path": "lib/size-solidity/lib/openzeppelin-contracts/contracts/interfaces/draft-IERC1822.sol",
+      "sha256": "7bfe4dbf903e34b1dc61da3e27c33d601dcc496dcaf989dc6d2af610e24a145f",
+      "bytes": 880,
+      "spdx_license": "MIT"
+    },
+    {
+      "path": "1/f4a21ac7e51d17a0e1c8b59f7a98bb7a97806f14/lib/size-solidity/lib/openzeppelin-contracts/contracts/interfaces/draft-IERC6093.sol",
+      "original_source_path": "lib/size-solidity/lib/openzeppelin-contracts/contracts/interfaces/draft-IERC6093.sol",
+      "sha256": "4aea87243e6de38804bf8737bf86f750443d3b5e63dd0fd0b7ad92f77cdbd3e3",
+      "bytes": 6532,
+      "spdx_license": "MIT"
+    },
+    {
+      "path": "1/f4a21ac7e51d17a0e1c8b59f7a98bb7a97806f14/lib/size-solidity/lib/openzeppelin-contracts/contracts/proxy/ERC1967/ERC1967Utils.sol",
+      "original_source_path": "lib/size-solidity/lib/openzeppelin-contracts/contracts/proxy/ERC1967/ERC1967Utils.sol",
+      "sha256": "8850e97f15234cf93d7d1828b6289aeda7fa7167b3550b2f2a9713c8e2cecc80",
+      "bytes": 6723,
+      "spdx_license": "MIT"
+    },
+    {
+      "path": "1/f4a21ac7e51d17a0e1c8b59f7a98bb7a97806f14/lib/size-solidity/lib/openzeppelin-contracts/contracts/proxy/beacon/IBeacon.sol",
+      "original_source_path": "lib/size-solidity/lib/openzeppelin-contracts/contracts/proxy/beacon/IBeacon.sol",
+      "sha256": "422eabc0e645e24c3a52898f6255b349323b013544a3ebdc4b2d3f7fc5bb7e9e",
+      "bytes": 472,
+      "spdx_license": "MIT"
+    },
+    {
+      "path": "1/f4a21ac7e51d17a0e1c8b59f7a98bb7a97806f14/lib/size-solidity/lib/openzeppelin-contracts/contracts/token/ERC20/ERC20.sol",
+      "original_source_path": "lib/size-solidity/lib/openzeppelin-contracts/contracts/token/ERC20/ERC20.sol",
+      "sha256": "2d874da1c1478ed22a2d30dcf1a6ec0d09a13f897ca680d55fb49fbcc0e0c5b1",
+      "bytes": 11143,
+      "spdx_license": "MIT"
+    },
+    {
+      "path": "1/f4a21ac7e51d17a0e1c8b59f7a98bb7a97806f14/lib/size-solidity/lib/openzeppelin-contracts/contracts/token/ERC20/IERC20.sol",
+      "original_source_path": "lib/size-solidity/lib/openzeppelin-contracts/contracts/token/ERC20/IERC20.sol",
+      "sha256": "6f2faae462e286e24e091d7718575179644dc60e79936ef0c92e2d1ab3ca3cee",
+      "bytes": 2779,
+      "spdx_license": "MIT"
+    },
+    {
+      "path": "1/f4a21ac7e51d17a0e1c8b59f7a98bb7a97806f14/lib/size-solidity/lib/openzeppelin-contracts/contracts/token/ERC20/extensions/IERC20Metadata.sol",
+      "original_source_path": "lib/size-solidity/lib/openzeppelin-contracts/contracts/token/ERC20/extensions/IERC20Metadata.sol",
+      "sha256": "1d079c20a192a135308e99fa5515c27acfbb071e6cdb0913b13634e630865939",
+      "bytes": 683,
+      "spdx_license": "MIT"
+    },
+    {
+      "path": "1/f4a21ac7e51d17a0e1c8b59f7a98bb7a97806f14/lib/size-solidity/lib/openzeppelin-contracts/contracts/token/ERC20/extensions/IERC20Permit.sol",
+      "original_source_path": "lib/size-solidity/lib/openzeppelin-contracts/contracts/token/ERC20/extensions/IERC20Permit.sol",
+      "sha256": "912509e0e9bf74e0f8a8c92d031b5b26d2d35c6d4abf3f56251be1ea9ca946bf",
+      "bytes": 3803,
+      "spdx_license": "MIT"
+    },
+    {
+      "path": "1/f4a21ac7e51d17a0e1c8b59f7a98bb7a97806f14/lib/size-solidity/lib/openzeppelin-contracts/contracts/token/ERC20/utils/SafeERC20.sol",
+      "original_source_path": "lib/size-solidity/lib/openzeppelin-contracts/contracts/token/ERC20/utils/SafeERC20.sol",
+      "sha256": "471157c89111d7b9eab456b53ebe9042bc69504a64cb5cc980d38da9103379ae",
+      "bytes": 5770,
+      "spdx_license": "MIT"
+    },
+    {
+      "path": "1/f4a21ac7e51d17a0e1c8b59f7a98bb7a97806f14/lib/size-solidity/lib/openzeppelin-contracts/contracts/utils/Address.sol",
+      "original_source_path": "lib/size-solidity/lib/openzeppelin-contracts/contracts/utils/Address.sol",
+      "sha256": "b3710b1712637eb8c0df81912da3450da6ff67b0b3ed18146b033ed15b1aa3b9",
+      "bytes": 6262,
+      "spdx_license": "MIT"
+    },
+    {
+      "path": "1/f4a21ac7e51d17a0e1c8b59f7a98bb7a97806f14/lib/size-solidity/lib/openzeppelin-contracts/contracts/utils/Context.sol",
+      "original_source_path": "lib/size-solidity/lib/openzeppelin-contracts/contracts/utils/Context.sol",
+      "sha256": "847fda5460fee70f56f4200f59b82ae622bb03c79c77e67af010e31b7e2cc5b6",
+      "bytes": 963,
+      "spdx_license": "MIT"
+    },
+    {
+      "path": "1/f4a21ac7e51d17a0e1c8b59f7a98bb7a97806f14/lib/size-solidity/lib/openzeppelin-contracts/contracts/utils/StorageSlot.sol",
+      "original_source_path": "lib/size-solidity/lib/openzeppelin-contracts/contracts/utils/StorageSlot.sol",
+      "sha256": "b4a5fb7ab93bfeda06509eafbd5f71fde0e0de84b6d9129553bd535a42166c15",
+      "bytes": 3931,
+      "spdx_license": "MIT"
+    },
+    {
+      "path": "1/f4a21ac7e51d17a0e1c8b59f7a98bb7a97806f14/lib/size-solidity/lib/openzeppelin-contracts/contracts/utils/Strings.sol",
+      "original_source_path": "lib/size-solidity/lib/openzeppelin-contracts/contracts/utils/Strings.sol",
+      "sha256": "0519199dbc635f98ce2e4537986604ee618bca665c65e9a1738702dfacf72010",
+      "bytes": 3099,
+      "spdx_license": "MIT"
+    },
+    {
+      "path": "1/f4a21ac7e51d17a0e1c8b59f7a98bb7a97806f14/lib/size-solidity/lib/openzeppelin-contracts/contracts/utils/math/Math.sol",
+      "original_source_path": "lib/size-solidity/lib/openzeppelin-contracts/contracts/utils/math/Math.sol",
+      "sha256": "a6ee779fc42e6bf01b5e6a963065706e882b016affbedfd8be19a71ea48e6e15",
+      "bytes": 15118,
+      "spdx_license": "MIT"
+    },
+    {
+      "path": "1/f4a21ac7e51d17a0e1c8b59f7a98bb7a97806f14/lib/size-solidity/lib/openzeppelin-contracts/contracts/utils/math/SafeCast.sol",
+      "original_source_path": "lib/size-solidity/lib/openzeppelin-contracts/contracts/utils/math/SafeCast.sol",
+      "sha256": "089488198de38548e4e8ee7940d307f18396e5b295de5bca7ff7567fd4142cc3",
+      "bytes": 34692,
+      "spdx_license": "MIT"
+    },
+    {
+      "path": "1/f4a21ac7e51d17a0e1c8b59f7a98bb7a97806f14/lib/size-solidity/lib/openzeppelin-contracts/contracts/utils/math/SignedMath.sol",
+      "original_source_path": "lib/size-solidity/lib/openzeppelin-contracts/contracts/utils/math/SignedMath.sol",
+      "sha256": "768c28e3a33c3312e57ae8a1caaec2893bc89ac6e386621de018f85e9a2d6e99",
+      "bytes": 1264,
+      "spdx_license": "MIT"
+    },
+    {
+      "path": "1/f4a21ac7e51d17a0e1c8b59f7a98bb7a97806f14/lib/size-solidity/lib/pendle-core-v2-public/contracts/core/Market/MarketMathCore.sol",
+      "original_source_path": "lib/size-solidity/lib/pendle-core-v2-public/contracts/core/Market/MarketMathCore.sol",
+      "sha256": "84fa551073890bc5c8ade04f726ce4db429cb139d1d8a85f94c9518ab7e391cf",
+      "bytes": 15521,
+      "spdx_license": "GPL-3.0-or-later"
+    },
+    {
+      "path": "1/f4a21ac7e51d17a0e1c8b59f7a98bb7a97806f14/lib/size-solidity/lib/pendle-core-v2-public/contracts/core/StandardizedYield/PYIndex.sol",
+      "original_source_path": "lib/size-solidity/lib/pendle-core-v2-public/contracts/core/StandardizedYield/PYIndex.sol",
+      "sha256": "f0d61b02516457e4f93d9e92962b0d29af548b3038a6cc59252a62f7eeadc44e",
+      "bytes": 1919,
+      "spdx_license": "GPL-3.0-or-later"
+    },
+    {
+      "path": "1/f4a21ac7e51d17a0e1c8b59f7a98bb7a97806f14/lib/size-solidity/lib/pendle-core-v2-public/contracts/core/StandardizedYield/SYUtils.sol",
+      "original_source_path": "lib/size-solidity/lib/pendle-core-v2-public/contracts/core/StandardizedYield/SYUtils.sol",
+      "sha256": "25af0a883e174b713a88296b97998bb323ab79356d65cb50f3c7adcef91158c3",
+      "bytes": 785,
+      "spdx_license": "GPL-3.0-or-later"
+    },
+    {
+      "path": "1/f4a21ac7e51d17a0e1c8b59f7a98bb7a97806f14/lib/size-solidity/lib/pendle-core-v2-public/contracts/core/libraries/Errors.sol",
+      "original_source_path": "lib/size-solidity/lib/pendle-core-v2-public/contracts/core/libraries/Errors.sol",
+      "sha256": "b8a61698cb6a3605864e8d9ca612e9ab822d31619fd3419690e16b8c274b578a",
+      "bytes": 7604,
+      "spdx_license": "GPL-3.0-or-later"
+    },
+    {
+      "path": "1/f4a21ac7e51d17a0e1c8b59f7a98bb7a97806f14/lib/size-solidity/lib/pendle-core-v2-public/contracts/core/libraries/MiniHelpers.sol",
+      "original_source_path": "lib/size-solidity/lib/pendle-core-v2-public/contracts/core/libraries/MiniHelpers.sol",
+      "sha256": "2e1e0aaa04ee0a276ca03b941e688a40768c1db0af383169f33a94ec1ad04390",
+      "bytes": 531,
+      "spdx_license": "GPL-3.0-or-later"
+    },
+    {
+      "path": "1/f4a21ac7e51d17a0e1c8b59f7a98bb7a97806f14/lib/size-solidity/lib/pendle-core-v2-public/contracts/core/libraries/math/LogExpMath.sol",
+      "original_source_path": "lib/size-solidity/lib/pendle-core-v2-public/contracts/core/libraries/math/LogExpMath.sol",
+      "sha256": "de0ab51ddd7635d45856217d49bc4c58644f0ed2394ae26fc68426d35dd5c195",
+      "bytes": 21389,
+      "spdx_license": "GPL-3.0-or-later"
+    },
+    {
+      "path": "1/f4a21ac7e51d17a0e1c8b59f7a98bb7a97806f14/lib/size-solidity/lib/pendle-core-v2-public/contracts/core/libraries/math/PMath.sol",
+      "original_source_path": "lib/size-solidity/lib/pendle-core-v2-public/contracts/core/libraries/math/PMath.sol",
+      "sha256": "daeeff21cfb3a24a0e5569d7a2e93725a70d759037f29ce05520241000e21cbe",
+      "bytes": 7081,
+      "spdx_license": "GPL-3.0-or-later"
+    },
+    {
+      "path": "1/f4a21ac7e51d17a0e1c8b59f7a98bb7a97806f14/lib/size-solidity/lib/pendle-core-v2-public/contracts/interfaces/IPActionAddRemoveLiqV3.sol",
+      "original_source_path": "lib/size-solidity/lib/pendle-core-v2-public/contracts/interfaces/IPActionAddRemoveLiqV3.sol",
+      "sha256": "7b0d7edced6ab0d7d8fa61efabd362c299d21996742b69b1644d19854d15bff1",
+      "bytes": 3628,
+      "spdx_license": "GPL-3.0-or-later"
+    },
+    {
+      "path": "1/f4a21ac7e51d17a0e1c8b59f7a98bb7a97806f14/lib/size-solidity/lib/pendle-core-v2-public/contracts/interfaces/IPActionCallbackV3.sol",
+      "original_source_path": "lib/size-solidity/lib/pendle-core-v2-public/contracts/interfaces/IPActionCallbackV3.sol",
+      "sha256": "605c16bb0724c8a5a3fa1316e2b838ec2993bf62814a8d8dd834d1447ffdbcc3",
+      "bytes": 217,
+      "spdx_license": "GPL-3.0-or-later"
+    },
+    {
+      "path": "1/f4a21ac7e51d17a0e1c8b59f7a98bb7a97806f14/lib/size-solidity/lib/pendle-core-v2-public/contracts/interfaces/IPActionMiscV3.sol",
+      "original_source_path": "lib/size-solidity/lib/pendle-core-v2-public/contracts/interfaces/IPActionMiscV3.sol",
+      "sha256": "baa6109563e1117394ba35b12f3daa6ee6b10db9a5ec494b4cb2e74afb784ff9",
+      "bytes": 4217,
+      "spdx_license": "GPL-3.0-or-later"
+    },
+    {
+      "path": "1/f4a21ac7e51d17a0e1c8b59f7a98bb7a97806f14/lib/size-solidity/lib/pendle-core-v2-public/contracts/interfaces/IPActionSimple.sol",
+      "original_source_path": "lib/size-solidity/lib/pendle-core-v2-public/contracts/interfaces/IPActionSimple.sol",
+      "sha256": "9d37eb485af22efca1ebb0aef97317e236b67a4a73d9cbb22a3d8cc6c603f0c6",
+      "bytes": 2095,
+      "spdx_license": "GPL-3.0-or-later"
+    },
+    {
+      "path": "1/f4a21ac7e51d17a0e1c8b59f7a98bb7a97806f14/lib/size-solidity/lib/pendle-core-v2-public/contracts/interfaces/IPActionStorageV4.sol",
+      "original_source_path": "lib/size-solidity/lib/pendle-core-v2-public/contracts/interfaces/IPActionStorageV4.sol",
+      "sha256": "6634afde35d03cdcd24fc6a03879f36d65b3fbbf9493c428d67d6736eb6fce4b",
+      "bytes": 661,
+      "spdx_license": "GPL-3.0-or-later"
+    },
+    {
+      "path": "1/f4a21ac7e51d17a0e1c8b59f7a98bb7a97806f14/lib/size-solidity/lib/pendle-core-v2-public/contracts/interfaces/IPActionSwapPTV3.sol",
+      "original_source_path": "lib/size-solidity/lib/pendle-core-v2-public/contracts/interfaces/IPActionSwapPTV3.sol",
+      "sha256": "88e16b8549721dab301ffcfdf75b549d0f9b50db933f4acc5a7c199012614474",
+      "bytes": 1413,
+      "spdx_license": "GPL-3.0-or-later"
+    },
+    {
+      "path": "1/f4a21ac7e51d17a0e1c8b59f7a98bb7a97806f14/lib/size-solidity/lib/pendle-core-v2-public/contracts/interfaces/IPActionSwapYTV3.sol",
+      "original_source_path": "lib/size-solidity/lib/pendle-core-v2-public/contracts/interfaces/IPActionSwapYTV3.sol",
+      "sha256": "ba35cc0fa9f04ebb260e8bf15282a8a4829885c9499d9f38b7e56e9a4e363292",
+      "bytes": 1413,
+      "spdx_license": "GPL-3.0-or-later"
+    },
+    {
+      "path": "1/f4a21ac7e51d17a0e1c8b59f7a98bb7a97806f14/lib/size-solidity/lib/pendle-core-v2-public/contracts/interfaces/IPAllActionTypeV3.sol",
+      "original_source_path": "lib/size-solidity/lib/pendle-core-v2-public/contracts/interfaces/IPAllActionTypeV3.sol",
+      "sha256": "8dd227eff5a66c3b63995aaebdfb9e59c7538549da1d334948e9934332e2cc45",
+      "bytes": 4128,
+      "spdx_license": "GPL-3.0-or-later"
+    },
+    {
+      "path": "1/f4a21ac7e51d17a0e1c8b59f7a98bb7a97806f14/lib/size-solidity/lib/pendle-core-v2-public/contracts/interfaces/IPAllActionV3.sol",
+      "original_source_path": "lib/size-solidity/lib/pendle-core-v2-public/contracts/interfaces/IPAllActionV3.sol",
+      "sha256": "aef6bb378b374ba0aa30a9f1aef773a7036c45d2b76c71827ddf7bb768ee2a7c",
+      "bytes": 496,
+      "spdx_license": "GPL-3.0-or-later"
+    },
+    {
+      "path": "1/f4a21ac7e51d17a0e1c8b59f7a98bb7a97806f14/lib/size-solidity/lib/pendle-core-v2-public/contracts/interfaces/IPAllEventsV3.sol",
+      "original_source_path": "lib/size-solidity/lib/pendle-core-v2-public/contracts/interfaces/IPAllEventsV3.sol",
+      "sha256": "70df930244fd4e305a7f242ac1c17d28eb81837d26afaf37bf8b46961339b2af",
+      "bytes": 6543,
+      "spdx_license": "GPL-3.0-or-later"
+    },
+    {
+      "path": "1/f4a21ac7e51d17a0e1c8b59f7a98bb7a97806f14/lib/size-solidity/lib/pendle-core-v2-public/contracts/interfaces/IPGauge.sol",
+      "original_source_path": "lib/size-solidity/lib/pendle-core-v2-public/contracts/interfaces/IPGauge.sol",
+      "sha256": "6ba8eb23734f74401964b7ff700caf7c220b556c9157dbe0e1328bd1a6781101",
+      "bytes": 382,
+      "spdx_license": "GPL-3.0-or-later"
+    },
+    {
+      "path": "1/f4a21ac7e51d17a0e1c8b59f7a98bb7a97806f14/lib/size-solidity/lib/pendle-core-v2-public/contracts/interfaces/IPInterestManagerYT.sol",
+      "original_source_path": "lib/size-solidity/lib/pendle-core-v2-public/contracts/interfaces/IPInterestManagerYT.sol",
+      "sha256": "264829fbcadcdd59810f0c62a39cb722790b8668ab945ccde2fc7c12db492098",
+      "bytes": 272,
+      "spdx_license": "GPL-3.0-or-later"
+    },
+    {
+      "path": "1/f4a21ac7e51d17a0e1c8b59f7a98bb7a97806f14/lib/size-solidity/lib/pendle-core-v2-public/contracts/interfaces/IPLimitRouter.sol",
+      "original_source_path": "lib/size-solidity/lib/pendle-core-v2-public/contracts/interfaces/IPLimitRouter.sol",
+      "sha256": "d4af700d9f2c98a2bfc42e01cea6079698e0298cc7adce92c8cf8854f1207441",
+      "bytes": 3960,
+      "spdx_license": "GPL-3.0-or-later"
+    },
+    {
+      "path": "1/f4a21ac7e51d17a0e1c8b59f7a98bb7a97806f14/lib/size-solidity/lib/pendle-core-v2-public/contracts/interfaces/IPMarket.sol",
+      "original_source_path": "lib/size-solidity/lib/pendle-core-v2-public/contracts/interfaces/IPMarket.sol",
+      "sha256": "25f9e32d66b89a2590e6a57f7478fee4d620b9dcf343e5fe03b01a173a75e53b",
+      "bytes": 2894,
+      "spdx_license": "GPL-3.0-or-later"
+    },
+    {
+      "path": "1/f4a21ac7e51d17a0e1c8b59f7a98bb7a97806f14/lib/size-solidity/lib/pendle-core-v2-public/contracts/interfaces/IPMarketSwapCallback.sol",
+      "original_source_path": "lib/size-solidity/lib/pendle-core-v2-public/contracts/interfaces/IPMarketSwapCallback.sol",
+      "sha256": "47e32f2a03183c98df0e81f52bc7d2174808cdb985de1e88fbb764bf89fa34d8",
+      "bytes": 202,
+      "spdx_license": "GPL-3.0-or-later"
+    },
+    {
+      "path": "1/f4a21ac7e51d17a0e1c8b59f7a98bb7a97806f14/lib/size-solidity/lib/pendle-core-v2-public/contracts/interfaces/IPPrincipalToken.sol",
+      "original_source_path": "lib/size-solidity/lib/pendle-core-v2-public/contracts/interfaces/IPPrincipalToken.sol",
+      "sha256": "edec0f9fbcf865d8f2959b3a3e564ca99d883c9c980ce0473952ac1f911582d8",
+      "bytes": 641,
+      "spdx_license": "GPL-3.0-or-later"
+    },
+    {
+      "path": "1/f4a21ac7e51d17a0e1c8b59f7a98bb7a97806f14/lib/size-solidity/lib/pendle-core-v2-public/contracts/interfaces/IPYieldToken.sol",
+      "original_source_path": "lib/size-solidity/lib/pendle-core-v2-public/contracts/interfaces/IPYieldToken.sol",
+      "sha256": "a1cef79b134c46c2793591e40e252b702ad7c470e140c18b52bd8d83bde2967f",
+      "bytes": 2110,
+      "spdx_license": "GPL-3.0-or-later"
+    },
+    {
+      "path": "1/f4a21ac7e51d17a0e1c8b59f7a98bb7a97806f14/lib/size-solidity/lib/pendle-core-v2-public/contracts/interfaces/IRewardManager.sol",
+      "original_source_path": "lib/size-solidity/lib/pendle-core-v2-public/contracts/interfaces/IRewardManager.sol",
+      "sha256": "7029da81a08b702ac58aec8d7974e89baf60ce8f40bf8eb25335fff5d754e1aa",
+      "bytes": 208,
+      "spdx_license": "GPL-3.0-or-later"
+    },
+    {
+      "path": "1/f4a21ac7e51d17a0e1c8b59f7a98bb7a97806f14/lib/size-solidity/lib/pendle-core-v2-public/contracts/interfaces/IStandardizedYield.sol",
+      "original_source_path": "lib/size-solidity/lib/pendle-core-v2-public/contracts/interfaces/IStandardizedYield.sol",
+      "sha256": "8cd77b9c8bd5f6c973ee12ce90010a76a1ab519c1c341af6f6618d5472398b04",
+      "bytes": 6569,
+      "spdx_license": "GPL-3.0-or-later"
+    },
+    {
+      "path": "1/f4a21ac7e51d17a0e1c8b59f7a98bb7a97806f14/lib/size-solidity/lib/pendle-core-v2-public/contracts/oracles/PtYtLpOracle/samples/BoringPtSeller.sol",
+      "original_source_path": "lib/size-solidity/lib/pendle-core-v2-public/contracts/oracles/PtYtLpOracle/samples/BoringPtSeller.sol",
+      "sha256": "d1b7c056fa1a75603c28a3688c9faee8f7436808e301f1d9c8d81e64b8bff600",
+      "bytes": 1313,
+      "spdx_license": "GPL-3.0-or-later"
+    },
+    {
+      "path": "1/f4a21ac7e51d17a0e1c8b59f7a98bb7a97806f14/lib/size-solidity/lib/pendle-core-v2-public/contracts/router/math/MarketApproxLibV2.sol",
+      "original_source_path": "lib/size-solidity/lib/pendle-core-v2-public/contracts/router/math/MarketApproxLibV2.sol",
+      "sha256": "acc9d9a25d78843b77639fef1450d5e8e2d6353f3b926d161f9fcca60107b684",
+      "bytes": 17485,
+      "spdx_license": "GPL-3.0-or-later"
+    },
+    {
+      "path": "1/f4a21ac7e51d17a0e1c8b59f7a98bb7a97806f14/lib/size-solidity/lib/pendle-core-v2-public/contracts/router/swap-aggregator/IPSwapAggregator.sol",
+      "original_source_path": "lib/size-solidity/lib/pendle-core-v2-public/contracts/router/swap-aggregator/IPSwapAggregator.sol",
+      "sha256": "1be876e207730f016e6a7edba72792040ddfd31914ed991c3213a118709803cc",
+      "bytes": 719,
+      "spdx_license": "GPL-3.0-or-later"
+    },
+    {
+      "path": "1/f4a21ac7e51d17a0e1c8b59f7a98bb7a97806f14/lib/size-solidity/lib/solady/src/utils/FixedPointMathLib.sol",
+      "original_source_path": "lib/size-solidity/lib/solady/src/utils/FixedPointMathLib.sol",
+      "sha256": "fe3528f9a729a532b5043f9e615f65a3bcb2979abee832de1ccdb2c2990b6a49",
+      "bytes": 45990,
+      "spdx_license": "MIT"
+    },
+    {
+      "path": "1/f4a21ac7e51d17a0e1c8b59f7a98bb7a97806f14/lib/size-solidity/lib/v3-core/contracts/interfaces/IUniswapV3Pool.sol",
+      "original_source_path": "lib/size-solidity/lib/v3-core/contracts/interfaces/IUniswapV3Pool.sol",
+      "sha256": "7d5a50c132b4fcbc2550bc17f490ff10aa6b6b337bbde3a650831f79ff7fbf54",
+      "bytes": 1089,
+      "spdx_license": "GPL-2.0-or-later"
+    },
+    {
+      "path": "1/f4a21ac7e51d17a0e1c8b59f7a98bb7a97806f14/lib/size-solidity/lib/v3-core/contracts/interfaces/pool/IUniswapV3PoolActions.sol",
+      "original_source_path": "lib/size-solidity/lib/v3-core/contracts/interfaces/pool/IUniswapV3PoolActions.sol",
+      "sha256": "7fc763acbf5e7044d88cae4a6ed7b1c99b5268d647ae794ba5ee1085060e6a2c",
+      "bytes": 6304,
+      "spdx_license": "GPL-2.0-or-later"
+    },
+    {
+      "path": "1/f4a21ac7e51d17a0e1c8b59f7a98bb7a97806f14/lib/size-solidity/lib/v3-core/contracts/interfaces/pool/IUniswapV3PoolDerivedState.sol",
+      "original_source_path": "lib/size-solidity/lib/v3-core/contracts/interfaces/pool/IUniswapV3PoolDerivedState.sol",
+      "sha256": "9f670bdfed3a283e0557b208a5d4bc561afd2df771d67c4368dddaae2dc1b6e3",
+      "bytes": 2602,
+      "spdx_license": "GPL-2.0-or-later"
+    },
+    {
+      "path": "1/f4a21ac7e51d17a0e1c8b59f7a98bb7a97806f14/lib/size-solidity/lib/v3-core/contracts/interfaces/pool/IUniswapV3PoolErrors.sol",
+      "original_source_path": "lib/size-solidity/lib/v3-core/contracts/interfaces/pool/IUniswapV3PoolErrors.sol",
+      "sha256": "0c4a1c4d04aa597bf81b022d54bb7030582be3be24cb6083e3b4eb7479e8e5c3",
+      "bytes": 390,
+      "spdx_license": "GPL-2.0-or-later"
+    },
+    {
+      "path": "1/f4a21ac7e51d17a0e1c8b59f7a98bb7a97806f14/lib/size-solidity/lib/v3-core/contracts/interfaces/pool/IUniswapV3PoolEvents.sol",
+      "original_source_path": "lib/size-solidity/lib/v3-core/contracts/interfaces/pool/IUniswapV3PoolEvents.sol",
+      "sha256": "2c2b798ca4288dfdf746bca8516b4e725b79ca6636af3d38a5a64801e50020a7",
+      "bytes": 5964,
+      "spdx_license": "GPL-2.0-or-later"
+    },
+    {
+      "path": "1/f4a21ac7e51d17a0e1c8b59f7a98bb7a97806f14/lib/size-solidity/lib/v3-core/contracts/interfaces/pool/IUniswapV3PoolImmutables.sol",
+      "original_source_path": "lib/size-solidity/lib/v3-core/contracts/interfaces/pool/IUniswapV3PoolImmutables.sol",
+      "sha256": "ac6332f7e174db7fa3852a6c5ae3da3bd013e72c2ff8fa1cf2ec37f6916e2951",
+      "bytes": 1811,
+      "spdx_license": "GPL-2.0-or-later"
+    },
+    {
+      "path": "1/f4a21ac7e51d17a0e1c8b59f7a98bb7a97806f14/lib/size-solidity/lib/v3-core/contracts/interfaces/pool/IUniswapV3PoolOwnerActions.sol",
+      "original_source_path": "lib/size-solidity/lib/v3-core/contracts/interfaces/pool/IUniswapV3PoolOwnerActions.sol",
+      "sha256": "5f4cd982d6abe55237bc770da3b667f96edf048c230cfe3d7f6309c92cc0e205",
+      "bytes": 1188,
+      "spdx_license": "GPL-2.0-or-later"
+    },
+    {
+      "path": "1/f4a21ac7e51d17a0e1c8b59f7a98bb7a97806f14/lib/size-solidity/lib/v3-core/contracts/interfaces/pool/IUniswapV3PoolState.sol",
+      "original_source_path": "lib/size-solidity/lib/v3-core/contracts/interfaces/pool/IUniswapV3PoolState.sol",
+      "sha256": "42ac0868d361677de6015ca8935aa608ef58198f7af208aefcbc75cc75480c5d",
+      "bytes": 6666,
+      "spdx_license": "GPL-2.0-or-later"
+    },
+    {
+      "path": "1/f4a21ac7e51d17a0e1c8b59f7a98bb7a97806f14/lib/size-solidity/lib/v3-core/contracts/libraries/FullMath.sol",
+      "original_source_path": "lib/size-solidity/lib/v3-core/contracts/libraries/FullMath.sol",
+      "sha256": "41fcfedac62eb4cf54da3da767a82272fc7f285bcb03efdb5c428a8b05e4bf05",
+      "bytes": 5518,
+      "spdx_license": "MIT"
+    },
+    {
+      "path": "1/f4a21ac7e51d17a0e1c8b59f7a98bb7a97806f14/lib/size-solidity/lib/v3-core/contracts/libraries/TickMath.sol",
+      "original_source_path": "lib/size-solidity/lib/v3-core/contracts/libraries/TickMath.sol",
+      "sha256": "007a6e5778bc21c18c1ea9379ce1390810d879e213f1dcecc77247eb7cccdc15",
+      "bytes": 9418,
+      "spdx_license": "GPL-2.0-or-later"
+    },
+    {
+      "path": "1/f4a21ac7e51d17a0e1c8b59f7a98bb7a97806f14/lib/size-solidity/lib/v3-periphery/contracts/libraries/OracleLibrary.sol",
+      "original_source_path": "lib/size-solidity/lib/v3-periphery/contracts/libraries/OracleLibrary.sol",
+      "sha256": "ea34317e00face97a24dfa0fe104fc5f0b78003818687d16e85a77da0b4ae326",
+      "bytes": 9464,
+      "spdx_license": "GPL-2.0-or-later"
+    },
+    {
+      "path": "1/f4a21ac7e51d17a0e1c8b59f7a98bb7a97806f14/lib/size-solidity/lib/v3-periphery/contracts/libraries/PoolAddress.sol",
+      "original_source_path": "lib/size-solidity/lib/v3-periphery/contracts/libraries/PoolAddress.sol",
+      "sha256": "5b8ccecd4616b451c64699c1fb5533cdbaba0847adc93be70e61e8bf4fc4ebc6",
+      "bytes": 1895,
+      "spdx_license": "GPL-2.0-or-later"
+    },
+    {
+      "path": "1/f4a21ac7e51d17a0e1c8b59f7a98bb7a97806f14/lib/size-solidity/src/factory/interfaces/ISizeFactory.sol",
+      "original_source_path": "lib/size-solidity/src/factory/interfaces/ISizeFactory.sol",
+      "sha256": "8e6f133728534754f4dbe40fc0106934c6ccb0e221dba1e66454933e40f953e9",
+      "bytes": 2830,
+      "spdx_license": "MIT"
+    },
+    {
+      "path": "1/f4a21ac7e51d17a0e1c8b59f7a98bb7a97806f14/lib/size-solidity/src/factory/interfaces/ISizeFactoryOffchainGetters.sol",
+      "original_source_path": "lib/size-solidity/src/factory/interfaces/ISizeFactoryOffchainGetters.sol",
+      "sha256": "f2b245f924bd8a3c3a54f9356088f152b40f1f6bdaa98389c9ab970deec87605",
+      "bytes": 2126,
+      "spdx_license": "MIT"
+    },
+    {
+      "path": "1/f4a21ac7e51d17a0e1c8b59f7a98bb7a97806f14/lib/size-solidity/src/factory/interfaces/ISizeFactoryV1_7.sol",
+      "original_source_path": "lib/size-solidity/src/factory/interfaces/ISizeFactoryV1_7.sol",
+      "sha256": "755a725168e5a1c5c656357aef97dd27a0a10fc74cd253e14b3e17ab033e50c7",
+      "bytes": 2336,
+      "spdx_license": "MIT"
+    },
+    {
+      "path": "1/f4a21ac7e51d17a0e1c8b59f7a98bb7a97806f14/lib/size-solidity/src/factory/libraries/Authorization.sol",
+      "original_source_path": "lib/size-solidity/src/factory/libraries/Authorization.sol",
+      "sha256": "75f358a89de6c2e286efb043420bf665f3905f20f90e9d9a974c9e215052b17b",
+      "bytes": 4407,
+      "spdx_license": "MIT"
+    },
+    {
+      "path": "1/f4a21ac7e51d17a0e1c8b59f7a98bb7a97806f14/lib/size-solidity/src/market/SizeStorage.sol",
+      "original_source_path": "lib/size-solidity/src/market/SizeStorage.sol",
+      "sha256": "e4de4a3d215962b064bd8f8e5ca90ed0582c057ac1d86732899a85b836ffc92f",
+      "bytes": 4708,
+      "spdx_license": "MIT"
+    },
+    {
+      "path": "1/f4a21ac7e51d17a0e1c8b59f7a98bb7a97806f14/lib/size-solidity/src/market/SizeViewData.sol",
+      "original_source_path": "lib/size-solidity/src/market/SizeViewData.sol",
+      "sha256": "9a203c6272607317292cecfdf8bb40a7e7f4e51702c1372a745c23ec1110bec7",
+      "bytes": 1342,
+      "spdx_license": "MIT"
+    },
+    {
+      "path": "1/f4a21ac7e51d17a0e1c8b59f7a98bb7a97806f14/lib/size-solidity/src/market/interfaces/IMulticall.sol",
+      "original_source_path": "lib/size-solidity/src/market/interfaces/IMulticall.sol",
+      "sha256": "da48217afe3bb8d7b87292de60c1bff9c9e84683bdb90f25bb7f8a02da3155b0",
+      "bytes": 772,
+      "spdx_license": "MIT"
+    },
+    {
+      "path": "1/f4a21ac7e51d17a0e1c8b59f7a98bb7a97806f14/lib/size-solidity/src/market/interfaces/ISize.sol",
+      "original_source_path": "lib/size-solidity/src/market/interfaces/ISize.sol",
+      "sha256": "f304b8c3809a745a62532b11f7c78169de3b5b03bc0ba3273195e9e704d0f59d",
+      "bytes": 16534,
+      "spdx_license": "MIT"
+    },
+    {
+      "path": "1/f4a21ac7e51d17a0e1c8b59f7a98bb7a97806f14/lib/size-solidity/src/market/interfaces/ISizeAdmin.sol",
+      "original_source_path": "lib/size-solidity/src/market/interfaces/ISizeAdmin.sol",
+      "sha256": "eeee189a887c42977d77548824f766c4896a61303d9385e7434d4ffd6dfee26d",
+      "bytes": 1385,
+      "spdx_license": "MIT"
+    },
+    {
+      "path": "1/f4a21ac7e51d17a0e1c8b59f7a98bb7a97806f14/lib/size-solidity/src/market/interfaces/ISizeView.sol",
+      "original_source_path": "lib/size-solidity/src/market/interfaces/ISizeView.sol",
+      "sha256": "f1ab4d70fa593644653db707064844e800da2ec03ce62bbae2e253b84cfecd23",
+      "bytes": 6472,
+      "spdx_license": "MIT"
+    },
+    {
+      "path": "1/f4a21ac7e51d17a0e1c8b59f7a98bb7a97806f14/lib/size-solidity/src/market/interfaces/IWETH.sol",
+      "original_source_path": "lib/size-solidity/src/market/interfaces/IWETH.sol",
+      "sha256": "46b4c22be77d649871e82a35b619fcbdeeaeace76b165baf89a52d749b8a662a",
+      "bytes": 269,
+      "spdx_license": "MIT"
+    },
+    {
+      "path": "1/f4a21ac7e51d17a0e1c8b59f7a98bb7a97806f14/lib/size-solidity/src/market/interfaces/v1.7/ISizeV1_7.sol",
+      "original_source_path": "lib/size-solidity/src/market/interfaces/v1.7/ISizeV1_7.sol",
+      "sha256": "014e336bafb9e62e2a40fe0fa9ab115134db98367b46275f8fe47029cf887433",
+      "bytes": 4844,
+      "spdx_license": "MIT"
+    },
+    {
+      "path": "1/f4a21ac7e51d17a0e1c8b59f7a98bb7a97806f14/lib/size-solidity/src/market/interfaces/v1.7/ISizeViewV1_7.sol",
+      "original_source_path": "lib/size-solidity/src/market/interfaces/v1.7/ISizeViewV1_7.sol",
+      "sha256": "34b7553990fa2bd82d7643cdb60df11186490867cec27e319c1e0246ccef0570",
+      "bytes": 464,
+      "spdx_license": "MIT"
+    },
+    {
+      "path": "1/f4a21ac7e51d17a0e1c8b59f7a98bb7a97806f14/lib/size-solidity/src/market/libraries/AccountingLibrary.sol",
+      "original_source_path": "lib/size-solidity/src/market/libraries/AccountingLibrary.sol",
+      "sha256": "81641c1d34034ce6193a4e2035ae4f016f272e3edb0f79132bcfdbf6d3b3e8be",
+      "bytes": 15929,
+      "spdx_license": "MIT"
+    },
+    {
+      "path": "1/f4a21ac7e51d17a0e1c8b59f7a98bb7a97806f14/lib/size-solidity/src/market/libraries/CapsLibrary.sol",
+      "original_source_path": "lib/size-solidity/src/market/libraries/CapsLibrary.sol",
+      "sha256": "645604a743652eb2566f5a73e4c980bc2190ce021fa0fe19310b5405b7b677f7",
+      "bytes": 4550,
+      "spdx_license": "MIT"
+    },
+    {
+      "path": "1/f4a21ac7e51d17a0e1c8b59f7a98bb7a97806f14/lib/size-solidity/src/market/libraries/DepositTokenLibrary.sol",
+      "original_source_path": "lib/size-solidity/src/market/libraries/DepositTokenLibrary.sol",
+      "sha256": "2e4cedd6878445bc979b3a3081247099f79a6150ff3469a1668428dd8ab8fb78",
+      "bytes": 3894,
+      "spdx_license": "MIT"
+    },
+    {
+      "path": "1/f4a21ac7e51d17a0e1c8b59f7a98bb7a97806f14/lib/size-solidity/src/market/libraries/Errors.sol",
+      "original_source_path": "lib/size-solidity/src/market/libraries/Errors.sol",
+      "sha256": "d8138fdf6dd880ad33203667c401b8062cb00e123688c864aef4b9d49a316242",
+      "bytes": 5161,
+      "spdx_license": "MIT"
+    },
+    {
+      "path": "1/f4a21ac7e51d17a0e1c8b59f7a98bb7a97806f14/lib/size-solidity/src/market/libraries/Events.sol",
+      "original_source_path": "lib/size-solidity/src/market/libraries/Events.sol",
+      "sha256": "8315ea4d852ccee2b70b183c81b0efaaef98d0f0bbae01e53fbe2e4ecfee9cc0",
+      "bytes": 4951,
+      "spdx_license": "MIT"
+    },
+    {
+      "path": "1/f4a21ac7e51d17a0e1c8b59f7a98bb7a97806f14/lib/size-solidity/src/market/libraries/LoanLibrary.sol",
+      "original_source_path": "lib/size-solidity/src/market/libraries/LoanLibrary.sol",
+      "sha256": "5c44fc4490a0d2bf4b04e1d1b8d7cdd60ddc8472af75e367a905b76d80e79b3d",
+      "bytes": 7761,
+      "spdx_license": "MIT"
+    },
+    {
+      "path": "1/f4a21ac7e51d17a0e1c8b59f7a98bb7a97806f14/lib/size-solidity/src/market/libraries/Math.sol",
+      "original_source_path": "lib/size-solidity/src/market/libraries/Math.sol",
+      "sha256": "f1bc4d0750c3edc468c4b8bf9d9a3b4a2238b5edc8170b966e2150c99d07b134",
+      "bytes": 2501,
+      "spdx_license": "MIT"
+    },
+    {
+      "path": "1/f4a21ac7e51d17a0e1c8b59f7a98bb7a97806f14/lib/size-solidity/src/market/libraries/OfferLibrary.sol",
+      "original_source_path": "lib/size-solidity/src/market/libraries/OfferLibrary.sol",
+      "sha256": "72c4f2ac978d1cfc140764b7219df014783984b485ee9de2b60de5cca9c5842e",
+      "bytes": 8169,
+      "spdx_license": "MIT"
+    },
+    {
+      "path": "1/f4a21ac7e51d17a0e1c8b59f7a98bb7a97806f14/lib/size-solidity/src/market/libraries/RiskLibrary.sol",
+      "original_source_path": "lib/size-solidity/src/market/libraries/RiskLibrary.sol",
+      "sha256": "ef57cead12336f7f756076074be7d61991e78463e36b13b81acba42a46bc180a",
+      "bytes": 7400,
+      "spdx_license": "MIT"
+    },
+    {
+      "path": "1/f4a21ac7e51d17a0e1c8b59f7a98bb7a97806f14/lib/size-solidity/src/market/libraries/YieldCurveLibrary.sol",
+      "original_source_path": "lib/size-solidity/src/market/libraries/YieldCurveLibrary.sol",
+      "sha256": "f7346f055b565ecd95f2f7bf962218c98a1d3562f2c8ec23ceb801666abd543f",
+      "bytes": 6268,
+      "spdx_license": "MIT"
+    },
+    {
+      "path": "1/f4a21ac7e51d17a0e1c8b59f7a98bb7a97806f14/lib/size-solidity/src/market/libraries/actions/BuyCreditLimit.sol",
+      "original_source_path": "lib/size-solidity/src/market/libraries/actions/BuyCreditLimit.sol",
+      "sha256": "e2542bf9636870edb235da3892b70fef8ffafe1cf410baba43247cb2c4235a66",
+      "bytes": 3116,
+      "spdx_license": "MIT"
+    },
+    {
+      "path": "1/f4a21ac7e51d17a0e1c8b59f7a98bb7a97806f14/lib/size-solidity/src/market/libraries/actions/BuyCreditMarket.sol",
+      "original_source_path": "lib/size-solidity/src/market/libraries/actions/BuyCreditMarket.sol",
+      "sha256": "f3d6f2351d6a14867994a48089eb42ab78ca596d7df686b6024520f7953ff953",
+      "bytes": 10859,
+      "spdx_license": "MIT"
+    },
+    {
+      "path": "1/f4a21ac7e51d17a0e1c8b59f7a98bb7a97806f14/lib/size-solidity/src/market/libraries/actions/Claim.sol",
+      "original_source_path": "lib/size-solidity/src/market/libraries/actions/Claim.sol",
+      "sha256": "71ea8c88e1efbfe975ff2d0f043f07ace6c127ffb135525548eff2350a8095c9",
+      "bytes": 2508,
+      "spdx_license": "MIT"
+    },
+    {
+      "path": "1/f4a21ac7e51d17a0e1c8b59f7a98bb7a97806f14/lib/size-solidity/src/market/libraries/actions/Compensate.sol",
+      "original_source_path": "lib/size-solidity/src/market/libraries/actions/Compensate.sol",
+      "sha256": "489e58c62dfc4269fb3a0e8352d981b6d45dc9041c3d3e48c228004967d713b1",
+      "bytes": 6713,
+      "spdx_license": "MIT"
+    },
+    {
+      "path": "1/f4a21ac7e51d17a0e1c8b59f7a98bb7a97806f14/lib/size-solidity/src/market/libraries/actions/CopyLimitOrders.sol",
+      "original_source_path": "lib/size-solidity/src/market/libraries/actions/CopyLimitOrders.sol",
+      "sha256": "dc7a09ec146447b0cfe9b0b5b030537f284320617d7f56caa9b479b7789219fb",
+      "bytes": 5601,
+      "spdx_license": "MIT"
+    },
+    {
+      "path": "1/f4a21ac7e51d17a0e1c8b59f7a98bb7a97806f14/lib/size-solidity/src/market/libraries/actions/Deposit.sol",
+      "original_source_path": "lib/size-solidity/src/market/libraries/actions/Deposit.sol",
+      "sha256": "92733f03e9558f5bba9289d94a710b87eb69d103839003330fb49f0d2e77c3c2",
+      "bytes": 4199,
+      "spdx_license": "MIT"
+    },
+    {
+      "path": "1/f4a21ac7e51d17a0e1c8b59f7a98bb7a97806f14/lib/size-solidity/src/market/libraries/actions/Initialize.sol",
+      "original_source_path": "lib/size-solidity/src/market/libraries/actions/Initialize.sol",
+      "sha256": "4ceb5937ea0ea6ed102041eacc10c504512a3c648160b79168026c8b99c85a92",
+      "bytes": 11531,
+      "spdx_license": "MIT"
+    },
+    {
+      "path": "1/f4a21ac7e51d17a0e1c8b59f7a98bb7a97806f14/lib/size-solidity/src/market/libraries/actions/Liquidate.sol",
+      "original_source_path": "lib/size-solidity/src/market/libraries/actions/Liquidate.sol",
+      "sha256": "1e52223dff050176a68711284113a7bb68bdc115a365f0ae6d9fa936ed188c7b",
+      "bytes": 6116,
+      "spdx_license": "MIT"
+    },
+    {
+      "path": "1/f4a21ac7e51d17a0e1c8b59f7a98bb7a97806f14/lib/size-solidity/src/market/libraries/actions/LiquidateWithReplacement.sol",
+      "original_source_path": "lib/size-solidity/src/market/libraries/actions/LiquidateWithReplacement.sol",
+      "sha256": "76116d34574ef27f23e9ba3dc6dbaddd540f9d511ab9b98c5b8a740cfa3ca5f6",
+      "bytes": 6859,
+      "spdx_license": "MIT"
+    },
+    {
+      "path": "1/f4a21ac7e51d17a0e1c8b59f7a98bb7a97806f14/lib/size-solidity/src/market/libraries/actions/PartialRepay.sol",
+      "original_source_path": "lib/size-solidity/src/market/libraries/actions/PartialRepay.sol",
+      "sha256": "8edad484547dc0e3703231ce45e3f295f05f90941e92d2f6d617d3e36320e92f",
+      "bytes": 4217,
+      "spdx_license": "MIT"
+    },
+    {
+      "path": "1/f4a21ac7e51d17a0e1c8b59f7a98bb7a97806f14/lib/size-solidity/src/market/libraries/actions/Repay.sol",
+      "original_source_path": "lib/size-solidity/src/market/libraries/actions/Repay.sol",
+      "sha256": "41dee0fbda82a1e8925ccdce67aec142160962ceb7d659bfa7d40acbeb64bfe4",
+      "bytes": 2487,
+      "spdx_license": "MIT"
+    },
+    {
+      "path": "1/f4a21ac7e51d17a0e1c8b59f7a98bb7a97806f14/lib/size-solidity/src/market/libraries/actions/SelfLiquidate.sol",
+      "original_source_path": "lib/size-solidity/src/market/libraries/actions/SelfLiquidate.sol",
+      "sha256": "96f1809a17930ab9b67a7407d63fab4ba69a52b82fa20c9e8e212e805febdd06",
+      "bytes": 4112,
+      "spdx_license": "MIT"
+    },
+    {
+      "path": "1/f4a21ac7e51d17a0e1c8b59f7a98bb7a97806f14/lib/size-solidity/src/market/libraries/actions/SellCreditLimit.sol",
+      "original_source_path": "lib/size-solidity/src/market/libraries/actions/SellCreditLimit.sol",
+      "sha256": "37ebad9eab160146d7d31ad682cd30ef2a0bd677b0e028c7f5bc1b756febcc45",
+      "bytes": 3154,
+      "spdx_license": "MIT"
+    },
+    {
+      "path": "1/f4a21ac7e51d17a0e1c8b59f7a98bb7a97806f14/lib/size-solidity/src/market/libraries/actions/SellCreditMarket.sol",
+      "original_source_path": "lib/size-solidity/src/market/libraries/actions/SellCreditMarket.sol",
+      "sha256": "a72fe0c82380d4ac9133681383a4938b436daee0b649f7549e84da40476fff7b",
+      "bytes": 10410,
+      "spdx_license": "MIT"
+    },
+    {
+      "path": "1/f4a21ac7e51d17a0e1c8b59f7a98bb7a97806f14/lib/size-solidity/src/market/libraries/actions/SetUserConfiguration.sol",
+      "original_source_path": "lib/size-solidity/src/market/libraries/actions/SetUserConfiguration.sol",
+      "sha256": "ecc4ad16dc77aea3a9a4fb8370e3c46df87c50048f3b9b4b2b59ae61d6c4a3fa",
+      "bytes": 4075,
+      "spdx_license": "MIT"
+    },
+    {
+      "path": "1/f4a21ac7e51d17a0e1c8b59f7a98bb7a97806f14/lib/size-solidity/src/market/libraries/actions/UpdateConfig.sol",
+      "original_source_path": "lib/size-solidity/src/market/libraries/actions/UpdateConfig.sol",
+      "sha256": "e81b2880e27bfb46595ff9cc8b29d887df11c3b58604ea64f25e3918455f4598",
+      "bytes": 7420,
+      "spdx_license": "MIT"
+    },
+    {
+      "path": "1/f4a21ac7e51d17a0e1c8b59f7a98bb7a97806f14/lib/size-solidity/src/market/libraries/actions/Withdraw.sol",
+      "original_source_path": "lib/size-solidity/src/market/libraries/actions/Withdraw.sol",
+      "sha256": "ce7107210bc28394375be1d5f2916a2ca5e0665842ab87622c687df18d5908d4",
+      "bytes": 3322,
+      "spdx_license": "MIT"
+    },
+    {
+      "path": "1/f4a21ac7e51d17a0e1c8b59f7a98bb7a97806f14/lib/size-solidity/src/market/token/NonTransferrableScaledTokenV1_5.sol",
+      "original_source_path": "lib/size-solidity/src/market/token/NonTransferrableScaledTokenV1_5.sol",
+      "sha256": "c032de99d9944d5bb7ea455efd28e7ace844b5c09ba35f2fe65944304a42f356",
+      "bytes": 10430,
+      "spdx_license": "MIT"
+    },
+    {
+      "path": "1/f4a21ac7e51d17a0e1c8b59f7a98bb7a97806f14/lib/size-solidity/src/market/token/NonTransferrableToken.sol",
+      "original_source_path": "lib/size-solidity/src/market/token/NonTransferrableToken.sol",
+      "sha256": "a92c27cc3989e8ce8b1ab2a07a14ee635dbf3143f2c20c1e60b0738fcd260f65",
+      "bytes": 1916,
+      "spdx_license": "MIT"
+    },
+    {
+      "path": "1/f4a21ac7e51d17a0e1c8b59f7a98bb7a97806f14/lib/size-solidity/src/oracle/IPriceFeed.sol",
+      "original_source_path": "lib/size-solidity/src/oracle/IPriceFeed.sol",
+      "sha256": "e1f676c537bb480c9012f69e9f1940cd605d5ffef96f55cb1f4344d2fc31b47f",
+      "bytes": 420,
+      "spdx_license": "MIT"
+    },
+    {
+      "path": "1/f4a21ac7e51d17a0e1c8b59f7a98bb7a97806f14/lib/size-solidity/src/oracle/adapters/ChainlinkPriceFeed.sol",
+      "original_source_path": "lib/size-solidity/src/oracle/adapters/ChainlinkPriceFeed.sol",
+      "sha256": "e981a2b4eeb7e3f9f63dceb8b415bcd972f855402b729e6546c2bdcfedd87aa4",
+      "bytes": 4172,
+      "spdx_license": "MIT"
+    },
+    {
+      "path": "1/f4a21ac7e51d17a0e1c8b59f7a98bb7a97806f14/lib/size-solidity/src/oracle/adapters/ChainlinkSequencerUptimeFeed.sol",
+      "original_source_path": "lib/size-solidity/src/oracle/adapters/ChainlinkSequencerUptimeFeed.sol",
+      "sha256": "30841789daa30ae69732f1a8c2ad0d94e0e396a8f46840ea56387536c0cd8d55",
+      "bytes": 1635,
+      "spdx_license": "MIT"
+    },
+    {
+      "path": "1/f4a21ac7e51d17a0e1c8b59f7a98bb7a97806f14/lib/size-solidity/src/oracle/adapters/UniswapV3PriceFeed.sol",
+      "original_source_path": "lib/size-solidity/src/oracle/adapters/UniswapV3PriceFeed.sol",
+      "sha256": "9636c794bb9e1276575cc9508a90d903b2aeaec57b5723297b2e01c52f8b722b",
+      "bytes": 4292,
+      "spdx_license": "MIT"
+    },
+    {
+      "path": "1/f4a21ac7e51d17a0e1c8b59f7a98bb7a97806f14/lib/size-solidity/src/oracle/v1.5.1/PriceFeed.sol",
+      "original_source_path": "lib/size-solidity/src/oracle/v1.5.1/PriceFeed.sol",
+      "sha256": "a3a1e6eb12a3ea78106eaac0452a5308b7929c80617325c6ce31e2f562f0e2c9",
+      "bytes": 3507,
+      "spdx_license": "MIT"
+    },
+    {
+      "path": "1/f4a21ac7e51d17a0e1c8b59f7a98bb7a97806f14/src/authorization/IRequiresAuthorization.sol",
+      "original_source_path": "src/authorization/IRequiresAuthorization.sol",
+      "sha256": "fa52994933a82850b821bd650c022e208a30d36dc2fc283ec5fb5fc7e72a6fb7",
+      "bytes": 243,
+      "spdx_license": "MIT"
+    },
+    {
+      "path": "1/f4a21ac7e51d17a0e1c8b59f7a98bb7a97806f14/src/interfaces/dex/I1InchAggregator.sol",
+      "original_source_path": "src/interfaces/dex/I1InchAggregator.sol",
+      "sha256": "c5572720d658416c3e5c4f98ea6676d1168bc6ab1cbd82388baa6be2528d57db",
+      "bytes": 271,
+      "spdx_license": "MIT"
+    },
+    {
+      "path": "1/f4a21ac7e51d17a0e1c8b59f7a98bb7a97806f14/src/interfaces/dex/IUniswapV2Router02.sol",
+      "original_source_path": "src/interfaces/dex/IUniswapV2Router02.sol",
+      "sha256": "0667d5526f96a908965ec3ad4422528c778950fa628f7d27e154731facb0af25",
+      "bytes": 314,
+      "spdx_license": "MIT"
+    },
+    {
+      "path": "1/f4a21ac7e51d17a0e1c8b59f7a98bb7a97806f14/src/interfaces/dex/IUniswapV3Router.sol",
+      "original_source_path": "src/interfaces/dex/IUniswapV3Router.sol",
+      "sha256": "b75657652253607c7fc9bf7768cdd0b0633413767df40cc04cfcdc04360daf0c",
+      "bytes": 440,
+      "spdx_license": "MIT"
+    },
+    {
+      "path": "1/f4a21ac7e51d17a0e1c8b59f7a98bb7a97806f14/src/interfaces/dex/IUnoswapRouter.sol",
+      "original_source_path": "src/interfaces/dex/IUnoswapRouter.sol",
+      "sha256": "bfb29218344db2844785508f98a117b02c90a690fc17a582733d29b794911cd6",
+      "bytes": 268,
+      "spdx_license": "MIT"
+    },
+    {
+      "path": "1/f4a21ac7e51d17a0e1c8b59f7a98bb7a97806f14/src/libraries/PeripheryErrors.sol",
+      "original_source_path": "src/libraries/PeripheryErrors.sol",
+      "sha256": "b208e004e9ca75287764e5bed29b972c762ab20ec52d554cd19990c587ce6f75",
+      "bytes": 430,
+      "spdx_license": "MIT"
+    },
+    {
+      "path": "1/f4a21ac7e51d17a0e1c8b59f7a98bb7a97806f14/src/liquidator/DexSwap.sol",
+      "original_source_path": "src/liquidator/DexSwap.sol",
+      "sha256": "ba7744f811a1fddfdff92c0ffe5ce0f6cadaada911cb3c781ca72bbc6f78983e",
+      "bytes": 8251,
+      "spdx_license": "MIT"
+    },
+    {
+      "path": "1/f4a21ac7e51d17a0e1c8b59f7a98bb7a97806f14/src/zaps/LeverageUp.sol",
+      "original_source_path": "src/zaps/LeverageUp.sol",
+      "sha256": "22c4a95b5dd81175061ccee4a50d0105b62a7d308b61c9f35f61133e9fc889b3",
+      "bytes": 8292,
+      "spdx_license": "MIT"
+    }
+  ],
+  "error": null,
+  "compiler": "solc",
+  "compiler_version": "0.8.23+commit.f704f362"
+}

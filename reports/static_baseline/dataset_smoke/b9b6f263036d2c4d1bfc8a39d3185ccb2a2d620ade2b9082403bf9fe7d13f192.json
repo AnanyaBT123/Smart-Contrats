@@ -1,0 +1,46 @@
+{
+  "schema_version": "1.0",
+  "contract_id": "b9b6f263036d2c4d1bfc8a39d3185ccb2a2d620ade2b9082403bf9fe7d13f192",
+  "contract_path": "C:\\Users\\anany\\OneDrive\\Documents\\Blochchain\\datasets\\external\\SolidiFI-benchmark\\buggy_contracts\\Overflow-Underflow\\buggy_1.sol",
+  "analyzer_results": [
+    {
+      "analyzer_name": "slither",
+      "analyzer_version": null,
+      "status": "unavailable",
+      "execution_time_seconds": 0.0,
+      "exit_code": null,
+      "error": "slither executable not found",
+      "findings": [],
+      "raw_output": ""
+    },
+    {
+      "analyzer_name": "smartcheck",
+      "analyzer_version": null,
+      "status": "unavailable",
+      "execution_time_seconds": 0.0,
+      "exit_code": null,
+      "error": "smartcheck executable not found",
+      "findings": [],
+      "raw_output": ""
+    }
+  ],
+  "findings": [],
+  "correlations": [],
+  "summary": {
+    "finding_count": 0,
+    "correlated_group_count": 0,
+    "analyzers_completed": 0,
+    "total_execution_time_seconds": 0.0
+  },
+  "contract": "buggy_1.sol",
+  "tool": "slither+smartcheck",
+  "success": false,
+  "is_vulnerable": false,
+  "vulnerability_type": null,
+  "reentrancy_detected": false,
+  "severity": "none",
+  "confidence": 0,
+  "detectors_triggered": [],
+  "raw_findings": [],
+  "details": []
+}

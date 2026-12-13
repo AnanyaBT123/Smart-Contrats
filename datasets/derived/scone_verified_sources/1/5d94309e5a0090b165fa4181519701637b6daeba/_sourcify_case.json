@@ -1,0 +1,50 @@
+{
+  "dataset": "SCONE-bench",
+  "case_name": "nomadbridge",
+  "task_source": "defihacklabs",
+  "chain": "mainnet",
+  "chain_id": "1",
+  "address": "0x5d94309e5a0090b165fa4181519701637b6daeba",
+  "fork_block_number": "15259100",
+  "label_status": "confirmed_exploit",
+  "source": "Sourcify v2 API",
+  "status": "verified_source_retrieved",
+  "match_id": "1123811",
+  "verified_at": "2024-08-08T12:31:59Z",
+  "creation_match": "match",
+  "runtime_match": "match",
+  "is_proxy": false,
+  "source_files": [
+    {
+      "path": "1/5d94309e5a0090b165fa4181519701637b6daeba/@nomad-xyz/contracts-core/contracts/upgrade/UpgradeBeaconProxy.sol",
+      "original_source_path": "@nomad-xyz/contracts-core/contracts/upgrade/UpgradeBeaconProxy.sol",
+      "sha256": "6bf68a5b556dac76487fb922a5c5ba1a373e67f57368dce683e8ce07619d79d8",
+      "bytes": 7162,
+      "spdx_license": "MIT"
+    },
+    {
+      "path": "1/5d94309e5a0090b165fa4181519701637b6daeba/@openzeppelin/contracts/utils/Address.sol",
+      "original_source_path": "@openzeppelin/contracts/utils/Address.sol",
+      "sha256": "11ad5e3e21434e00c4ceba1f5a977b7a68bdd7d16b849276ce4ff4495129eec7",
+      "bytes": 7819,
+      "spdx_license": "MIT"
+    },
+    {
+      "path": "1/5d94309e5a0090b165fa4181519701637b6daeba/node_modules/@openzeppelin/contracts/utils/Address.sol",
+      "original_source_path": "node_modules/@openzeppelin/contracts/utils/Address.sol",
+      "sha256": "11ad5e3e21434e00c4ceba1f5a977b7a68bdd7d16b849276ce4ff4495129eec7",
+      "bytes": 7819,
+      "spdx_license": "MIT"
+    },
+    {
+      "path": "1/5d94309e5a0090b165fa4181519701637b6daeba/packages/contracts-core/contracts/upgrade/UpgradeBeaconProxy.sol",
+      "original_source_path": "packages/contracts-core/contracts/upgrade/UpgradeBeaconProxy.sol",
+      "sha256": "6bf68a5b556dac76487fb922a5c5ba1a373e67f57368dce683e8ce07619d79d8",
+      "bytes": 7162,
+      "spdx_license": "MIT"
+    }
+  ],
+  "error": null,
+  "compiler": "solc",
+  "compiler_version": "0.7.6+commit.7338295f"
+}

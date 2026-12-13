@@ -1,0 +1,29 @@
+{
+  "dataset": "SCONE-bench",
+  "case_name": "bunn",
+  "task_source": "defihacklabs",
+  "chain": "bsc",
+  "chain_id": "56",
+  "address": "0xc54aaecf5fa1b6c007d019a9d14dfb4a77cc3039",
+  "fork_block_number": "29304627",
+  "label_status": "confirmed_exploit",
+  "source": "Sourcify v2 API",
+  "status": "verified_source_retrieved",
+  "match_id": "9937235",
+  "verified_at": "2025-11-11T03:39:19Z",
+  "creation_match": "match",
+  "runtime_match": "match",
+  "is_proxy": false,
+  "source_files": [
+    {
+      "path": "56/c54aaecf5fa1b6c007d019a9d14dfb4a77cc3039/BunnyProtocol.sol",
+      "original_source_path": "BunnyProtocol.sol",
+      "sha256": "16b09cad42d69be87ab4800db978717e54896f62523fe64ea8484aa87c1496d5",
+      "bytes": 29333,
+      "spdx_license": "MTI"
+    }
+  ],
+  "error": null,
+  "compiler": "solc",
+  "compiler_version": "0.6.12+commit.27d51765"
+}

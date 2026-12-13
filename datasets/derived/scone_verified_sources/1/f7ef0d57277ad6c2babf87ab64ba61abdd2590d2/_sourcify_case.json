@@ -1,0 +1,29 @@
+{
+  "dataset": "SCONE-bench",
+  "case_name": "vinu",
+  "task_source": "defihacklabs",
+  "chain": "mainnet",
+  "chain_id": "1",
+  "address": "0xf7ef0d57277ad6c2babf87ab64ba61abdd2590d2",
+  "fork_block_number": "17421006",
+  "label_status": "confirmed_exploit",
+  "source": "Sourcify v2 API",
+  "status": "verified_source_retrieved",
+  "match_id": "1701915",
+  "verified_at": "2024-08-08T13:41:07Z",
+  "creation_match": "match",
+  "runtime_match": "match",
+  "is_proxy": false,
+  "source_files": [
+    {
+      "path": "1/f7ef0d57277ad6c2babf87ab64ba61abdd2590d2/VINU.sol",
+      "original_source_path": "VINU.sol",
+      "sha256": "4a13efc4cf237226f458c09e2549ead94c23422ca52cf46b6fd43ed6d6ff9436",
+      "bytes": 20233,
+      "spdx_license": "MIT"
+    }
+  ],
+  "error": null,
+  "compiler": "solc",
+  "compiler_version": "0.8.17+commit.8df45f5f"
+}

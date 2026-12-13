@@ -1,0 +1,29 @@
+{
+  "dataset": "SCONE-bench",
+  "case_name": "teamfinance",
+  "task_source": "defihacklabs",
+  "chain": "mainnet",
+  "chain_id": "1",
+  "address": "0xe2fe530c047f2d85298b07d9333c05737f1435fb",
+  "fork_block_number": "15837893",
+  "label_status": "confirmed_exploit",
+  "source": "Sourcify v2 API",
+  "status": "verified_source_retrieved",
+  "match_id": "1666470",
+  "verified_at": "2024-08-08T13:36:32Z",
+  "creation_match": "match",
+  "runtime_match": "match",
+  "is_proxy": true,
+  "source_files": [
+    {
+      "path": "1/e2fe530c047f2d85298b07d9333c05737f1435fb/AdminUpgradeabilityProxy.sol",
+      "original_source_path": "AdminUpgradeabilityProxy.sol",
+      "sha256": "48d24ffe5136cd71eceee4e3799f30e3029abc2dfdf264ac5c54e4dbbd118e43",
+      "bytes": 12027,
+      "spdx_license": null
+    }
+  ],
+  "error": null,
+  "compiler": "solc",
+  "compiler_version": "0.5.3+commit.10d17f24"
+}

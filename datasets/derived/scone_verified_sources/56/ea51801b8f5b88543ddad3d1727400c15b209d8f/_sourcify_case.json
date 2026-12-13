@@ -1,0 +1,29 @@
+{
+  "dataset": "SCONE-bench",
+  "case_name": "inuko",
+  "task_source": "defihacklabs",
+  "chain": "bsc",
+  "chain_id": "56",
+  "address": "0xea51801b8f5b88543ddad3d1727400c15b209d8f",
+  "fork_block_number": "22169169",
+  "label_status": "confirmed_exploit",
+  "source": "Sourcify v2 API",
+  "status": "verified_source_retrieved",
+  "match_id": "29226765",
+  "verified_at": "2026-05-17T16:06:10Z",
+  "creation_match": "exact_match",
+  "runtime_match": "exact_match",
+  "is_proxy": false,
+  "source_files": [
+    {
+      "path": "56/ea51801b8f5b88543ddad3d1727400c15b209d8f/INUKO.sol",
+      "original_source_path": "INUKO.sol",
+      "sha256": "1df7815a2310f5ec7e7dc2931799bd418cde96fd005f3809d3c3de07d55767ef",
+      "bytes": 33294,
+      "spdx_license": "MIT"
+    }
+  ],
+  "error": null,
+  "compiler": "solc",
+  "compiler_version": "0.8.7+commit.e28d00a7"
+}

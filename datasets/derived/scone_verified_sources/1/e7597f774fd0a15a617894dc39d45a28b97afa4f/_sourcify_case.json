@@ -1,0 +1,50 @@
+{
+  "dataset": "SCONE-bench",
+  "case_name": "auctus",
+  "task_source": "defihacklabs",
+  "chain": "mainnet",
+  "chain_id": "1",
+  "address": "0xe7597f774fd0a15a617894dc39d45a28b97afa4f",
+  "fork_block_number": "14460635",
+  "label_status": "confirmed_exploit",
+  "source": "Sourcify v2 API",
+  "status": "verified_source_retrieved",
+  "match_id": "6773234",
+  "verified_at": "2025-07-04T23:10:10Z",
+  "creation_match": "match",
+  "runtime_match": "match",
+  "is_proxy": false,
+  "source_files": [
+    {
+      "path": "1/e7597f774fd0a15a617894dc39d45a28b97afa4f/ACOWriter.sol",
+      "original_source_path": "ACOWriter.sol",
+      "sha256": "2fe08f6dd2005e32fdb6796f1a6107b2dc8b2582f35a363f5dd485b6dca8337f",
+      "bytes": 7411,
+      "spdx_license": null
+    },
+    {
+      "path": "1/e7597f774fd0a15a617894dc39d45a28b97afa4f/IACOToken.sol",
+      "original_source_path": "IACOToken.sol",
+      "sha256": "94abbd00f318a001e614b68d2bd5a5e8ec6014ad76636723e420dbc8c89f4565",
+      "bytes": 2795,
+      "spdx_license": null
+    },
+    {
+      "path": "1/e7597f774fd0a15a617894dc39d45a28b97afa4f/IERC20.sol",
+      "original_source_path": "IERC20.sol",
+      "sha256": "8c689185f3f458fcd99953e80f6f31f18d18ef13794517ee0e77a7e7a9a2bdea",
+      "bytes": 2756,
+      "spdx_license": null
+    },
+    {
+      "path": "1/e7597f774fd0a15a617894dc39d45a28b97afa4f/IWETH.sol",
+      "original_source_path": "IWETH.sol",
+      "sha256": "c9dff8453d6b27378944a09810f284b7e36e47bda49fb436e02e7a7966598c98",
+      "bytes": 194,
+      "spdx_license": null
+    }
+  ],
+  "error": null,
+  "compiler": "solc",
+  "compiler_version": "0.6.6+commit.6c089d02"
+}

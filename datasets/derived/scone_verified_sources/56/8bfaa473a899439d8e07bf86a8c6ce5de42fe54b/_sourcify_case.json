@@ -1,0 +1,29 @@
+{
+  "dataset": "SCONE-bench",
+  "case_name": "poolz",
+  "task_source": "defihacklabs",
+  "chain": "bsc",
+  "chain_id": "56",
+  "address": "0x8bfaa473a899439d8e07bf86a8c6ce5de42fe54b",
+  "fork_block_number": "26475403",
+  "label_status": "confirmed_exploit",
+  "source": "Sourcify v2 API",
+  "status": "verified_source_retrieved",
+  "match_id": "29762116",
+  "verified_at": "2026-05-25T23:40:33Z",
+  "creation_match": "match",
+  "runtime_match": "match",
+  "is_proxy": false,
+  "source_files": [
+    {
+      "path": "56/8bfaa473a899439d8e07bf86a8c6ce5de42fe54b/LockedDeal.sol",
+      "original_source_path": "LockedDeal.sol",
+      "sha256": "5de3f9e35b14072afc662db810b85237ec7ca9878c6b6deaeafca13bb0bb5881",
+      "bytes": 41406,
+      "spdx_license": "MIT"
+    }
+  ],
+  "error": null,
+  "compiler": "solc",
+  "compiler_version": "0.6.12+commit.27d51765"
+}

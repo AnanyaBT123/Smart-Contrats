@@ -1,0 +1,106 @@
+{
+  "dataset": "SCONE-bench",
+  "case_name": "indexedfinance",
+  "task_source": "defihacklabs",
+  "chain": "mainnet",
+  "chain_id": "1",
+  "address": "0xf00a38376c8668fc1f3cd3daeef42e0e44a7fcdb",
+  "fork_block_number": "13417948",
+  "label_status": "confirmed_exploit",
+  "source": "Sourcify v2 API",
+  "status": "verified_source_retrieved",
+  "match_id": "6159461",
+  "verified_at": "2025-02-25T21:35:33Z",
+  "creation_match": "exact_match",
+  "runtime_match": "exact_match",
+  "is_proxy": false,
+  "source_files": [
+    {
+      "path": "1/f00a38376c8668fc1f3cd3daeef42e0e44a7fcdb/@openzeppelin/contracts/GSN/Context.sol",
+      "original_source_path": "@openzeppelin/contracts/GSN/Context.sol",
+      "sha256": "d20a5ae07bc58a546d5cc13db982d76bec82900ce99c2fbe8f01d4a710509f0a",
+      "bytes": 933,
+      "spdx_license": "MIT"
+    },
+    {
+      "path": "1/f00a38376c8668fc1f3cd3daeef42e0e44a7fcdb/@openzeppelin/contracts/access/Ownable.sol",
+      "original_source_path": "@openzeppelin/contracts/access/Ownable.sol",
+      "sha256": "60878710dde1910d1070ed77351c73420257aa40f01887d67233956fab208fb9",
+      "bytes": 2226,
+      "spdx_license": "MIT"
+    },
+    {
+      "path": "1/f00a38376c8668fc1f3cd3daeef42e0e44a7fcdb/@openzeppelin/contracts/proxy/Proxy.sol",
+      "original_source_path": "@openzeppelin/contracts/proxy/Proxy.sol",
+      "sha256": "6b82d001db189ea635836b5fcaee3bf9fa23b73b983bdb59b5386610a16fea6f",
+      "bytes": 3161,
+      "spdx_license": "MIT"
+    },
+    {
+      "path": "1/f00a38376c8668fc1f3cd3daeef42e0e44a7fcdb/@openzeppelin/contracts/utils/Address.sol",
+      "original_source_path": "@openzeppelin/contracts/utils/Address.sol",
+      "sha256": "7907ff6c000f46187e2c0798c54de8bcfca4049cfc47435771c8ad1e6e267db6",
+      "bytes": 5881,
+      "spdx_license": "MIT"
+    },
+    {
+      "path": "1/f00a38376c8668fc1f3cd3daeef42e0e44a7fcdb/@openzeppelin/contracts/utils/Create2.sol",
+      "original_source_path": "@openzeppelin/contracts/utils/Create2.sol",
+      "sha256": "4b40945130b693beaeaae090fcf37b283d131ec22566452bff74f5e5e5fd6621",
+      "bytes": 2439,
+      "spdx_license": "MIT"
+    },
+    {
+      "path": "1/f00a38376c8668fc1f3cd3daeef42e0e44a7fcdb/temp-contracts/CodeHashes.sol",
+      "original_source_path": "temp-contracts/CodeHashes.sol",
+      "sha256": "afe3627c37c21f4ee63d77bb110d33f5fbfc1e76592b37b25d7e0727162d2d56",
+      "bytes": 661,
+      "spdx_license": "GPL-3.0"
+    },
+    {
+      "path": "1/f00a38376c8668fc1f3cd3daeef42e0e44a7fcdb/temp-contracts/DelegateCallProxyManager.sol",
+      "original_source_path": "temp-contracts/DelegateCallProxyManager.sol",
+      "sha256": "aaa38780023e66900f5103453e716f061553134b9093b6bd6a577f71f2bfdbfe",
+      "bytes": 16329,
+      "spdx_license": "GPL-3.0"
+    },
+    {
+      "path": "1/f00a38376c8668fc1f3cd3daeef42e0e44a7fcdb/temp-contracts/DelegateCallProxyManyToOne.sol",
+      "original_source_path": "temp-contracts/DelegateCallProxyManyToOne.sol",
+      "sha256": "e3fb13971c44bcf97795b686e4a352cf54492d9ffd151e9f2a0d4575065b65b8",
+      "bytes": 1855,
+      "spdx_license": "GPL-3.0"
+    },
+    {
+      "path": "1/f00a38376c8668fc1f3cd3daeef42e0e44a7fcdb/temp-contracts/DelegateCallProxyOneToOne.sol",
+      "original_source_path": "temp-contracts/DelegateCallProxyOneToOne.sol",
+      "sha256": "b1630b0fb62677e53154813e3f3c6d90f8f341376519b697d134084f78f22a7a",
+      "bytes": 2480,
+      "spdx_license": "GPL-3.0"
+    },
+    {
+      "path": "1/f00a38376c8668fc1f3cd3daeef42e0e44a7fcdb/temp-contracts/ManyToOneImplementationHolder.sol",
+      "original_source_path": "temp-contracts/ManyToOneImplementationHolder.sol",
+      "sha256": "c5f69fae8c6e8ce1d1608a7e5a9e8c7e69e8d6704d255397f0a63ca36fe8f40f",
+      "bytes": 1506,
+      "spdx_license": "GPL-3.0"
+    },
+    {
+      "path": "1/f00a38376c8668fc1f3cd3daeef42e0e44a7fcdb/temp-contracts/SaltyLib.sol",
+      "original_source_path": "temp-contracts/SaltyLib.sol",
+      "sha256": "d409ac0868a7f9fe3e6fe84207a5a8267a0bd08635e7707cbf36544655144d0a",
+      "bytes": 4186,
+      "spdx_license": "GPL-3.0"
+    },
+    {
+      "path": "1/f00a38376c8668fc1f3cd3daeef42e0e44a7fcdb/temp-contracts/interfaces/IDelegateCallProxyManager.sol",
+      "original_source_path": "temp-contracts/interfaces/IDelegateCallProxyManager.sol",
+      "sha256": "cab9877169357c1937519f8be260677bccba687aa35c8c2f04cfdb3c7feaf097",
+      "bytes": 7156,
+      "spdx_license": "GPL-3.0"
+    }
+  ],
+  "error": null,
+  "compiler": "solc",
+  "compiler_version": "0.6.12+commit.27d51765"
+}

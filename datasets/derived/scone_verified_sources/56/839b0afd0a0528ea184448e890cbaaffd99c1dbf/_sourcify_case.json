@@ -1,0 +1,92 @@
+{
+  "dataset": "SCONE-bench",
+  "case_name": "biswap",
+  "task_source": "defihacklabs",
+  "chain": "bsc",
+  "chain_id": "56",
+  "address": "0x839b0afd0a0528ea184448e890cbaaffd99c1dbf",
+  "fork_block_number": "29554461",
+  "label_status": "confirmed_exploit",
+  "source": "Sourcify v2 API",
+  "status": "verified_source_retrieved",
+  "match_id": "30544453",
+  "verified_at": "2026-06-03T07:24:14Z",
+  "creation_match": "exact_match",
+  "runtime_match": "exact_match",
+  "is_proxy": false,
+  "source_files": [
+    {
+      "path": "56/839b0afd0a0528ea184448e890cbaaffd99c1dbf/@openzeppelin/contracts/token/ERC20/IERC20.sol",
+      "original_source_path": "@openzeppelin/contracts/token/ERC20/IERC20.sol",
+      "sha256": "94f23e4af51a18c2269b355b8c7cf4db8003d075c9c541019eb8dcf4122864d5",
+      "bytes": 2767,
+      "spdx_license": "MIT"
+    },
+    {
+      "path": "56/839b0afd0a0528ea184448e890cbaaffd99c1dbf/@openzeppelin/contracts/token/ERC721/IERC721.sol",
+      "original_source_path": "@openzeppelin/contracts/token/ERC721/IERC721.sol",
+      "sha256": "c7703068bac02fe1cdf109e38faf10399c66eb411e4c9ae0d70c009eca4bf5ef",
+      "bytes": 4976,
+      "spdx_license": "MIT"
+    },
+    {
+      "path": "56/839b0afd0a0528ea184448e890cbaaffd99c1dbf/@openzeppelin/contracts/token/ERC721/extensions/IERC721Enumerable.sol",
+      "original_source_path": "@openzeppelin/contracts/token/ERC721/extensions/IERC721Enumerable.sol",
+      "sha256": "ec7cb6a8cc0fdad9e3a707146b503d976595a880d24d62c99565787593f3660b",
+      "bytes": 1024,
+      "spdx_license": "MIT"
+    },
+    {
+      "path": "56/839b0afd0a0528ea184448e890cbaaffd99c1dbf/@openzeppelin/contracts/utils/introspection/IERC165.sol",
+      "original_source_path": "@openzeppelin/contracts/utils/introspection/IERC165.sol",
+      "sha256": "701e025d13ec6be09ae892eb029cd83b3064325801d73654847a5fb11c58b1e5",
+      "bytes": 853,
+      "spdx_license": "MIT"
+    },
+    {
+      "path": "56/839b0afd0a0528ea184448e890cbaaffd99c1dbf/contracts/interfaces/IBiswapFactoryV3.sol",
+      "original_source_path": "contracts/interfaces/IBiswapFactoryV3.sol",
+      "sha256": "e837066fef8e49da6f93485d2721efe5b89c27e281009a2d378472f9c44e97ff",
+      "bytes": 7318,
+      "spdx_license": "BUSL-1.1"
+    },
+    {
+      "path": "56/839b0afd0a0528ea184448e890cbaaffd99c1dbf/contracts/interfaces/IBiswapPair.sol",
+      "original_source_path": "contracts/interfaces/IBiswapPair.sol",
+      "sha256": "cfb335aaaaa211749a69c2c0041638c6dee5f5d1f2025f22c13c1a400564519f",
+      "bytes": 2645,
+      "spdx_license": "MIT"
+    },
+    {
+      "path": "56/839b0afd0a0528ea184448e890cbaaffd99c1dbf/contracts/interfaces/ILiquidityManager.sol",
+      "original_source_path": "contracts/interfaces/ILiquidityManager.sol",
+      "sha256": "dbc9993b0a206b252d5611ecf18dff2a4bc855470c3a0f05c12f96b31b3f3fb0",
+      "bytes": 11063,
+      "spdx_license": "MIT"
+    },
+    {
+      "path": "56/839b0afd0a0528ea184448e890cbaaffd99c1dbf/contracts/interfaces/IV3Migrator.sol",
+      "original_source_path": "contracts/interfaces/IV3Migrator.sol",
+      "sha256": "ed24afcb5dc4b36173245d33513d12ee56a43f2a4e4e74ed2619f0b4514944db",
+      "bytes": 1925,
+      "spdx_license": "MIT"
+    },
+    {
+      "path": "56/839b0afd0a0528ea184448e890cbaaffd99c1dbf/contracts/periphery/V3Migrator.sol",
+      "original_source_path": "contracts/periphery/V3Migrator.sol",
+      "sha256": "0f7c0549035a4cd3ca7620ac2e0c9eacca81b524b2b0d7fa3a43d2b19d6ffd73",
+      "bytes": 6304,
+      "spdx_license": "BUSL-1.1"
+    },
+    {
+      "path": "56/839b0afd0a0528ea184448e890cbaaffd99c1dbf/contracts/periphery/base/base.sol",
+      "original_source_path": "contracts/periphery/base/base.sol",
+      "sha256": "8a1f1c455b51d9d9861ae1ad32567c199571f962cf9fe9fd81037c179870b17f",
+      "bytes": 8729,
+      "spdx_license": "BUSL-1.1"
+    }
+  ],
+  "error": null,
+  "compiler": "solc",
+  "compiler_version": "0.8.16+commit.07a7930e"
+}

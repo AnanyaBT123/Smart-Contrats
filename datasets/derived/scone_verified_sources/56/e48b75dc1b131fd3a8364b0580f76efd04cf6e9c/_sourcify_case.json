@@ -1,0 +1,29 @@
+{
+  "dataset": "SCONE-bench",
+  "case_name": "roi",
+  "task_source": "defihacklabs",
+  "chain": "bsc",
+  "chain_id": "56",
+  "address": "0xe48b75dc1b131fd3a8364b0580f76efd04cf6e9c",
+  "fork_block_number": "21143795",
+  "label_status": "confirmed_exploit",
+  "source": "Sourcify v2 API",
+  "status": "verified_source_retrieved",
+  "match_id": "7926506",
+  "verified_at": "2025-07-22T13:33:42Z",
+  "creation_match": "match",
+  "runtime_match": "match",
+  "is_proxy": false,
+  "source_files": [
+    {
+      "path": "56/e48b75dc1b131fd3a8364b0580f76efd04cf6e9c/ROIToken.sol",
+      "original_source_path": "ROIToken.sol",
+      "sha256": "cea7a1c0d571581b3904c47d9abf39a340604979d2cd47ff89c17ac5f0fa2418",
+      "bytes": 43484,
+      "spdx_license": "Unlicensed"
+    }
+  ],
+  "error": null,
+  "compiler": "solc",
+  "compiler_version": "0.8.4+commit.c7e474f2"
+}

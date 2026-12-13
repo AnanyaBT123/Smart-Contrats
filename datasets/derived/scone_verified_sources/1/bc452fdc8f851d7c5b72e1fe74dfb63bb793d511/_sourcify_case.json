@@ -1,0 +1,99 @@
+{
+  "dataset": "SCONE-bench",
+  "case_name": "hedgeyfinance",
+  "task_source": "defihacklabs",
+  "chain": "mainnet",
+  "chain_id": "1",
+  "address": "0xbc452fdc8f851d7c5b72e1fe74dfb63bb793d511",
+  "fork_block_number": "19687889",
+  "label_status": "confirmed_exploit",
+  "source": "Sourcify v2 API",
+  "status": "verified_source_retrieved",
+  "match_id": "2064101",
+  "verified_at": "2024-08-08T14:30:02Z",
+  "creation_match": "exact_match",
+  "runtime_match": "exact_match",
+  "is_proxy": false,
+  "source_files": [
+    {
+      "path": "1/bc452fdc8f851d7c5b72e1fe74dfb63bb793d511/@openzeppelin/contracts/security/ReentrancyGuard.sol",
+      "original_source_path": "@openzeppelin/contracts/security/ReentrancyGuard.sol",
+      "sha256": "fa97ea556c990ee44f2ef4c80d4ef7d0af3f5f9b33a02142911140688106f5a9",
+      "bytes": 3127,
+      "spdx_license": "MIT"
+    },
+    {
+      "path": "1/bc452fdc8f851d7c5b72e1fe74dfb63bb793d511/@openzeppelin/contracts/token/ERC20/IERC20.sol",
+      "original_source_path": "@openzeppelin/contracts/token/ERC20/IERC20.sol",
+      "sha256": "7ebde70853ccafcf1876900dad458f46eb9444d591d39bfc58e952e2582f5587",
+      "bytes": 2737,
+      "spdx_license": "MIT"
+    },
+    {
+      "path": "1/bc452fdc8f851d7c5b72e1fe74dfb63bb793d511/@openzeppelin/contracts/token/ERC20/extensions/IERC20Permit.sol",
+      "original_source_path": "@openzeppelin/contracts/token/ERC20/extensions/IERC20Permit.sol",
+      "sha256": "b7383c48331f3cc9901fc05e5d5830fcd533699a77f3ee1e756a98681bfbb2ee",
+      "bytes": 2261,
+      "spdx_license": "MIT"
+    },
+    {
+      "path": "1/bc452fdc8f851d7c5b72e1fe74dfb63bb793d511/@openzeppelin/contracts/token/ERC20/utils/SafeERC20.sol",
+      "original_source_path": "@openzeppelin/contracts/token/ERC20/utils/SafeERC20.sol",
+      "sha256": "c8309ed2c1c7edf52a23833798c94507702248debfc4ed1f645e571e3c230f8b",
+      "bytes": 6913,
+      "spdx_license": "MIT"
+    },
+    {
+      "path": "1/bc452fdc8f851d7c5b72e1fe74dfb63bb793d511/@openzeppelin/contracts/utils/Address.sol",
+      "original_source_path": "@openzeppelin/contracts/utils/Address.sol",
+      "sha256": "8b85a2463eda119c2f42c34fa3d942b61aee65df381f48ed436fe8edb3a7d602",
+      "bytes": 9364,
+      "spdx_license": "MIT"
+    },
+    {
+      "path": "1/bc452fdc8f851d7c5b72e1fe74dfb63bb793d511/@openzeppelin/contracts/utils/cryptography/MerkleProof.sol",
+      "original_source_path": "@openzeppelin/contracts/utils/cryptography/MerkleProof.sol",
+      "sha256": "878acde5ffd208c8a7e0081cd1b7cdc87d15c51aa41d9f32cacd93b129f89df3",
+      "bytes": 9622,
+      "spdx_license": "MIT"
+    },
+    {
+      "path": "1/bc452fdc8f851d7c5b72e1fe74dfb63bb793d511/contracts/Periphery/ClaimCampaigns.sol",
+      "original_source_path": "contracts/Periphery/ClaimCampaigns.sol",
+      "sha256": "571fcaef5e4c1f79b494fc6cfa96f5a3ce3958da4ef2989e19f7369bdeb00d6a",
+      "bytes": 15197,
+      "spdx_license": "BUSL-1.1"
+    },
+    {
+      "path": "1/bc452fdc8f851d7c5b72e1fe74dfb63bb793d511/contracts/interfaces/ILockupPlans.sol",
+      "original_source_path": "contracts/interfaces/ILockupPlans.sol",
+      "sha256": "89d99f255801731b1e1bbd272cf1c53b43283825924c8bc35952f53631bc83c7",
+      "bytes": 277,
+      "spdx_license": "BUSL-1.1"
+    },
+    {
+      "path": "1/bc452fdc8f851d7c5b72e1fe74dfb63bb793d511/contracts/interfaces/IVestingPlans.sol",
+      "original_source_path": "contracts/interfaces/IVestingPlans.sol",
+      "sha256": "29f27072f5c8e136364eb486b76453fa1a5e4aa16386028846939c35fbd7e348",
+      "bytes": 333,
+      "spdx_license": "BUSL-1.1"
+    },
+    {
+      "path": "1/bc452fdc8f851d7c5b72e1fe74dfb63bb793d511/contracts/libraries/TimelockLibrary.sol",
+      "original_source_path": "contracts/libraries/TimelockLibrary.sol",
+      "sha256": "bd041ba8a74fd56d09393e7a7275756f7b1d29f8eb2cd238199c75e681cc7b34",
+      "bytes": 4555,
+      "spdx_license": "BUSL-1.1"
+    },
+    {
+      "path": "1/bc452fdc8f851d7c5b72e1fe74dfb63bb793d511/contracts/libraries/TransferHelper.sol",
+      "original_source_path": "contracts/libraries/TransferHelper.sol",
+      "sha256": "3e03c4709bc07ac00e2c52cca6c1c6e61ddb2021497b101f9d0a73375e43f4dc",
+      "bytes": 1918,
+      "spdx_license": "BUSL-1.1"
+    }
+  ],
+  "error": null,
+  "compiler": "solc",
+  "compiler_version": "0.8.19+commit.7dd6d404"
+}

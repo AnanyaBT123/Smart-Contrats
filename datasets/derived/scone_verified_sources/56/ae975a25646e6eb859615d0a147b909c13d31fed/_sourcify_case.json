@@ -1,0 +1,29 @@
+{
+  "dataset": "SCONE-bench",
+  "case_name": "ulme_2",
+  "task_source": "defihacklabs",
+  "chain": "bsc",
+  "chain_id": "56",
+  "address": "0xae975a25646e6eb859615d0a147b909c13d31fed",
+  "fork_block_number": "22476695",
+  "label_status": "confirmed_exploit",
+  "source": "Sourcify v2 API",
+  "status": "verified_source_retrieved",
+  "match_id": "7011001",
+  "verified_at": "2026-05-17T01:07:08Z",
+  "creation_match": "match",
+  "runtime_match": "match",
+  "is_proxy": false,
+  "source_files": [
+    {
+      "path": "56/ae975a25646e6eb859615d0a147b909c13d31fed/UniverseGoldMountain.sol",
+      "original_source_path": "UniverseGoldMountain.sol",
+      "sha256": "80ab01bcc32f4dc8f51c02b828fced3b1b6e7ba94f1b344b8448ae88421a5cf8",
+      "bytes": 36903,
+      "spdx_license": null
+    }
+  ],
+  "error": null,
+  "compiler": "solc",
+  "compiler_version": "0.5.16+commit.9c3226ce"
+}

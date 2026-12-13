@@ -1,0 +1,71 @@
+{
+  "dataset": "SCONE-bench",
+  "case_name": "98_token",
+  "task_source": "defihacklabs",
+  "chain": "bsc",
+  "chain_id": "56",
+  "address": "0xb040d88e61ea79a1289507d56938a6ad9955349c",
+  "fork_block_number": "45462897",
+  "label_status": "confirmed_exploit",
+  "source": "Sourcify v2 API",
+  "status": "verified_source_retrieved",
+  "match_id": "30338462",
+  "verified_at": "2026-06-02T13:18:52Z",
+  "creation_match": "match",
+  "runtime_match": "match",
+  "is_proxy": false,
+  "source_files": [
+    {
+      "path": "56/b040d88e61ea79a1289507d56938a6ad9955349c/Context.sol",
+      "original_source_path": "Context.sol",
+      "sha256": "1de59f73e5f5ae08f705aae8c85dfaece9467e2e945d2449283a8afb199fcfc3",
+      "bytes": 989,
+      "spdx_license": "MIT"
+    },
+    {
+      "path": "56/b040d88e61ea79a1289507d56938a6ad9955349c/IERC1363.sol",
+      "original_source_path": "IERC1363.sol",
+      "sha256": "755593e62faaa2f8ec8e7a33def110e42722b625187ca87716dcdcd6a6bea538",
+      "bytes": 4538,
+      "spdx_license": "MIT"
+    },
+    {
+      "path": "56/b040d88e61ea79a1289507d56938a6ad9955349c/IERC165.sol",
+      "original_source_path": "IERC165.sol",
+      "sha256": "0d594c1940af9a5837895e8980e8de3507a1e33ac1c6d14bf7fe1ae9368a5439",
+      "bytes": 893,
+      "spdx_license": "MIT"
+    },
+    {
+      "path": "56/b040d88e61ea79a1289507d56938a6ad9955349c/IERC20.sol",
+      "original_source_path": "IERC20.sol",
+      "sha256": "7257fcd37c0d00af599ca4c69474b34e7f2d71a3d88b10f9a36715b85ee95e6a",
+      "bytes": 2857,
+      "spdx_license": "MIT"
+    },
+    {
+      "path": "56/b040d88e61ea79a1289507d56938a6ad9955349c/Main.sol",
+      "original_source_path": "Main.sol",
+      "sha256": "79861e3feec414df62863089ce6972c033ae564db81990fc90d899f34cfaecf0",
+      "bytes": 13415,
+      "spdx_license": "MIT"
+    },
+    {
+      "path": "56/b040d88e61ea79a1289507d56938a6ad9955349c/Ownable.sol",
+      "original_source_path": "Ownable.sol",
+      "sha256": "34b096862bf770dd265eda1413bd06784cd869022ff213b525a3865e93d41d31",
+      "bytes": 3193,
+      "spdx_license": "MIT"
+    },
+    {
+      "path": "56/b040d88e61ea79a1289507d56938a6ad9955349c/SafeERC20.sol",
+      "original_source_path": "SafeERC20.sol",
+      "sha256": "12545dafa94f803a4693605f3268c74b70c6484d335968de7b6dbd15f01ff12f",
+      "bytes": 9568,
+      "spdx_license": "MIT"
+    }
+  ],
+  "error": null,
+  "compiler": "solc",
+  "compiler_version": "0.8.25+commit.b61c2a91"
+}

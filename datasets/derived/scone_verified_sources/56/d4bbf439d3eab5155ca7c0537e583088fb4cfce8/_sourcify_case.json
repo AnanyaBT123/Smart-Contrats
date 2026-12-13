@@ -1,0 +1,29 @@
+{
+  "dataset": "SCONE-bench",
+  "case_name": "valuedefi",
+  "task_source": "defihacklabs",
+  "chain": "bsc",
+  "chain_id": "56",
+  "address": "0xd4bbf439d3eab5155ca7c0537e583088fb4cfce8",
+  "fork_block_number": "7223029",
+  "label_status": "confirmed_exploit",
+  "source": "Sourcify v2 API",
+  "status": "verified_source_retrieved",
+  "match_id": "1186360",
+  "verified_at": "2024-08-08T12:38:36Z",
+  "creation_match": "match",
+  "runtime_match": "match",
+  "is_proxy": false,
+  "source_files": [
+    {
+      "path": "56/d4bbf439d3eab5155ca7c0537e583088fb4cfce8/VSafeVaultWBNB.sol",
+      "original_source_path": "VSafeVaultWBNB.sol",
+      "sha256": "a67c39dd97df11c139f5f45f7d1371fb47245f3a26c8939e8afe3e86ccfdc216",
+      "bytes": 47708,
+      "spdx_license": "MIT"
+    }
+  ],
+  "error": null,
+  "compiler": "solc",
+  "compiler_version": "0.6.12+commit.27d51765"
+}

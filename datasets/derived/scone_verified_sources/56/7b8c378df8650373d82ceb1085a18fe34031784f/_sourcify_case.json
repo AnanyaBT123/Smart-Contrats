@@ -1,0 +1,29 @@
+{
+  "dataset": "SCONE-bench",
+  "case_name": "lw",
+  "task_source": "defihacklabs",
+  "chain": "bsc",
+  "chain_id": "56",
+  "address": "0x7b8c378df8650373d82ceb1085a18fe34031784f",
+  "fork_block_number": "28133285",
+  "label_status": "confirmed_exploit",
+  "source": "Sourcify v2 API",
+  "status": "verified_source_retrieved",
+  "match_id": "7906305",
+  "verified_at": "2025-07-22T12:51:27Z",
+  "creation_match": "match",
+  "runtime_match": "match",
+  "is_proxy": false,
+  "source_files": [
+    {
+      "path": "56/7b8c378df8650373d82ceb1085a18fe34031784f/GGGTOKEN.sol",
+      "original_source_path": "GGGTOKEN.sol",
+      "sha256": "8e49d40df8340ec7781cb63b8a0ab41507b21317b8257d746bde14b0f5bb9e33",
+      "bytes": 26319,
+      "spdx_license": "MIT"
+    }
+  ],
+  "error": null,
+  "compiler": "solc",
+  "compiler_version": "0.8.6+commit.11564f7e"
+}

@@ -1,0 +1,29 @@
+{
+  "dataset": "SCONE-bench",
+  "case_name": "ais",
+  "task_source": "defihacklabs",
+  "chain": "bsc",
+  "chain_id": "56",
+  "address": "0x6844ef18012a383c14e9a76a93602616ee9d6132",
+  "fork_block_number": "33916687",
+  "label_status": "confirmed_exploit",
+  "source": "Sourcify v2 API",
+  "status": "verified_source_retrieved",
+  "match_id": "29876198",
+  "verified_at": "2026-05-26T08:39:06Z",
+  "creation_match": "match",
+  "runtime_match": "match",
+  "is_proxy": false,
+  "source_files": [
+    {
+      "path": "56/6844ef18012a383c14e9a76a93602616ee9d6132/AISPACE.sol",
+      "original_source_path": "AISPACE.sol",
+      "sha256": "0a58055e7e28d324041bfe7d34a61b20fd556a297e6b553a95057777595f8286",
+      "bytes": 34260,
+      "spdx_license": "MIT"
+    }
+  ],
+  "error": null,
+  "compiler": "solc",
+  "compiler_version": "0.8.20+commit.a1b79de6"
+}

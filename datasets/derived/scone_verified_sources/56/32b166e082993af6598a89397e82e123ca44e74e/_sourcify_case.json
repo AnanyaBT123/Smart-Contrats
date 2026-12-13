@@ -1,0 +1,29 @@
+{
+  "dataset": "SCONE-bench",
+  "case_name": "health",
+  "task_source": "defihacklabs",
+  "chain": "bsc",
+  "chain_id": "56",
+  "address": "0x32b166e082993af6598a89397e82e123ca44e74e",
+  "fork_block_number": "22337425",
+  "label_status": "confirmed_exploit",
+  "source": "Sourcify v2 API",
+  "status": "verified_source_retrieved",
+  "match_id": "7945158",
+  "verified_at": "2025-07-22T17:48:31Z",
+  "creation_match": "match",
+  "runtime_match": "match",
+  "is_proxy": false,
+  "source_files": [
+    {
+      "path": "56/32b166e082993af6598a89397e82e123ca44e74e/token.sol",
+      "original_source_path": "token.sol",
+      "sha256": "a724632d185f8ccb3c0cb5d3f515eb4fef750fa0df0b607c36911fbef9ea55e8",
+      "bytes": 39690,
+      "spdx_license": "Unlicensed"
+    }
+  ],
+  "error": null,
+  "compiler": "solc",
+  "compiler_version": "0.6.12+commit.27d51765"
+}

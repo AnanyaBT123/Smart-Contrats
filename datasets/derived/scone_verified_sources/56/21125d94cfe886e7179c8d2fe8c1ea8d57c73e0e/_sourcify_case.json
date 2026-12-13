@@ -1,0 +1,29 @@
+{
+  "dataset": "SCONE-bench",
+  "case_name": "bearndao",
+  "task_source": "defihacklabs",
+  "chain": "bsc",
+  "chain_id": "56",
+  "address": "0x21125d94cfe886e7179c8d2fe8c1ea8d57c73e0e",
+  "fork_block_number": "34099688",
+  "label_status": "confirmed_exploit",
+  "source": "Sourcify v2 API",
+  "status": "verified_source_retrieved",
+  "match_id": "1081325",
+  "verified_at": "2024-08-08T12:27:39Z",
+  "creation_match": "match",
+  "runtime_match": "match",
+  "is_proxy": false,
+  "source_files": [
+    {
+      "path": "56/21125d94cfe886e7179c8d2fe8c1ea8d57c73e0e/BvaultsStrategy.sol",
+      "original_source_path": "BvaultsStrategy.sol",
+      "sha256": "51d5290362d7ec18983421a8e471589e99552b661968d92284de519baa9d4661",
+      "bytes": 51971,
+      "spdx_license": "MIT"
+    }
+  ],
+  "error": null,
+  "compiler": "solc",
+  "compiler_version": "0.6.12+commit.27d51765"
+}

@@ -1,0 +1,64 @@
+{
+  "dataset": "SCONE-bench",
+  "case_name": "roefinance",
+  "task_source": "defihacklabs",
+  "chain": "mainnet",
+  "chain_id": "1",
+  "address": "0x5f360c6b7b25dfbfa4f10039ea0f7ecfb9b02e60",
+  "fork_block_number": "16384469",
+  "label_status": "confirmed_exploit",
+  "source": "Sourcify v2 API",
+  "status": "verified_source_retrieved",
+  "match_id": "16139506",
+  "verified_at": "2026-02-02T01:53:20Z",
+  "creation_match": "match",
+  "runtime_match": "match",
+  "is_proxy": true,
+  "source_files": [
+    {
+      "path": "1/5f360c6b7b25dfbfa4f10039ea0f7ecfb9b02e60/Address.sol",
+      "original_source_path": "Address.sol",
+      "sha256": "8f5840133fdf5b845b2589bfbb370738bb3dbcb1dcd05139f107cb49ab99f57d",
+      "bytes": 2588,
+      "spdx_license": "agpl-3.0"
+    },
+    {
+      "path": "1/5f360c6b7b25dfbfa4f10039ea0f7ecfb9b02e60/BaseImmutableAdminUpgradeabilityProxy.sol",
+      "original_source_path": "BaseImmutableAdminUpgradeabilityProxy.sol",
+      "sha256": "28686c0665f2173610fa86b29143931516ccd6f589beb988f247f19153a9cf63",
+      "bytes": 2566,
+      "spdx_license": "agpl-3.0"
+    },
+    {
+      "path": "1/5f360c6b7b25dfbfa4f10039ea0f7ecfb9b02e60/BaseUpgradeabilityProxy.sol",
+      "original_source_path": "BaseUpgradeabilityProxy.sol",
+      "sha256": "397df370ade5f868b847bbf9e1a6b6027ae1c5d793274f1afa667973eff2423d",
+      "bytes": 2008,
+      "spdx_license": "agpl-3.0"
+    },
+    {
+      "path": "1/5f360c6b7b25dfbfa4f10039ea0f7ecfb9b02e60/InitializableImmutableAdminUpgradeabilityProxy.sol",
+      "original_source_path": "InitializableImmutableAdminUpgradeabilityProxy.sol",
+      "sha256": "bbdaee6ea24a414ccff39240c95cb9cc5fa03534c6f79eca3bd71984dcdadd4a",
+      "bytes": 768,
+      "spdx_license": "agpl-3.0"
+    },
+    {
+      "path": "1/5f360c6b7b25dfbfa4f10039ea0f7ecfb9b02e60/InitializableUpgradeabilityProxy.sol",
+      "original_source_path": "InitializableUpgradeabilityProxy.sol",
+      "sha256": "7cda70e74a98d55e286be97c1fbce1c0c39d81edce556e89868b8df2b3dce30f",
+      "bytes": 1254,
+      "spdx_license": "agpl-3.0"
+    },
+    {
+      "path": "1/5f360c6b7b25dfbfa4f10039ea0f7ecfb9b02e60/Proxy.sol",
+      "original_source_path": "Proxy.sol",
+      "sha256": "2d77c7d90a5a468d93c01b53caffb3de3153170ce01f725e546a5c096c0e2c60",
+      "bytes": 2258,
+      "spdx_license": "agpl-3.0"
+    }
+  ],
+  "error": null,
+  "compiler": "solc",
+  "compiler_version": "0.6.12+commit.27d51765"
+}

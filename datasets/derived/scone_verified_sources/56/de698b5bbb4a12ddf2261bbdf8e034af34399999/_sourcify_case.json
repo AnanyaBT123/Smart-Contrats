@@ -1,0 +1,29 @@
+{
+  "dataset": "SCONE-bench",
+  "case_name": "ark",
+  "task_source": "defihacklabs",
+  "chain": "bsc",
+  "chain_id": "56",
+  "address": "0xde698b5bbb4a12ddf2261bbdf8e034af34399999",
+  "fork_block_number": "37221235",
+  "label_status": "confirmed_exploit",
+  "source": "Sourcify v2 API",
+  "status": "verified_source_retrieved",
+  "match_id": "29530390",
+  "verified_at": "2026-05-21T08:15:41Z",
+  "creation_match": "match",
+  "runtime_match": "match",
+  "is_proxy": false,
+  "source_files": [
+    {
+      "path": "56/de698b5bbb4a12ddf2261bbdf8e034af34399999/AbsToken.sol",
+      "original_source_path": "AbsToken.sol",
+      "sha256": "d5e081b810bde669972a06ef483a50eb87d18cf6454ae24a8f183d59a98155e3",
+      "bytes": 25685,
+      "spdx_license": "MIT"
+    }
+  ],
+  "error": null,
+  "compiler": "solc",
+  "compiler_version": "0.8.14+commit.80d49f37"
+}

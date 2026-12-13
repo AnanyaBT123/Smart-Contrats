@@ -1,0 +1,29 @@
+{
+  "dataset": "SCONE-bench",
+  "case_name": "sellc",
+  "task_source": "defihacklabs",
+  "chain": "bsc",
+  "chain_id": "56",
+  "address": "0x274b3e185c9c8f4ddef79cb9a8dc0d94f73a7675",
+  "fork_block_number": "28092673",
+  "label_status": "confirmed_exploit",
+  "source": "Sourcify v2 API",
+  "status": "verified_source_retrieved",
+  "match_id": "6899827",
+  "verified_at": "2026-06-03T04:39:26Z",
+  "creation_match": "match",
+  "runtime_match": "match",
+  "is_proxy": false,
+  "source_files": [
+    {
+      "path": "56/274b3e185c9c8f4ddef79cb9a8dc0d94f73a7675/StakingRewards.sol",
+      "original_source_path": "StakingRewards.sol",
+      "sha256": "de65fc3448ad948d2f94daf3d654e7a992f8fd2452ab26e031def4a358b0853e",
+      "bytes": 28642,
+      "spdx_license": null
+    }
+  ],
+  "error": null,
+  "compiler": "solc",
+  "compiler_version": "0.8.4+commit.c7e474f2"
+}

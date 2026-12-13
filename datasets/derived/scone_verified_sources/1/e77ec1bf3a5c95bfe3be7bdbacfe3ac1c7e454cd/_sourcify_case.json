@@ -1,0 +1,29 @@
+{
+  "dataset": "SCONE-bench",
+  "case_name": "miner",
+  "task_source": "defihacklabs",
+  "chain": "mainnet",
+  "chain_id": "1",
+  "address": "0xe77ec1bf3a5c95bfe3be7bdbacfe3ac1c7e454cd",
+  "fork_block_number": "19226507",
+  "label_status": "confirmed_exploit",
+  "source": "Sourcify v2 API",
+  "status": "verified_source_retrieved",
+  "match_id": "1902136",
+  "verified_at": "2024-08-08T14:07:56Z",
+  "creation_match": "match",
+  "runtime_match": "match",
+  "is_proxy": false,
+  "source_files": [
+    {
+      "path": "1/e77ec1bf3a5c95bfe3be7bdbacfe3ac1c7e454cd/ERC_X.sol",
+      "original_source_path": "ERC_X.sol",
+      "sha256": "23d76b240acf973ce4918127236ef2c8ecae35483856f8458020f0e237d02ce7",
+      "bytes": 78801,
+      "spdx_license": "MIT"
+    }
+  ],
+  "error": null,
+  "compiler": "solc",
+  "compiler_version": "0.8.24+commit.e11b9ed9"
+}

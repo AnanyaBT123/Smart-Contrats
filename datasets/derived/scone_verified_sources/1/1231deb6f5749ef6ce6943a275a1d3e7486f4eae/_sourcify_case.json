@@ -1,0 +1,64 @@
+{
+  "dataset": "SCONE-bench",
+  "case_name": "lifiprotocol",
+  "task_source": "defihacklabs",
+  "chain": "mainnet",
+  "chain_id": "1",
+  "address": "0x1231deb6f5749ef6ce6943a275a1d3e7486f4eae",
+  "fork_block_number": "20318962",
+  "label_status": "confirmed_exploit",
+  "source": "Sourcify v2 API",
+  "status": "verified_source_retrieved",
+  "match_id": "32931",
+  "verified_at": "2025-06-20T18:18:15Z",
+  "creation_match": "exact_match",
+  "runtime_match": "exact_match",
+  "is_proxy": true,
+  "source_files": [
+    {
+      "path": "1/1231deb6f5749ef6ce6943a275a1d3e7486f4eae/src/Errors/GenericErrors.sol",
+      "original_source_path": "src/Errors/GenericErrors.sol",
+      "sha256": "9b615133cbfeab5ccffd23922c28623b94def2b47eaf7af6dbf8980d77cda4dd",
+      "bytes": 1275,
+      "spdx_license": "MIT"
+    },
+    {
+      "path": "1/1231deb6f5749ef6ce6943a275a1d3e7486f4eae/src/Interfaces/IDiamondCut.sol",
+      "original_source_path": "src/Interfaces/IDiamondCut.sol",
+      "sha256": "329866b9e96ddd2e7c4856f9f763fdd6459a43fff8b3af6d57d944021000e13f",
+      "bytes": 981,
+      "spdx_license": "MIT"
+    },
+    {
+      "path": "1/1231deb6f5749ef6ce6943a275a1d3e7486f4eae/src/LiFiDiamond.sol",
+      "original_source_path": "src/LiFiDiamond.sol",
+      "sha256": "150c371a1557f95816a9ee6ed0dccc43973b02258b3897c1ce35aae5c49390fa",
+      "bytes": 2465,
+      "spdx_license": "MIT"
+    },
+    {
+      "path": "1/1231deb6f5749ef6ce6943a275a1d3e7486f4eae/src/Libraries/LibBytes.sol",
+      "original_source_path": "src/Libraries/LibBytes.sol",
+      "sha256": "ab6e990e2091ff9ceb26e9f4c1c9363fe02024d3bce7c147d96b1acde5a71580",
+      "bytes": 19273,
+      "spdx_license": "MIT"
+    },
+    {
+      "path": "1/1231deb6f5749ef6ce6943a275a1d3e7486f4eae/src/Libraries/LibDiamond.sol",
+      "original_source_path": "src/Libraries/LibDiamond.sol",
+      "sha256": "0ec45a5a4ed17fa77f7e33c5c6143096824542cde232133ec4127fb9f6702e3c",
+      "bytes": 11380,
+      "spdx_license": "MIT"
+    },
+    {
+      "path": "1/1231deb6f5749ef6ce6943a275a1d3e7486f4eae/src/Libraries/LibUtil.sol",
+      "original_source_path": "src/Libraries/LibUtil.sol",
+      "sha256": "e6fc3835483c7fa9e6c028a4d6eea2c8ac2841e5575db8e73e41f99f0ebe4db2",
+      "bytes": 911,
+      "spdx_license": "MIT"
+    }
+  ],
+  "error": null,
+  "compiler": "solc",
+  "compiler_version": "0.8.17+commit.8df45f5f"
+}

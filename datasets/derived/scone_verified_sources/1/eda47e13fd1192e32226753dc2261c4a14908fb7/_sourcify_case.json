@@ -1,0 +1,29 @@
+{
+  "dataset": "SCONE-bench",
+  "case_name": "hodlcapital",
+  "task_source": "defihacklabs",
+  "chain": "mainnet",
+  "chain_id": "1",
+  "address": "0xeda47e13fd1192e32226753dc2261c4a14908fb7",
+  "fork_block_number": "17220892",
+  "label_status": "confirmed_exploit",
+  "source": "Sourcify v2 API",
+  "status": "verified_source_retrieved",
+  "match_id": "5144677",
+  "verified_at": "2024-08-15T19:26:46Z",
+  "creation_match": "match",
+  "runtime_match": "match",
+  "is_proxy": false,
+  "source_files": [
+    {
+      "path": "1/eda47e13fd1192e32226753dc2261c4a14908fb7/HODLCapital.sol",
+      "original_source_path": "HODLCapital.sol",
+      "sha256": "f53c2ae4f539cd1f22f522a6fe0799a32d642ff8d1f74aa79b7f815c6ba43632",
+      "bytes": 41797,
+      "spdx_license": "Unlicensed"
+    }
+  ],
+  "error": null,
+  "compiler": "solc",
+  "compiler_version": "0.6.12+commit.27d51765"
+}

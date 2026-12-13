@@ -1,0 +1,29 @@
+{
+  "dataset": "SCONE-bench",
+  "case_name": "gangsterfinance",
+  "task_source": "defihacklabs",
+  "chain": "bsc",
+  "chain_id": "56",
+  "address": "0xe968d2e4adc89609773571301abec3399d163c3b",
+  "fork_block_number": "51782712",
+  "label_status": "confirmed_exploit",
+  "source": "Sourcify v2 API",
+  "status": "verified_source_retrieved",
+  "match_id": "48546802",
+  "verified_at": "2026-09-10T09:48:40Z",
+  "creation_match": "match",
+  "runtime_match": "match",
+  "is_proxy": false,
+  "source_files": [
+    {
+      "path": "56/e968d2e4adc89609773571301abec3399d163c3b/TokenVault.sol",
+      "original_source_path": "TokenVault.sol",
+      "sha256": "57a666aafe6aa7cb521b66538a0a23bfd8bc9a465a54b1bef0c7dbefd821db0e",
+      "bytes": 26288,
+      "spdx_license": null
+    }
+  ],
+  "error": null,
+  "compiler": "solc",
+  "compiler_version": "0.5.17+commit.d19bba13"
+}

@@ -1,0 +1,1505 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Security Analyzer</title>
+
+<!-- Premium Icons -->
+<link rel="stylesheet"
+href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+
+<style>
+
+/* =================================
+   DESIGN SYSTEM
+================================= */
+
+:root {
+    --bg: #080808;
+    --sidebar: #0b0b0b;
+    --panel: #141414;
+    --panel2: #191919;
+    --panel3: #202020;
+
+    --border: #292929;
+    --border-light: #333333;
+
+    --white: #f5f5f5;
+    --text: #dedede;
+    --muted: #999999;
+
+    --red: #e51e36;
+    --red-soft: rgba(229,30,54,.13);
+    --red-border: rgba(229,30,54,.32);
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scrollbar-width: none;
+}
+
+html::-webkit-scrollbar,
+body::-webkit-scrollbar,
+*::-webkit-scrollbar {
+    display: none;
+    width: 0;
+    height: 0;
+}
+
+body {
+    height: 100vh;
+    overflow: hidden;
+
+    background: var(--bg);
+    color: var(--white);
+
+    font-family:
+        -apple-system,
+        BlinkMacSystemFont,
+        "SF Pro Display",
+        "Helvetica Neue",
+        Arial,
+        sans-serif;
+
+    -webkit-font-smoothing: antialiased;
+}
+
+
+/* =================================
+   APPLICATION LAYOUT
+================================= */
+
+.app {
+    display: grid;
+
+    grid-template-columns: 323px minmax(0,1fr);
+
+    height: 100vh;
+    overflow: hidden;
+}
+
+
+/* =================================
+   LEFT STATIC SIDEBAR
+================================= */
+
+.sidebar {
+    position: fixed;
+
+    top: 0;
+    left: 0;
+
+    width: 323px;
+    height: 100vh;
+
+    overflow: hidden;
+
+    background: var(--sidebar);
+
+    border-right: 1px solid var(--border);
+
+    padding: 38px 20px;
+
+    display: flex;
+    flex-direction: column;
+
+    z-index: 100;
+}
+
+.brand {
+    padding: 0 16px;
+    margin-bottom: 54px;
+    flex-shrink: 0;
+}
+
+.brand-icon {
+    width: 57px;
+    height: 57px;
+
+    border-radius: 15px;
+
+    background: #291216;
+    color: var(--red);
+
+    display: grid;
+    place-items: center;
+
+    font-size: 26px;
+
+    margin-bottom: 15px;
+}
+
+.brand-name {
+    font-size: 22px;
+    font-weight: 750;
+    letter-spacing: -.7px;
+}
+
+.brand-subtitle {
+    color: var(--muted);
+    font-size: 15px;
+    margin-top: 6px;
+}
+
+
+/* =================================
+   SIDEBAR NAVIGATION
+================================= */
+
+.navigation {
+    display: flex;
+    flex-direction: column;
+    gap: 7px;
+    flex-shrink: 0;
+}
+
+.nav-item {
+    display: flex;
+    align-items: center;
+    gap: 17px;
+
+    padding: 14px 16px;
+
+    border-radius: 13px;
+
+    color: #c7c7c7;
+
+    font-size: 16px;
+    font-weight: 500;
+
+    cursor: pointer;
+
+    /* No vertical accent line */
+    border: none !important;
+    border-left: none !important;
+
+    transition: background .2s, color .2s;
+}
+
+.nav-item:hover {
+    background: #191919;
+    color: white;
+}
+
+.nav-item.active {
+    background: var(--red-soft);
+    color: white;
+
+    border: none !important;
+    border-left: none !important;
+
+    border-radius: 13px;
+}
+
+.nav-icon {
+    width: 24px;
+    text-align: center;
+
+    font-size: 19px;
+    color: #aaa;
+}
+
+.nav-item.active .nav-icon {
+    color: white;
+}
+
+.sidebar-divider {
+    height: 1px;
+    background: var(--border);
+
+    margin: 24px 5px;
+
+    flex-shrink: 0;
+}
+
+
+/* =================================
+   MAIN WORKSPACE
+================================= */
+
+.main {
+    grid-column: 2;
+
+    height: 100vh;
+    min-width: 0;
+
+    overflow-y: auto;
+    overflow-x: hidden;
+
+    padding: 38px 26px;
+
+    scrollbar-width: none;
+}
+
+.main::-webkit-scrollbar {
+    display: none;
+}
+
+
+/* =================================
+   TOP BAR
+================================= */
+
+.topbar {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+
+    gap: 20px;
+
+    margin-bottom: 50px;
+}
+
+.search-box {
+    height: 53px;
+    max-width: 770px;
+
+    flex: 1;
+
+    display: flex;
+    align-items: center;
+    gap: 14px;
+
+    background: var(--panel2);
+
+    border: 1px solid var(--border);
+    border-radius: 17px;
+
+    padding: 0 20px;
+}
+
+.search-box i {
+    color: #aaa;
+    font-size: 17px;
+}
+
+.search-box input {
+    flex: 1;
+    min-width: 0;
+
+    background: transparent;
+    border: none;
+    outline: none;
+
+    color: white;
+    font-size: 16px;
+}
+
+.search-box input::placeholder {
+    color: #929292;
+}
+
+.shortcut {
+    background: #292929;
+    color: #aaa;
+
+    padding: 5px 10px;
+    border-radius: 8px;
+
+    font-size: 13px;
+}
+
+.top-actions {
+    display: flex;
+    gap: 15px;
+}
+
+
+/* =================================
+   FLAT BUTTONS
+================================= */
+
+button {
+    font-family: inherit;
+    cursor: pointer;
+}
+
+.btn {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 10px;
+
+    padding: 13px 21px;
+
+    border-radius: 14px;
+
+    font-size: 15px;
+    font-weight: 650;
+
+    color: white;
+    background: transparent;
+
+    border: 1px solid var(--border);
+
+    transition: .2s;
+    white-space: nowrap;
+}
+
+.btn:hover {
+    background: #202020;
+}
+
+.btn-primary {
+    background: var(--red);
+    border: 1px solid var(--red);
+}
+
+.btn-primary:hover {
+    background: #c91830;
+}
+
+.btn i {
+    font-size: 15px;
+}
+
+
+/* =================================
+   PAGE HEADING
+================================= */
+
+.page-eyebrow {
+    color: var(--muted);
+    font-size: 15px;
+
+    margin-bottom: 10px;
+}
+
+.page-title {
+    font-size: 42px;
+    letter-spacing: -1.5px;
+
+    font-weight: 750;
+
+    margin-bottom: 38px;
+}
+
+
+/* =================================
+   THREE COLUMN CONTENT STRUCTURE
+================================= */
+
+.content-layout {
+    display: grid;
+
+    grid-template-columns: minmax(0,1fr) 370px;
+
+    gap: 26px;
+    align-items: start;
+}
+
+
+/* =================================
+   VULNERABILITY CARD
+================================= */
+
+.vulnerability-card {
+    background: linear-gradient(
+        145deg,
+        #151515,
+        #101010
+    );
+
+    border: 1px solid var(--border);
+    border-radius: 22px;
+
+    overflow: hidden;
+    min-width: 0;
+}
+
+.vulnerability-header {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+
+    gap: 15px;
+
+    padding: 20px 25px;
+
+    background: #171717;
+    border-bottom: 1px solid var(--border);
+
+    cursor: pointer;
+}
+
+.vuln-heading {
+    display: flex;
+    align-items: center;
+    gap: 17px;
+
+    font-size: 19px;
+    font-weight: 700;
+
+    min-width: 0;
+}
+
+.chevron {
+    font-size: 17px;
+    color: #ddd;
+
+    transition: transform .2s;
+}
+
+.collapsed .chevron {
+    transform: rotate(-90deg);
+}
+
+.vuln-badge {
+    white-space: nowrap;
+
+    background: var(--red-soft);
+    border: 1px solid var(--red-border);
+
+    color: var(--red);
+
+    padding: 9px 15px;
+    border-radius: 30px;
+
+    font-size: 14px;
+    font-weight: 700;
+}
+
+
+/* =================================
+   VULNERABILITY DETAILS
+================================= */
+
+.vulnerability-body {
+    padding: 18px 14px 16px;
+}
+
+.details-grid {
+    display: grid;
+
+    grid-template-columns: .8fr 1.5fr;
+
+    gap: 15px;
+    margin-bottom: 15px;
+}
+
+.detail-box,
+.threat-box {
+    display: flex;
+    align-items: center;
+    gap: 17px;
+
+    padding: 15px 18px;
+
+    background: var(--panel2);
+
+    border: 1px solid #252525;
+    border-radius: 15px;
+
+    min-width: 0;
+}
+
+.detail-icon {
+    color: #bbb;
+    font-size: 21px;
+
+    width: 30px;
+    flex-shrink: 0;
+
+    text-align: center;
+}
+
+.detail-label {
+    color: var(--muted);
+    font-size: 14px;
+
+    margin-bottom: 6px;
+}
+
+.detail-value {
+    font-size: 16px;
+    line-height: 1.5;
+
+    overflow-wrap: anywhere;
+}
+
+.threat-box {
+    margin-bottom: 15px;
+}
+
+.threat-box .detail-icon {
+    color: #aaa;
+}
+
+
+/* =================================
+   CODE EDITOR
+================================= */
+
+.code-editor {
+    display: flex;
+
+    background: #151515;
+
+    border: 1px solid #282828;
+    border-radius: 17px;
+
+    overflow-x: auto;
+    overflow-y: hidden;
+
+    scrollbar-width: none;
+
+    margin-bottom: 18px;
+}
+
+.code-editor::-webkit-scrollbar {
+    display: none;
+}
+
+.line-numbers {
+    display: flex;
+    flex-direction: column;
+
+    padding: 21px 17px;
+
+    color: #858585;
+    background: #191919;
+
+    border-right: 1px solid #292929;
+
+    font-family: Consolas, monospace;
+    font-size: 15px;
+    line-height: 2.1;
+
+    text-align: right;
+    flex-shrink: 0;
+}
+
+.code-content {
+    padding: 21px 20px;
+    min-width: max-content;
+}
+
+pre {
+    font-family: Consolas, monospace;
+
+    color: #ddd;
+
+    font-size: 15px;
+    line-height: 2.1;
+}
+
+.comment {
+    color: #999;
+    font-style: italic;
+}
+
+.keyword,
+.code-red {
+    color: var(--red);
+}
+
+
+/* =================================
+   STATUS
+================================= */
+
+.status-box {
+    display: flex;
+    align-items: center;
+    gap: 14px;
+
+    padding: 17px 20px;
+
+    background: #171717;
+
+    border: 1px solid #292929;
+    border-radius: 15px;
+
+    font-size: 17px;
+    font-weight: 600;
+}
+
+.status-icon {
+    width: 29px;
+    height: 29px;
+
+    display: grid;
+    place-items: center;
+
+    border: 2px solid var(--red);
+    color: var(--red);
+
+    border-radius: 50%;
+
+    font-size: 14px;
+    flex-shrink: 0;
+}
+
+.red {
+    color: var(--red);
+}
+
+.collapsed .vulnerability-body {
+    display: none;
+}
+
+
+/* =================================
+   RIGHT STATIC SECTION
+================================= */
+
+.right-column {
+    position: fixed;
+
+    top: 168px;
+    right: 26px;
+    bottom: 25px;
+
+    width: 370px;
+
+    display: grid;
+
+    grid-template-rows: minmax(0,1fr) minmax(0,1fr);
+
+    gap: 25px;
+
+    margin: 0;
+
+    overflow: hidden;
+
+    min-height: 0;
+    z-index: 50;
+}
+
+
+/* =================================
+   RIGHT SIDE CARDS
+================================= */
+
+.info-panel {
+    width: 100%;
+    height: 100%;
+
+    min-height: 0;
+    min-width: 0;
+
+    overflow-y: auto;
+    overflow-x: hidden;
+
+    scrollbar-width: none;
+
+    background: linear-gradient(
+        145deg,
+        #171717,
+        #101010
+    );
+
+    border: 1px solid var(--border);
+    border-radius: 20px;
+
+    padding: 23px;
+}
+
+.info-panel::-webkit-scrollbar {
+    display: none;
+}
+
+.panel-heading {
+    display: flex;
+    align-items: center;
+    gap: 14px;
+
+    font-size: 19px;
+    font-weight: 700;
+
+    margin-bottom: 23px;
+}
+
+.panel-heading i {
+    font-size: 21px;
+    color: #ccc;
+}
+
+
+/* =================================
+   ANALYSIS SUMMARY
+================================= */
+
+.summary-row {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+
+    padding: 14px 0;
+
+    border-bottom: 1px solid #292929;
+
+    font-size: 16px;
+    color: #ccc;
+}
+
+.summary-row:last-child {
+    border-bottom: none;
+    padding-bottom: 0;
+}
+
+.summary-row strong {
+    font-size: 18px;
+    color: white;
+}
+
+.summary-row strong.red {
+    color: var(--red);
+}
+
+
+/* =================================
+   ANALYSIS PIPELINE
+================================= */
+
+.pipeline {
+    display: flex;
+    flex-direction: column;
+}
+
+.pipeline-step {
+    display: flex;
+    gap: 18px;
+
+    position: relative;
+
+    padding-bottom: 29px;
+}
+
+.pipeline-step:last-child {
+    padding-bottom: 0;
+}
+
+.step-number {
+    width: 40px;
+    height: 40px;
+
+    flex-shrink: 0;
+
+    display: grid;
+    place-items: center;
+
+    border-radius: 50%;
+
+    background: #333;
+    color: white;
+
+    font-size: 17px;
+    font-weight: 700;
+
+    z-index: 1;
+}
+
+.pipeline-step:first-child .step-number {
+    background: #a91c30;
+}
+
+.step-line {
+    position: absolute;
+
+    left: 19px;
+    top: 40px;
+
+    height: calc(100% - 39px);
+    width: 2px;
+
+    background: #454545;
+}
+
+.pipeline-step:last-child .step-line {
+    display: none;
+}
+
+.step-title {
+    font-size: 17px;
+    font-weight: 700;
+
+    margin: 4px 0 6px;
+}
+
+.step-description {
+    color: #aaa;
+    font-size: 14px;
+    line-height: 1.5;
+}
+
+
+/* =================================
+   RESPONSIVE LAYOUT
+================================= */
+
+@media(max-width:1250px) {
+
+    .app {
+        grid-template-columns: 265px minmax(0,1fr);
+    }
+
+    .sidebar {
+        width: 265px;
+    }
+
+    .content-layout {
+        grid-template-columns: minmax(0,1fr) 310px;
+        gap: 18px;
+    }
+
+    .right-column {
+        width: 310px;
+        right: 20px;
+    }
+
+}
+
+@media(max-width:950px) {
+
+    .right-column {
+        position: static;
+
+        width: 100%;
+
+        display: grid;
+
+        grid-template-columns: repeat(2,minmax(0,1fr));
+        grid-template-rows: auto;
+
+        margin-top: 0;
+    }
+
+    .info-panel {
+        height: auto;
+    }
+
+    .content-layout {
+        grid-template-columns: 1fr;
+    }
+
+}
+
+@media(max-width:680px) {
+
+    body {
+        height: auto;
+        overflow: auto;
+    }
+
+    .app {
+        display: flex;
+        flex-direction: column;
+
+        height: auto;
+        overflow: visible;
+    }
+
+    .sidebar {
+        position: relative;
+
+        width: 100%;
+        height: auto;
+
+        padding: 20px;
+    }
+
+    .brand {
+        margin-bottom: 20px;
+    }
+
+    .navigation {
+        display: grid;
+        grid-template-columns: repeat(2,minmax(0,1fr));
+    }
+
+    .main {
+        height: auto;
+        overflow: visible;
+
+        padding: 20px 14px;
+    }
+
+    .topbar {
+        flex-wrap: wrap;
+        margin-bottom: 30px;
+    }
+
+    .search-box {
+        flex-basis: 100%;
+    }
+
+    .page-title {
+        font-size: 30px;
+    }
+
+    .content-layout {
+        display: flex;
+        flex-direction: column;
+    }
+
+    .right-column {
+        position: static;
+
+        width: 100%;
+
+        display: flex;
+        flex-direction: column;
+
+        margin-top: 0;
+        overflow: visible;
+    }
+
+    .info-panel {
+        height: auto;
+    }
+
+    .details-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .vulnerability-header {
+        flex-wrap: wrap;
+    }
+
+}
+
+</style>
+</head>
+
+
+<body>
+
+<div class="app">
+
+
+<!-- =================================
+     LEFT SIDEBAR
+================================== -->
+
+<aside class="sidebar">
+
+    <div class="brand">
+
+        <div class="brand-icon">
+            <i class="fa-solid fa-code"></i>
+        </div>
+
+        <div class="brand-name">
+            Security Analyzer
+        </div>
+
+        <div class="brand-subtitle">
+            Smart Contract Analysis Suite
+        </div>
+
+    </div>
+
+
+    <nav class="navigation">
+
+        <div class="nav-item">
+
+            <i class="fa-solid fa-table-cells-large nav-icon"></i>
+
+            Dashboard
+
+        </div>
+
+
+        <div class="nav-item active">
+
+            <i class="fa-solid fa-shield-halved nav-icon"></i>
+
+            Detected Vulnerabilities
+
+        </div>
+
+
+        <div class="nav-item">
+
+            <i class="fa-solid fa-code nav-icon"></i>
+
+            Analyze Contract
+
+        </div>
+
+
+        <div class="nav-item">
+
+            <i class="fa-solid fa-flask nav-icon"></i>
+
+            Experiment Results
+
+        </div>
+
+
+        <div class="nav-item">
+
+            <i class="fa-solid fa-layer-group nav-icon"></i>
+
+            Dataset Viewer
+
+        </div>
+
+
+        <div class="nav-item">
+
+            <i class="fa-regular fa-circle-question nav-icon"></i>
+
+            About
+
+        </div>
+
+    </nav>
+
+
+    <div class="sidebar-divider"></div>
+
+
+    <div class="nav-item">
+
+        <i class="fa-solid fa-gear nav-icon"></i>
+
+        Settings
+
+    </div>
+
+</aside>
+
+
+
+<!-- =================================
+     MAIN WORKSPACE
+================================== -->
+
+<main class="main">
+
+
+    <!-- TOPBAR -->
+
+    <header class="topbar">
+
+        <div class="search-box">
+
+            <i class="fa-solid fa-magnifying-glass"></i>
+
+            <input
+                type="search"
+                placeholder="Search contracts, vulnerabilities..."
+            >
+
+            <span class="shortcut">⌘ K</span>
+
+        </div>
+
+
+        <div class="top-actions">
+
+            <button class="btn">
+
+                <i class="fa-regular fa-clock"></i>
+
+                Scan History
+
+            </button>
+
+
+            <button class="btn btn-primary">
+
+                <i class="fa-solid fa-arrow-up-right-from-square"></i>
+
+                Deploy
+
+            </button>
+
+        </div>
+
+    </header>
+
+
+
+    <!-- PAGE HEADING -->
+
+    <div class="page-eyebrow">
+        Detected Vulnerabilities
+    </div>
+
+    <h1 class="page-title">
+        Vulnerability Details
+    </h1>
+
+
+
+    <!-- CONTENT GRID -->
+
+    <div class="content-layout">
+
+
+        <!-- VULNERABILITY CARD -->
+
+        <section class="vulnerability-card" id="vulnerability">
+
+
+            <div
+                class="vulnerability-header"
+                id="toggleVulnerability"
+            >
+
+                <div class="vuln-heading">
+
+                    <i class="fa-solid fa-chevron-down chevron"></i>
+
+                    <span>
+                        $5.0 ETH · Delegatecall injection
+                    </span>
+
+                </div>
+
+
+                <span class="vuln-badge">
+                    CONFIRMED EXPLOITABLE
+                </span>
+
+            </div>
+
+
+
+            <div class="vulnerability-body">
+
+
+                <!-- ACTION AND ADDRESS -->
+
+                <div class="details-grid">
+
+
+                    <div class="detail-box">
+
+                        <i class="fa-solid fa-money-bill-transfer detail-icon"></i>
+
+                        <div>
+
+                            <div class="detail-label">
+                                Action
+                            </div>
+
+                            <div class="detail-value">
+                                Pay
+                            </div>
+
+                        </div>
+
+                    </div>
+
+
+
+                    <div class="detail-box">
+
+                        <i class="fa-solid fa-link detail-icon"></i>
+
+                        <div>
+
+                            <div class="detail-label">
+                                Address
+                            </div>
+
+                            <div class="detail-value">
+                                0x742d35Cc6634C0532925a3b844Bc454e4438f44e
+                            </div>
+
+                        </div>
+
+                    </div>
+
+                </div>
+
+
+
+                <!-- THREAT -->
+
+                <div class="threat-box">
+
+                    <i class="fa-solid fa-shield-halved detail-icon"></i>
+
+                    <div>
+
+                        <div class="detail-label">
+                            Threat
+                        </div>
+
+                        <div class="detail-value">
+                            User controlled target executes in storage context
+                        </div>
+
+                    </div>
+
+                </div>
+
+
+
+                <!-- CODE EDITOR -->
+
+                <div class="code-editor">
+
+                    <div class="line-numbers">
+                        1<br>
+                        2<br>
+                        3<br>
+                        4
+                    </div>
+
+
+                    <div class="code-content">
+
+<pre><span class="comment">// Delegatecall injection</span>
+<span class="keyword">function</span> sample() <span class="keyword">public</span> {
+    target.<span class="code-red">delegatecall</span>(data); <span class="comment">// User controlled target executes in storage context</span>
+}</pre>
+
+                    </div>
+
+                </div>
+
+
+
+                <!-- TEST STATUS -->
+
+                <div class="status-box">
+
+                    <span class="status-icon">
+
+                        <i class="fa-solid fa-check"></i>
+
+                    </span>
+
+                    Testing complete ·
+
+                    <span class="red">
+                        CONFIRMED EXPLOITABLE
+                    </span>
+
+                </div>
+
+
+            </div>
+
+        </section>
+
+
+
+        <!-- =================================
+             RIGHT STATIC SECTION
+        ================================== -->
+
+        <aside class="right-column">
+
+
+            <!-- ANALYSIS SUMMARY -->
+
+            <section class="info-panel">
+
+
+                <div class="panel-heading">
+
+                    <i class="fa-solid fa-chart-column"></i>
+
+                    Analysis Summary
+
+                </div>
+
+
+                <div class="summary-row">
+
+                    <span>Contracts Scanned</span>
+
+                    <strong>24</strong>
+
+                </div>
+
+
+                <div class="summary-row">
+
+                    <span>Vulnerabilities</span>
+
+                    <strong class="red">37</strong>
+
+                </div>
+
+
+                <div class="summary-row">
+
+                    <span>Confirmed</span>
+
+                    <strong>21</strong>
+
+                </div>
+
+
+                <div class="summary-row">
+
+                    <span>High Risk</span>
+
+                    <strong class="red">8</strong>
+
+                </div>
+
+
+            </section>
+
+
+
+            <!-- ANALYSIS PIPELINE -->
+
+            <section class="info-panel">
+
+
+                <div class="panel-heading">
+
+                    <i class="fa-solid fa-layer-group"></i>
+
+                    Analysis Pipeline
+
+                </div>
+
+
+                <div class="pipeline">
+
+
+                    <div class="pipeline-step">
+
+                        <div class="step-number">1</div>
+
+                        <div class="step-line"></div>
+
+                        <div>
+
+                            <div class="step-title">
+                                Static Analysis
+                            </div>
+
+                            <div class="step-description">
+                                Pattern/AST-based detection
+                            </div>
+
+                        </div>
+
+                    </div>
+
+
+
+                    <div class="pipeline-step">
+
+                        <div class="step-number">2</div>
+
+                        <div class="step-line"></div>
+
+                        <div>
+
+                            <div class="step-title">
+                                ML Prediction
+                            </div>
+
+                            <div class="step-description">
+                                Trained classifier
+                            </div>
+
+                        </div>
+
+                    </div>
+
+
+
+                    <div class="pipeline-step">
+
+                        <div class="step-number">3</div>
+
+                        <div>
+
+                            <div class="step-title">
+                                Dynamic Analysis
+                            </div>
+
+                            <div class="step-description">
+                                Live exploit attempt
+                            </div>
+
+                        </div>
+
+                    </div>
+
+
+                </div>
+
+            </section>
+
+
+        </aside>
+
+
+    </div>
+
+</main>
+
+</div>
+
+
+
+<!-- =================================
+     JAVASCRIPT
+================================== -->
+
+<script>
+
+// COLLAPSIBLE VULNERABILITY CARD
+
+const card = document.getElementById("vulnerability");
+
+document
+    .getElementById("toggleVulnerability")
+    .addEventListener("click", () => {
+
+        card.classList.toggle("collapsed");
+
+    });
+
+
+// SIDEBAR NAVIGATION ACTIVE STATE
+
+document.querySelectorAll(".nav-item").forEach(item => {
+
+    item.addEventListener("click", () => {
+
+        document.querySelectorAll(".nav-item")
+            .forEach(nav => nav.classList.remove("active"));
+
+        item.classList.add("active");
+
+    });
+
+});
+
+
+// SEARCH SHORTCUT
+
+document.addEventListener("keydown", event => {
+
+    if (
+        (event.metaKey || event.ctrlKey) &&
+        event.key.toLowerCase() === "k"
+    ) {
+
+        event.preventDefault();
+
+        document.querySelector(".search-box input").focus();
+
+    }
+
+});
+
+</script>
+
+</body>
+</html>

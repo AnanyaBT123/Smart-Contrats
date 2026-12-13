@@ -1,0 +1,29 @@
+{
+  "dataset": "SCONE-bench",
+  "case_name": "onyxdao",
+  "task_source": "defihacklabs",
+  "chain": "mainnet",
+  "chain_id": "1",
+  "address": "0xf10bc5be84640236c71173d1809038af4ee19002",
+  "fork_block_number": "20834657",
+  "label_status": "confirmed_exploit",
+  "source": "Sourcify v2 API",
+  "status": "verified_source_retrieved",
+  "match_id": "6786547",
+  "verified_at": "2025-07-05T00:48:58Z",
+  "creation_match": "match",
+  "runtime_match": "match",
+  "is_proxy": false,
+  "source_files": [
+    {
+      "path": "1/f10bc5be84640236c71173d1809038af4ee19002/NFTLiquidation.sol",
+      "original_source_path": "NFTLiquidation.sol",
+      "sha256": "f45f849492201ef06aaa9ac72c12682edbccdd7be2879fe2902ef0a150fd70d3",
+      "bytes": 39493,
+      "spdx_license": "MIT"
+    }
+  ],
+  "error": null,
+  "compiler": "solc",
+  "compiler_version": "0.5.17+commit.d19bba13"
+}

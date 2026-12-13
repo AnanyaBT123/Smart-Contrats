@@ -1,0 +1,21 @@
+[submodule "datasets/external/DAppSCAN"]
+	path = datasets/external/DAppSCAN
+	url = https://github.com/InPlusLab/DAppSCAN.git
+[submodule "datasets/external/paper1-annotated"]
+	path = datasets/external/paper1-annotated
+	url = https://github.com/fsalzano/Empirical-Analysis-of-Vulnerability-Detection-Tools-for-Solidity-Smart-Contracts.git
+[submodule "datasets/external/scone-bench"]
+	path = datasets/external/scone-bench
+	url = https://github.com/anthropics/scone-bench.git
+[submodule "datasets/external/smartbugs-curated"]
+	path = datasets/external/smartbugs-curated
+	url = https://github.com/smartbugs/smartbugs-curated.git
+[submodule "datasets/external/smartbugs-wild"]
+	path = datasets/external/smartbugs-wild
+	url = https://github.com/smartbugs/smartbugs-wild.git
+[submodule "datasets/external/SolidiFI"]
+	path = datasets/external/SolidiFI
+	url = https://github.com/DependableSystemsLab/SolidiFI.git
+[submodule "datasets/external/SolidiFI-benchmark"]
+	path = datasets/external/SolidiFI-benchmark
+	url = https://github.com/DependableSystemsLab/SolidiFI-benchmark.git

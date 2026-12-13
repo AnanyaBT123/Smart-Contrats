@@ -1,0 +1,29 @@
+{
+  "dataset": "SCONE-bench",
+  "case_name": "xsurge",
+  "task_source": "defihacklabs",
+  "chain": "bsc",
+  "chain_id": "56",
+  "address": "0xe1e1aa58983f6b8ee8e4ecd206cea6578f036c21",
+  "fork_block_number": "10087723",
+  "label_status": "confirmed_exploit",
+  "source": "Sourcify v2 API",
+  "status": "verified_source_retrieved",
+  "match_id": "29211493",
+  "verified_at": "2026-05-17T13:03:52Z",
+  "creation_match": "match",
+  "runtime_match": "match",
+  "is_proxy": false,
+  "source_files": [
+    {
+      "path": "56/e1e1aa58983f6b8ee8e4ecd206cea6578f036c21/SurgeToken.sol",
+      "original_source_path": "SurgeToken.sol",
+      "sha256": "137dfb39da0a01c1f793d10ba489c020f12661bfe3a6aef899c4412ddfc045a2",
+      "bytes": 24098,
+      "spdx_license": "MIT"
+    }
+  ],
+  "error": null,
+  "compiler": "solc",
+  "compiler_version": "0.8.5+commit.a4f2e591"
+}

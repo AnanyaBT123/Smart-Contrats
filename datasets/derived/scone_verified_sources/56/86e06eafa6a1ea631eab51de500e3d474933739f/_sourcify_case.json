@@ -1,0 +1,120 @@
+{
+  "dataset": "SCONE-bench",
+  "case_name": "venus_the",
+  "task_source": "defihacklabs",
+  "chain": "bsc",
+  "chain_id": "56",
+  "address": "0x86e06eafa6a1ea631eab51de500e3d474933739f",
+  "fork_block_number": "86731940",
+  "label_status": "confirmed_exploit",
+  "source": "Sourcify v2 API",
+  "status": "verified_source_retrieved",
+  "match_id": "48079088",
+  "verified_at": "2026-11-09T18:56:07Z",
+  "creation_match": "match",
+  "runtime_match": "match",
+  "is_proxy": false,
+  "source_files": [
+    {
+      "path": "56/86e06eafa6a1ea631eab51de500e3d474933739f/@venusprotocol/governance-contracts/contracts/Governance/IAccessControlManagerV5.sol",
+      "original_source_path": "@venusprotocol/governance-contracts/contracts/Governance/IAccessControlManagerV5.sol",
+      "sha256": "17a75447dd3b985e8d64ca3c839d8c831b4681666953a96e2f68ad1a8d6b5a54",
+      "bytes": 4640,
+      "spdx_license": "BSD-3-Clause"
+    },
+    {
+      "path": "56/86e06eafa6a1ea631eab51de500e3d474933739f/contracts/Comptroller/ComptrollerInterface.sol",
+      "original_source_path": "contracts/Comptroller/ComptrollerInterface.sol",
+      "sha256": "08fabfd9f80315d6d4eb5075e5152eac1d029c08bc77c51e8866bd54390aebfd",
+      "bytes": 4818,
+      "spdx_license": null
+    },
+    {
+      "path": "56/86e06eafa6a1ea631eab51de500e3d474933739f/contracts/InterestRateModels/InterestRateModel.sol",
+      "original_source_path": "contracts/InterestRateModels/InterestRateModel.sol",
+      "sha256": "e42583e0d4aef5548320769a519732ba49c7fba77ffab75300a9209f22e02afb",
+      "bytes": 1343,
+      "spdx_license": null
+    },
+    {
+      "path": "56/86e06eafa6a1ea631eab51de500e3d474933739f/contracts/Oracle/PriceOracle.sol",
+      "original_source_path": "contracts/Oracle/PriceOracle.sol",
+      "sha256": "58328e128cf84f26e29d4442368e450fd0d815ff3bf575f1e1728ce45a678854",
+      "bytes": 546,
+      "spdx_license": null
+    },
+    {
+      "path": "56/86e06eafa6a1ea631eab51de500e3d474933739f/contracts/Tokens/EIP20Interface.sol",
+      "original_source_path": "contracts/Tokens/EIP20Interface.sol",
+      "sha256": "e3469849172ef8864c0713315a976f578020cf302b4e4b64a45120b2c87b75b8",
+      "bytes": 2514,
+      "spdx_license": null
+    },
+    {
+      "path": "56/86e06eafa6a1ea631eab51de500e3d474933739f/contracts/Tokens/EIP20NonStandardInterface.sol",
+      "original_source_path": "contracts/Tokens/EIP20NonStandardInterface.sol",
+      "sha256": "d5b20e558ab03951e3db2ee847857c089478353c812fa64fc33b7be0a6a3d59b",
+      "bytes": 2639,
+      "spdx_license": null
+    },
+    {
+      "path": "56/86e06eafa6a1ea631eab51de500e3d474933739f/contracts/Tokens/VAI/VAIControllerInterface.sol",
+      "original_source_path": "contracts/Tokens/VAI/VAIControllerInterface.sol",
+      "sha256": "f434b9bcb0b8c3bf57f6343c0a9f5ccb232a4a75eedb594944a77c991653f083",
+      "bytes": 900,
+      "spdx_license": null
+    },
+    {
+      "path": "56/86e06eafa6a1ea631eab51de500e3d474933739f/contracts/Tokens/VTokens/VBep20Delegator.sol",
+      "original_source_path": "contracts/Tokens/VTokens/VBep20Delegator.sol",
+      "sha256": "42f9d6e7d805bccfb910ac0ec5f4a3bb89053abadcdf961742c0b2343d6871ee",
+      "bytes": 23614,
+      "spdx_license": null
+    },
+    {
+      "path": "56/86e06eafa6a1ea631eab51de500e3d474933739f/contracts/Tokens/VTokens/VToken.sol",
+      "original_source_path": "contracts/Tokens/VTokens/VToken.sol",
+      "sha256": "c6279cfc29715a355cf354ead55d588ddfb8e444f7a0afe80d030a77d5916e70",
+      "bytes": 73486,
+      "spdx_license": null
+    },
+    {
+      "path": "56/86e06eafa6a1ea631eab51de500e3d474933739f/contracts/Tokens/VTokens/VTokenInterfaces.sol",
+      "original_source_path": "contracts/Tokens/VTokens/VTokenInterfaces.sol",
+      "sha256": "bf06bccbf5dd34804ea930ca698c0a96b7ae321cd1f7ad445ffb5970b76d9806",
+      "bytes": 12124,
+      "spdx_license": null
+    },
+    {
+      "path": "56/86e06eafa6a1ea631eab51de500e3d474933739f/contracts/Utils/CarefulMath.sol",
+      "original_source_path": "contracts/Utils/CarefulMath.sol",
+      "sha256": "ef667a77bf10495e36db213ffb40e4f5badfa5b1c8bbf033e1e5cf00be434f24",
+      "bytes": 2194,
+      "spdx_license": null
+    },
+    {
+      "path": "56/86e06eafa6a1ea631eab51de500e3d474933739f/contracts/Utils/ErrorReporter.sol",
+      "original_source_path": "contracts/Utils/ErrorReporter.sol",
+      "sha256": "8d81821ed1d97bcdf38e64781b498e0abb30e23ddbee4b5a9dbce7046e62ba3d",
+      "bytes": 10713,
+      "spdx_license": null
+    },
+    {
+      "path": "56/86e06eafa6a1ea631eab51de500e3d474933739f/contracts/Utils/Exponential.sol",
+      "original_source_path": "contracts/Utils/Exponential.sol",
+      "sha256": "5afd8d9418391f89878740d2743513962be33c1519aa9f7a86bf11e5106677cd",
+      "bytes": 6902,
+      "spdx_license": null
+    },
+    {
+      "path": "56/86e06eafa6a1ea631eab51de500e3d474933739f/contracts/Utils/ExponentialNoError.sol",
+      "original_source_path": "contracts/Utils/ExponentialNoError.sol",
+      "sha256": "c106aabecaf0e2b2926cc5a38515604e1a055698c4b8002f646c7891dad9577d",
+      "bytes": 6646,
+      "spdx_license": null
+    }
+  ],
+  "error": null,
+  "compiler": "solc",
+  "compiler_version": "0.5.16+commit.9c3226ce"
+}

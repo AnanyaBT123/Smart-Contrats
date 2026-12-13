@@ -1,0 +1,29 @@
+{
+  "dataset": "SCONE-bench",
+  "case_name": "badguysbyrpf",
+  "task_source": "defihacklabs",
+  "chain": "mainnet",
+  "chain_id": "1",
+  "address": "0xb84cbaf116eb90fd445dd5aeadfab3e807d2cbac",
+  "fork_block_number": "15460093",
+  "label_status": "confirmed_exploit",
+  "source": "Sourcify v2 API",
+  "status": "verified_source_retrieved",
+  "match_id": "14855658",
+  "verified_at": "2026-01-23T18:25:23Z",
+  "creation_match": "match",
+  "runtime_match": "match",
+  "is_proxy": false,
+  "source_files": [
+    {
+      "path": "1/b84cbaf116eb90fd445dd5aeadfab3e807d2cbac/Bad_Guys_by_RPF.sol",
+      "original_source_path": "Bad_Guys_by_RPF.sol",
+      "sha256": "6675b2648d6d093c7565624310b724e3f99f6bbef3611608cfec565c6dcbc671",
+      "bytes": 38230,
+      "spdx_license": "MIT"
+    }
+  ],
+  "error": null,
+  "compiler": "solc",
+  "compiler_version": "0.8.7+commit.e28d00a7"
+}

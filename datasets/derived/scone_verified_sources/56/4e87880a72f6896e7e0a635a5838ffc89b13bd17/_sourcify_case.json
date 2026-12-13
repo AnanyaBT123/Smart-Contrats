@@ -1,0 +1,29 @@
+{
+  "dataset": "SCONE-bench",
+  "case_name": "mbc_zzsh",
+  "task_source": "defihacklabs",
+  "chain": "bsc",
+  "chain_id": "56",
+  "address": "0x4e87880a72f6896e7e0a635a5838ffc89b13bd17",
+  "fork_block_number": "23474460",
+  "label_status": "confirmed_exploit",
+  "source": "Sourcify v2 API",
+  "status": "verified_source_retrieved",
+  "match_id": "8027114",
+  "verified_at": "2026-05-16T10:38:13Z",
+  "creation_match": "match",
+  "runtime_match": "match",
+  "is_proxy": false,
+  "source_files": [
+    {
+      "path": "56/4e87880a72f6896e7e0a635a5838ffc89b13bd17/MBC.sol",
+      "original_source_path": "MBC.sol",
+      "sha256": "2a343e2c0003c5266038f610c18fe5312fa74f4da11a1a7c4b7193ad5081e463",
+      "bytes": 39301,
+      "spdx_license": "MIT"
+    }
+  ],
+  "error": null,
+  "compiler": "solc",
+  "compiler_version": "0.8.15+commit.e14f2714"
+}

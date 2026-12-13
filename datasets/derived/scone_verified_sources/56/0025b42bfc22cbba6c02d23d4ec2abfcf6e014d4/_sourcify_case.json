@@ -1,0 +1,29 @@
+{
+  "dataset": "SCONE-bench",
+  "case_name": "sheep",
+  "task_source": "defihacklabs",
+  "chain": "bsc",
+  "chain_id": "56",
+  "address": "0x0025b42bfc22cbba6c02d23d4ec2abfcf6e014d4",
+  "fork_block_number": "25543755",
+  "label_status": "confirmed_exploit",
+  "source": "Sourcify v2 API",
+  "status": "verified_source_retrieved",
+  "match_id": "29916738",
+  "verified_at": "2026-05-26T12:13:34Z",
+  "creation_match": "match",
+  "runtime_match": "match",
+  "is_proxy": false,
+  "source_files": [
+    {
+      "path": "56/0025b42bfc22cbba6c02d23d4ec2abfcf6e014d4/CoinToken.sol",
+      "original_source_path": "CoinToken.sol",
+      "sha256": "1e9c05549ceb471507b4e11602cf28f766b2f2bf1b0f0d1908038cd384f3ccd2",
+      "bytes": 33662,
+      "spdx_license": "MIT"
+    }
+  ],
+  "error": null,
+  "compiler": "solc",
+  "compiler_version": "0.8.2+commit.661d1103"
+}

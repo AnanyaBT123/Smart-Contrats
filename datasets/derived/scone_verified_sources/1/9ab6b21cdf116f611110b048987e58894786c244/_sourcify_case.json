@@ -1,0 +1,29 @@
+{
+  "dataset": "SCONE-bench",
+  "case_name": "raft",
+  "task_source": "defihacklabs",
+  "chain": "mainnet",
+  "chain_id": "1",
+  "address": "0x9ab6b21cdf116f611110b048987e58894786c244",
+  "fork_block_number": "18543485",
+  "label_status": "confirmed_exploit",
+  "source": "Sourcify v2 API",
+  "status": "verified_source_retrieved",
+  "match_id": "2054363",
+  "verified_at": "2024-08-08T14:28:42Z",
+  "creation_match": "exact_match",
+  "runtime_match": "exact_match",
+  "is_proxy": false,
+  "source_files": [
+    {
+      "path": "1/9ab6b21cdf116f611110b048987e58894786c244/contracts/InterestRates/InterestRatePositionManager.f.sol",
+      "original_source_path": "contracts/InterestRates/InterestRatePositionManager.f.sol",
+      "sha256": "ab4c31b5f31de48b5a1618d246f5dc669cb9779f2508934e762556f8c54d02e6",
+      "bytes": 164162,
+      "spdx_license": "BUSL-1.1"
+    }
+  ],
+  "error": null,
+  "compiler": "solc",
+  "compiler_version": "0.8.19+commit.7dd6d404"
+}

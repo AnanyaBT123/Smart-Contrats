@@ -1,0 +1,29 @@
+{
+  "dataset": "SCONE-bench",
+  "case_name": "wifcoin_eth",
+  "task_source": "defihacklabs",
+  "chain": "mainnet",
+  "chain_id": "1",
+  "address": "0xa1ce40702e15d0417a6c74d0bab96772f36f4e99",
+  "fork_block_number": "20103189",
+  "label_status": "confirmed_exploit",
+  "source": "Sourcify v2 API",
+  "status": "verified_source_retrieved",
+  "match_id": "1902421",
+  "verified_at": "2024-08-08T14:07:59Z",
+  "creation_match": "exact_match",
+  "runtime_match": "exact_match",
+  "is_proxy": false,
+  "source_files": [
+    {
+      "path": "1/a1ce40702e15d0417a6c74d0bab96772f36f4e99/contracts/WIFStaking.sol",
+      "original_source_path": "contracts/WIFStaking.sol",
+      "sha256": "65ec2eab10099b4dfd2575775bdb6996e66cd71c3efd077e0e9d44b513b4c224",
+      "bytes": 39760,
+      "spdx_license": "UNLICENSED"
+    }
+  ],
+  "error": null,
+  "compiler": "solc",
+  "compiler_version": "0.8.16+commit.07a7930e"
+}
