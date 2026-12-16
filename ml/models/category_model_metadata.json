@@ -2,13 +2,210 @@
   "model_name": "Source-backed Solidity vulnerability category tagger",
   "task": "multi-label category candidate tagging",
   "created_by": "python -m ml.train_category_model",
-  "training_rows": 2739,
-  "distinct_source_hashes": 2739,
+  "training_rows": 2742,
+  "distinct_source_hashes": 2742,
   "known_vulnerability_rows_only": true,
   "secure_rows_used_for_category_training": 0,
   "feature_type": "character 3-4 gram TF-IDF from Solidity source with comments removed",
+  "evaluation": {
+    "threshold": 0.2,
+    "test_rows": 548,
+    "micro_f1": 0.6248,
+    "micro_precision": 0.6361,
+    "micro_recall": 0.6139,
+    "macro_f1": 0.2531,
+    "per_label": {
+      "access_control": {
+        "support": 18,
+        "precision": 0.5714,
+        "recall": 0.2222,
+        "f1": 0.32
+      },
+      "arithmetic": {
+        "support": 175,
+        "precision": 0.636,
+        "recall": 0.8286,
+        "f1": 0.7196
+      },
+      "bad_randomness": {
+        "support": 1,
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0
+      },
+      "denial_of_service": {
+        "support": 44,
+        "precision": 0.6585,
+        "recall": 0.6136,
+        "f1": 0.6353
+      },
+      "front_running": {
+        "support": 4,
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0
+      },
+      "reentrancy": {
+        "support": 48,
+        "precision": 0.5745,
+        "recall": 0.5625,
+        "f1": 0.5684
+      },
+      "swc_100_function default visibility": {
+        "support": 9,
+        "precision": 0.6667,
+        "recall": 0.2222,
+        "f1": 0.3333
+      },
+      "swc_102_outdated compiler version": {
+        "support": 28,
+        "precision": 0.5,
+        "recall": 0.1429,
+        "f1": 0.2222
+      },
+      "swc_103_floating pragma": {
+        "support": 18,
+        "precision": 0.5,
+        "recall": 0.4444,
+        "f1": 0.4706
+      },
+      "swc_105_unprotected ether withdrawal": {
+        "support": 11,
+        "precision": 1.0,
+        "recall": 0.0909,
+        "f1": 0.1667
+      },
+      "swc_108_state variable default visibility": {
+        "support": 5,
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0
+      },
+      "swc_110_assert violation": {
+        "support": 1,
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0
+      },
+      "swc_111_use of deprecated solidity functions": {
+        "support": 3,
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0
+      },
+      "swc_112_delegatecall to untrusted callee": {
+        "support": 1,
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0
+      },
+      "swc_113_dos with failed call": {
+        "support": 3,
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0
+      },
+      "swc_119_shadowing state variables": {
+        "support": 3,
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0
+      },
+      "swc_120_weak sources of randomness from chain attributes": {
+        "support": 2,
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0
+      },
+      "swc_122_lack of proper signature verification": {
+        "support": 1,
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0
+      },
+      "swc_123_requirement violation": {
+        "support": 1,
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0
+      },
+      "swc_124_write to arbitrary storage location": {
+        "support": 1,
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0
+      },
+      "swc_128_dos with block gas limit": {
+        "support": 19,
+        "precision": 0.2857,
+        "recall": 0.1053,
+        "f1": 0.1538
+      },
+      "swc_129_typographical error": {
+        "support": 1,
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0
+      },
+      "swc_131_presence of unused variables": {
+        "support": 5,
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0
+      },
+      "swc_134_message call with hardcoded gas amount": {
+        "support": 4,
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0
+      },
+      "swc_135_code with no effects": {
+        "support": 43,
+        "precision": 0.2105,
+        "recall": 0.2791,
+        "f1": 0.24
+      },
+      "time_manipulation": {
+        "support": 127,
+        "precision": 0.7887,
+        "recall": 0.8819,
+        "f1": 0.8327
+      },
+      "transaction_order_dependence": {
+        "support": 26,
+        "precision": 0.8333,
+        "recall": 0.3846,
+        "f1": 0.5263
+      },
+      "tx_origin_auth": {
+        "support": 7,
+        "precision": 1.0,
+        "recall": 0.8571,
+        "f1": 0.9231
+      },
+      "unchecked_low_level_calls": {
+        "support": 72,
+        "precision": 0.7051,
+        "recall": 0.7639,
+        "f1": 0.7333
+      },
+      "unhandled_exceptions": {
+        "support": 8,
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0
+      }
+    }
+  },
+  "unlabeled_corpus_adaptation": {
+    "wild_contract_records": 47398,
+    "wild_source_documents_used": 0,
+    "wild_source_files_missing_or_empty": 47398,
+    "idf_document_count": 2742,
+    "unlabeled_usage": "IDF/domain adaptation only; no vulnerability/category labels were assigned"
+  },
   "category_score_threshold": 0.2,
-  "minimum_category_positive_support": 1,
+  "minimum_category_positive_support": 5,
   "category_aliases": {
     "re_erntrancy": "reentrancy",
     "re+ac0_erntrancy": "reentrancy",
@@ -32,46 +229,47 @@
     "bad_randomness": 15,
     "denial_of_service": 153,
     "front_running": 13,
-    "reentrancy": 238,
-    "short_addresses": 1,
+    "reentrancy": 241,
     "swc_100_function default visibility": 43,
-    "swc_102_outdated compiler version": 105,
+    "swc_102_outdated compiler version": 113,
     "swc_103_floating pragma": 99,
     "swc_105_unprotected ether withdrawal": 38,
-    "swc_106_unprotected selfdestruct instruction": 3,
     "swc_108_state variable default visibility": 31,
-    "swc_109_uninitialized storage pointer": 1,
-    "swc_110_assert violation": 6,
+    "swc_110_assert violation": 7,
     "swc_111_use of deprecated solidity functions": 7,
     "swc_112_delegatecall to untrusted callee": 8,
-    "swc_113_dos with failed call": 22,
-    "swc_117_signature malleability": 3,
-    "swc_118_incorrect constructor name": 3,
+    "swc_113_dos with failed call": 24,
     "swc_119_shadowing state variables": 22,
     "swc_120_weak sources of randomness from chain attributes": 13,
-    "swc_121_missing protection against signature replay attacks": 3,
     "swc_122_lack of proper signature verification": 5,
     "swc_123_requirement violation": 13,
     "swc_124_write to arbitrary storage location": 5,
-    "swc_125_incorrect inheritance order": 4,
     "swc_126_insufficient gas griefing": 9,
     "swc_128_dos with block gas limit": 76,
     "swc_129_typographical error": 11,
-    "swc_131_presence of unused variables": 40,
-    "swc_132_unexpected ether balance": 2,
-    "swc_133_hash collisions with multiple variable length arguments": 3,
-    "swc_134_message call with hardcoded gas amount": 6,
-    "swc_135_code with no effects": 205,
+    "swc_131_presence of unused variables": 41,
+    "swc_134_message call with hardcoded gas amount": 7,
+    "swc_135_code with no effects": 207,
     "time_manipulation": 589,
-    "transaction_order_dependence": 122,
+    "transaction_order_dependence": 125,
     "tx_origin_auth": 56,
     "unchecked_low_level_calls": 358,
-    "unhandled+ac0_exceptions": 2,
     "unhandled_exceptions": 47
   },
-  "categories_omitted_below_minimum_support": {},
+  "categories_omitted_below_minimum_support": {
+    "swc_125_incorrect inheritance order": 4,
+    "swc_118_incorrect constructor name": 3,
+    "swc_106_unprotected selfdestruct instruction": 3,
+    "swc_117_signature malleability": 3,
+    "swc_121_missing protection against signature replay attacks": 3,
+    "swc_133_hash collisions with multiple variable length arguments": 3,
+    "swc_109_uninitialized storage pointer": 1,
+    "unhandled+ac0_exceptions": 2,
+    "short_addresses": 1,
+    "swc_132_unexpected ether balance": 2
+  },
   "source_sample_memberships": {
-    "DAppSCAN": 919,
+    "DAppSCAN": 936,
     "SolidiFI-benchmark": 343,
     "paper1-annotated": 1476,
     "smartbugs-curated": 140
@@ -90,12 +288,11 @@
   "limitations": [
     "Category tags are model candidates, not confirmed findings or exploitability verdicts.",
     "Source taxonomies remain dataset-native except for the explicit aliases listed in metadata.",
-    "This artifact is fit on all available category-labeled source rows and has no independent category test result.",
+    "Categories retained need at least 5 source-backed examples; rarer ones are listed in categories_omitted_below_minimum_support and fall back to the static rule layer.",
+    "The shipped model is refit on all labeled rows after the held-out evaluation; metrics under 'evaluation' come from a 20% held-out split (random_state=42) and measure generalization, not the shipped fit.",
     "The category model categorizes labeled-positive records; the separate binary model handles the vulnerable/secure decision.",
     "The source annotations vary in completeness; absence of a tag is not a reliable negative label.",
-    "Solidity comments are removed to reduce label leakage from explanatory comments and audit annotations.",
-    "All observed category labels are included; categories with very few examples have weak or no generalization evidence.",
-    "All observed category labels are included; categories with very few examples have weak or no generalization evidence."
+    "Solidity comments are removed to reduce label leakage from explanatory comments and audit annotations."
   ],
-  "model_sha256": "ccfbc9636823f9cfc4e7eb279bb14d5e06eff6f6e9c69eda290a11d454c780e2"
+  "model_sha256": "70171f1cd5818f9301f2dc1e9e85855fef015a256854c981b28845b35040b1f2"
 }

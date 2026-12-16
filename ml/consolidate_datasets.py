@@ -16,7 +16,7 @@ from collections import defaultdict
 from pathlib import Path, PurePosixPath
 from typing import Any
 
-from feature_extraction.extractor import extract_features_from_source
+from feature_extraction.extractor import extract_features_from_source, MODEL_FEATURE_KEYS
 
 ROOT = Path(__file__).resolve().parent.parent
 EXT = ROOT / "datasets" / "external"
@@ -24,11 +24,7 @@ NORMALIZED = ROOT / "datasets" / "normalized"
 OUT = ROOT / "datasets" / "consolidated"
 SCONE_SOURCE_CACHE = ROOT / "datasets" / "derived" / "scone_verified_sources"
 SCONE_SOURCE_MANIFEST = SCONE_SOURCE_CACHE / "scone_source_manifest.jsonl"
-FEATURE_KEYS = (
-    "state_update_after_external_call", "reentrancy_guard_present",
-    "external_call_present", "uses_transfer_or_send",
-    "has_withdraw_function", "has_modifier", "function_count", "loc",
-)
+FEATURE_KEYS = MODEL_FEATURE_KEYS
 csv.field_size_limit(100_000_000)
 
 MANIFESTS = {
@@ -389,9 +385,10 @@ def build() -> dict[str, Any]:
             conflict_count += 1
         label = next(iter(labels)) if len(labels) == 1 else None
         source_rows = item.pop("source_records")
+        split_group = split_groups[item["content_sha256"]]
         row = {
-            "content_sha256": item["content_sha256"], "split_group": split_groups[item["content_sha256"]],
-            "split": "test" if int(hashlib.sha256(item["split_group"].encode()).hexdigest()[:8], 16) % 10 < 2 else "train",
+            "content_sha256": item["content_sha256"], "split_group": split_group,
+            "split": "test" if int(hashlib.sha256(split_group.encode()).hexdigest()[:8], 16) % 10 < 2 else "train",
             "label": label,
             "label_semantics": sorted(item.pop("label_semantics")),
             "vulnerability_categories": sorted(item.pop("vulnerability_categories")),

@@ -1,0 +1,277 @@
+{
+  "generated": "2026-12-13T15:36:24.694546+00:00",
+  "fit_on": "repaired train split",
+  "evaluation": {
+    "logistic_regression": {
+      "n": 785,
+      "positive": 673,
+      "negative": 112,
+      "accuracy": 0.698089,
+      "precision": 0.920849,
+      "recall": 0.708767,
+      "f1": 0.801008,
+      "balanced_accuracy": 0.671348,
+      "mcc": 0.25299,
+      "roc_auc": 0.719931,
+      "confusion_matrix": {
+        "tn": 71,
+        "fp": 41,
+        "fn": 196,
+        "tp": 477
+      }
+    },
+    "random_forest": {
+      "n": 785,
+      "positive": 673,
+      "negative": 112,
+      "accuracy": 0.848408,
+      "precision": 0.902616,
+      "recall": 0.922734,
+      "f1": 0.912564,
+      "balanced_accuracy": 0.66226,
+      "mcc": 0.344888,
+      "roc_auc": 0.796659,
+      "confusion_matrix": {
+        "tn": 45,
+        "fp": 67,
+        "fn": 52,
+        "tp": 621
+      }
+    }
+  },
+  "per_dataset": {
+    "DAppSCAN": {
+      "n": 197,
+      "positive": 197,
+      "negative": 0,
+      "accuracy": 0.923858,
+      "precision": 1.0,
+      "recall": 0.923858,
+      "f1": 0.960422,
+      "balanced_accuracy": 0.923858,
+      "mcc": 0.0,
+      "roc_auc": null,
+      "confusion_matrix": {
+        "tn": 0,
+        "fp": 0,
+        "fn": 15,
+        "tp": 182
+      }
+    },
+    "SolidiFI-benchmark": {
+      "n": 82,
+      "positive": 82,
+      "negative": 0,
+      "accuracy": 0.987805,
+      "precision": 1.0,
+      "recall": 0.987805,
+      "f1": 0.993865,
+      "balanced_accuracy": 0.987805,
+      "mcc": 0.0,
+      "roc_auc": null,
+      "confusion_matrix": {
+        "tn": 0,
+        "fp": 0,
+        "fn": 1,
+        "tp": 81
+      }
+    },
+    "paper1-annotated": {
+      "n": 431,
+      "positive": 319,
+      "negative": 112,
+      "accuracy": 0.781903,
+      "precision": 0.81337,
+      "recall": 0.915361,
+      "f1": 0.861357,
+      "balanced_accuracy": 0.658573,
+      "mcc": 0.372864,
+      "roc_auc": 0.778451,
+      "confusion_matrix": {
+        "tn": 45,
+        "fp": 67,
+        "fn": 27,
+        "tp": 292
+      }
+    },
+    "scone-bench": {
+      "n": 75,
+      "positive": 75,
+      "negative": 0,
+      "accuracy": 0.88,
+      "precision": 1.0,
+      "recall": 0.88,
+      "f1": 0.93617,
+      "balanced_accuracy": 0.88,
+      "mcc": 0.0,
+      "roc_auc": null,
+      "confusion_matrix": {
+        "tn": 0,
+        "fp": 0,
+        "fn": 9,
+        "tp": 66
+      }
+    },
+    "smartbugs-curated": {
+      "n": 29,
+      "positive": 29,
+      "negative": 0,
+      "accuracy": 0.931034,
+      "precision": 1.0,
+      "recall": 0.931034,
+      "f1": 0.964286,
+      "balanced_accuracy": 0.931034,
+      "mcc": 0.0,
+      "roc_auc": null,
+      "confusion_matrix": {
+        "tn": 0,
+        "fp": 0,
+        "fn": 2,
+        "tp": 27
+      }
+    }
+  },
+  "bootstrap_f1": {
+    "random_forest": {
+      "f1_mean": 0.912582,
+      "f1_p2_5": 0.896345,
+      "f1_p97_5": 0.928163
+    },
+    "logistic_regression": {
+      "f1_mean": 0.801054,
+      "f1_p2_5": 0.775579,
+      "f1_p97_5": 0.825106
+    }
+  },
+  "seed_sensitivity": {
+    "runs": {
+      "0": {
+        "test_size": 793,
+        "f1": 0.916605,
+        "accuracy": 0.857503,
+        "roc_auc": 0.778192
+      },
+      "1": {
+        "test_size": 745,
+        "f1": 0.909233,
+        "accuracy": 0.844295,
+        "roc_auc": 0.80414
+      },
+      "2": {
+        "test_size": 829,
+        "f1": 0.912742,
+        "accuracy": 0.84801,
+        "roc_auc": 0.776429
+      },
+      "3": {
+        "test_size": 756,
+        "f1": 0.908812,
+        "accuracy": 0.842593,
+        "roc_auc": 0.766677
+      },
+      "4": {
+        "test_size": 769,
+        "f1": 0.914414,
+        "accuracy": 0.851756,
+        "roc_auc": 0.760937
+      },
+      "5": {
+        "test_size": 745,
+        "f1": 0.902303,
+        "accuracy": 0.834899,
+        "roc_auc": 0.795917
+      },
+      "6": {
+        "test_size": 726,
+        "f1": 0.911147,
+        "accuracy": 0.848485,
+        "roc_auc": 0.801664
+      },
+      "7": {
+        "test_size": 736,
+        "f1": 0.888527,
+        "accuracy": 0.813859,
+        "roc_auc": 0.774333
+      },
+      "8": {
+        "test_size": 774,
+        "f1": 0.913819,
+        "accuracy": 0.850129,
+        "roc_auc": 0.781318
+      },
+      "9": {
+        "test_size": 799,
+        "f1": 0.917986,
+        "accuracy": 0.857322,
+        "roc_auc": 0.769845
+      },
+      "10": {
+        "test_size": 780,
+        "f1": 0.905716,
+        "accuracy": 0.837179,
+        "roc_auc": 0.766704
+      },
+      "11": {
+        "test_size": 753,
+        "f1": 0.90242,
+        "accuracy": 0.833997,
+        "roc_auc": 0.753737
+      },
+      "12": {
+        "test_size": 744,
+        "f1": 0.922837,
+        "accuracy": 0.866935,
+        "roc_auc": 0.827121
+      },
+      "13": {
+        "test_size": 751,
+        "f1": 0.908108,
+        "accuracy": 0.841545,
+        "roc_auc": 0.781471
+      },
+      "14": {
+        "test_size": 785,
+        "f1": 0.897898,
+        "accuracy": 0.826752,
+        "roc_auc": 0.765755
+      },
+      "15": {
+        "test_size": 745,
+        "f1": 0.91811,
+        "accuracy": 0.860403,
+        "roc_auc": 0.813482
+      },
+      "16": {
+        "test_size": 736,
+        "f1": 0.914644,
+        "accuracy": 0.851902,
+        "roc_auc": 0.793521
+      },
+      "17": {
+        "test_size": 756,
+        "f1": 0.918596,
+        "accuracy": 0.85582,
+        "roc_auc": 0.729553
+      },
+      "18": {
+        "test_size": 807,
+        "f1": 0.909871,
+        "accuracy": 0.843866,
+        "roc_auc": 0.834505
+      },
+      "19": {
+        "test_size": 755,
+        "f1": 0.913277,
+        "accuracy": 0.850331,
+        "roc_auc": 0.782986
+      }
+    },
+    "f1_min": 0.888527,
+    "f1_median": 0.911945,
+    "f1_max": 0.922837,
+    "roc_auc_min": 0.729553,
+    "roc_auc_max": 0.834505
+  },
+  "candidate_model_sha256": "f8d347379217b2f5e601e999100e55a874329e2f275d49c2f93df5062e4eaf0b",
+  "shipped_split_violations_before_repair": 1217
+}

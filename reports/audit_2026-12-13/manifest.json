@@ -1,0 +1,16 @@
+{
+  "generated": "2026-12-13T15:36:14.607781+00:00",
+  "git_commit": "95dd3e69ac87fdf44ddce0e57e2386e21d000701",
+  "python": "3.11.2",
+  "scikit_learn": "1.7.0",
+  "dataset_hashes": {
+    "labeled_contract_features.jsonl": "8c3b705b00f847998585e34f7dfcc577682b1198ddb4844ed8f124efaebc2007",
+    "train_features.csv": "5ac03778350b719b23e1f71e9121c2ad9c31eb23d06497785894b4ea590b262c",
+    "test_features.csv": "78d61b2e318bedbf08bcf10eb225b3996a0ae93e393a4e9c1b95564c7850f00c"
+  },
+  "model_hashes": {
+    "category_model.pkl": "ccfbc9636823f9cfc4e7eb279bb14d5e06eff6f6e9c69eda290a11d454c780e2",
+    "logistic_regression.pkl": "932704367b03820370a96ff31965b54f65a6670d3b3b3129db20d80db3e8ab35",
+    "random_forest.pkl": "66eff843ce88f3ef843c044069bcebc8f78f93526d187101208aa6c6901c20c9"
+  }
+}

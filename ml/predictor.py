@@ -6,6 +6,7 @@ Supports training, persistence, and probabilistic inference for Random Forest
 and Logistic Regression classifiers.
 """
 
+import json
 import os
 import pickle
 import numpy as np
@@ -16,16 +17,9 @@ from sklearn.linear_model import LogisticRegression
 from sklearn.preprocessing import StandardScaler
 from sklearn.pipeline import Pipeline
 
-DEFAULT_FEATURE_KEYS = [
-    "state_update_after_external_call",
-    "reentrancy_guard_present",
-    "external_call_present",
-    "uses_transfer_or_send",
-    "has_withdraw_function",
-    "has_modifier",
-    "function_count",
-    "loc",
-]
+from feature_extraction.extractor import MODEL_FEATURE_KEYS
+
+DEFAULT_FEATURE_KEYS = list(MODEL_FEATURE_KEYS)
 
 
 class MLPredictor:
@@ -34,7 +28,7 @@ class MLPredictor:
         self.feature_keys = DEFAULT_FEATURE_KEYS
         self.scaler = StandardScaler()
         self.rf_model = RandomForestClassifier(
-            n_estimators=100, random_state=42, class_weight="balanced"
+            n_estimators=400, random_state=42, class_weight="balanced", n_jobs=-1
         )
         self.lr_model = LogisticRegression(
             random_state=42, max_iter=1000, class_weight="balanced"
@@ -103,6 +97,10 @@ class MLPredictor:
             pickle.dump(lr_pipe, f)
         with open(os.path.join(models_dir, "random_forest.pkl"), "wb") as f:
             pickle.dump(rf_pipe, f)
+        # The feature order is part of the model: a scalar trained on one list
+        # rejects a vector built from another.
+        with open(os.path.join(models_dir, "model_features.json"), "w", encoding="utf-8") as f:
+            json.dump({"feature_keys": list(self.feature_keys)}, f, indent=2)
 
     @classmethod
     def load(cls, models_dir: str) -> "MLPredictor":
@@ -110,6 +108,13 @@ class MLPredictor:
         obj = cls()
         lr_path = os.path.join(models_dir, "logistic_regression.pkl")
         rf_path = os.path.join(models_dir, "random_forest.pkl")
+        features_path = os.path.join(models_dir, "model_features.json")
+
+        if os.path.isfile(features_path):
+            with open(features_path, encoding="utf-8") as f:
+                keys = json.load(f).get("feature_keys")
+            if keys:
+                obj.feature_keys = list(keys)
 
         if os.path.isfile(rf_path):
             with open(rf_path, "rb") as f:

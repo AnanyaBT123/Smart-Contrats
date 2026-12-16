@@ -1,0 +1,29 @@
+{
+  "generated": "2026-12-13T15:36:49.593213+00:00",
+  "tool": "static_analysis.analyzer.analyze_with_regex (Slither unavailable)",
+  "evaluated_rows": 710,
+  "rows_without_source": 75,
+  "metrics": {
+    "n": 710,
+    "positive": 598,
+    "negative": 112,
+    "accuracy": 0.619718,
+    "precision": 0.834694,
+    "recall": 0.683946,
+    "f1": 0.751838,
+    "balanced_accuracy": 0.480366,
+    "mcc": -0.030952,
+    "roc_auc": 0.480366,
+    "confusion_matrix": {
+      "tn": 31,
+      "fp": 81,
+      "fn": 189,
+      "tp": 409
+    }
+  },
+  "finding_types": {
+    "None": 1276
+  },
+  "wall_seconds": 0.9,
+  "caveat": "Regex heuristics are a weak baseline, not a Slither-grade detector; findings are not vulnerability verdicts."
+}

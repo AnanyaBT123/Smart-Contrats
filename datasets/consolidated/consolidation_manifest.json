@@ -21,15 +21,15 @@
   "conflicting_duplicate_sources_excluded": 3,
   "split_strategy": "deterministic 80/20 hash split by connected component of normalized-source duplicates and DAppSCAN project folder; exact source duplicates are merged first",
   "split_group_components": 3447,
-  "train_records": 2999,
-  "test_records": 768,
+  "train_records": 2982,
+  "test_records": 785,
   "train_label_counts": {
-    "1": 2518,
-    "0": 481
+    "1": 2497,
+    "0": 485
   },
   "test_label_counts": {
-    "1": 652,
-    "0": 116
+    "1": 673,
+    "0": 112
   },
   "datasets_with_source_labeled_features": [
     "DAppSCAN",

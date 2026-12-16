@@ -1,63 +1,97 @@
 {
   "model_name": "Consolidated Smart Contract Vulnerability Model",
   "recommended_model": "random_forest",
-  "created_at": "2026-11-26T18:20:28.791342+00:00",
+  "created_at": "2026-12-14T16:53:59.672354+00:00",
   "target": "vulnerability-related condition reported by a source dataset",
   "target_is_exploitability": false,
   "features": [
-    "state_update_after_external_call",
-    "reentrancy_guard_present",
-    "external_call_present",
-    "uses_transfer_or_send",
-    "has_withdraw_function",
-    "has_modifier",
+    "loc",
     "function_count",
-    "loc"
+    "external_calls_count",
+    "number_of_call_value_operations",
+    "number_of_state_variables",
+    "number_of_mappings",
+    "number_of_payable_functions",
+    "number_of_low_level_calls",
+    "number_of_contracts",
+    "number_of_modifiers",
+    "cyclomatic_complexity",
+    "require_statements",
+    "assert_statements",
+    "emit_events",
+    "has_payable_fallback",
+    "has_receive_function",
+    "state_update_after_external_call",
+    "checks_before_external_call",
+    "reentrancy_guard_present",
+    "has_withdraw_function",
+    "transfer_or_send_used",
+    "delegatecall_present",
+    "external_call_present",
+    "checks_effects_interactions",
+    "eth_balance_checks",
+    "payment_loop",
+    "timestamp_dependency",
+    "tx_origin_usage",
+    "tx_origin_auth",
+    "selfdestruct_present",
+    "integer_overflow_risk",
+    "unchecked_return_value",
+    "access_control_present",
+    "inverted_access_check",
+    "unprotected_state_write",
+    "unchecked_block_present",
+    "safe_math_used",
+    "guarded_subtraction",
+    "assembly_present",
+    "calldata_address_parse",
+    "block_randomness",
+    "commit_reveal_present"
   ],
   "training_data": "datasets/consolidated/train_features.csv",
-  "training_data_sha256": "733669a142a4540c17815844cdcb3b9f0d182de84e88f3e9fa4fd7acc86252ee",
-  "train_size": 2700,
-  "test_size": 699,
+  "training_data_sha256": "0c3cd6b7c8afd2bb646afcda031ee30da5f525669e11444e2d5bb8a65e17d317",
+  "train_size": 2982,
+  "test_size": 785,
   "train_label_counts": {
-    "1": 2219,
-    "0": 481
+    "1": 2497,
+    "0": 485
   },
   "test_label_counts": {
-    "1": 583,
-    "0": 116
+    "1": 673,
+    "0": 112
   },
   "class_weight": "balanced",
   "random_state": 42,
   "evaluation": {
     "logistic_regression": {
-      "accuracy": 0.6723891273247496,
-      "precision": 0.9154929577464789,
-      "recall": 0.6689536878216124,
-      "f1": 0.7730426164519326,
-      "roc_auc": 0.7278568048737211,
+      "accuracy": 0.7847133757961784,
+      "precision": 0.9736842105263158,
+      "recall": 0.7696879643387816,
+      "f1": 0.8597510373443984,
+      "roc_auc": 0.8986812778603269,
       "confusion_matrix": {
-        "tn": 80,
-        "fp": 36,
-        "fn": 193,
-        "tp": 390
+        "tn": 98,
+        "fp": 14,
+        "fn": 155,
+        "tp": 518
       },
-      "false_positive_rate": 0.3103448275862069,
-      "false_negative_rate": 0.33104631217838765
+      "false_positive_rate": 0.125,
+      "false_negative_rate": 0.2303120356612184
     },
     "random_forest": {
-      "accuracy": 0.8354792560801144,
-      "precision": 0.8887043189368771,
-      "recall": 0.9176672384219554,
-      "f1": 0.9029535864978903,
-      "roc_auc": 0.8078828295972083,
+      "accuracy": 0.9159235668789809,
+      "precision": 0.9443631039531479,
+      "recall": 0.9583952451708767,
+      "f1": 0.9513274336283186,
+      "roc_auc": 0.9157888452557843,
       "confusion_matrix": {
-        "tn": 49,
-        "fp": 67,
-        "fn": 48,
-        "tp": 535
+        "tn": 74,
+        "fp": 38,
+        "fn": 28,
+        "tp": 645
       },
-      "false_positive_rate": 0.5775862068965517,
-      "false_negative_rate": 0.0823327615780446
+      "false_positive_rate": 0.3392857142857143,
+      "false_negative_rate": 0.041604754829123326
     }
   },
   "registry_records": 84111,
@@ -69,11 +103,12 @@
     "smartbugs-curated": 143,
     "smartbugs-wild": 47398
   },
-  "supervised_eligible_unique_contracts": 3399,
+  "supervised_eligible_unique_contracts": 3767,
   "eligible_contracts_by_dataset": {
     "DAppSCAN": 936,
     "SolidiFI-benchmark": 343,
     "paper1-annotated": 2119,
+    "scone-bench": 368,
     "smartbugs-curated": 143
   },
   "conflicting_duplicate_sources_excluded": 3,

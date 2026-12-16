@@ -41,3 +41,24 @@ class _PytestMark:
 
 
 mark = _PytestMark()
+
+def _real_pytest():
+    import os
+
+    # This file is at the repository root, so `python -m pytest` would run it
+    # instead of the installed pytest. Drop the repository root from sys.path,
+    # import the real package, restore sys.path and hand over to it.
+    root = os.path.dirname(os.path.abspath(__file__))
+    saved = list(sys.path)
+    sys.path[:] = [p for p in sys.path if os.path.abspath(p or os.getcwd()) != root]
+    try:
+        import pytest as _installed
+    finally:
+        sys.path[:] = saved
+    return _installed
+
+
+if __name__ == "__main__":
+    import sys
+
+    raise SystemExit(_real_pytest().main(sys.argv[1:]))

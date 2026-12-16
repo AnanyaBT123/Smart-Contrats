@@ -1,0 +1,307 @@
+{
+  "generated": "2026-12-13T15:36:48.285028+00:00",
+  "train_rows": 2167,
+  "test_rows": 589,
+  "categories": 41,
+  "threshold": 0.2,
+  "micro": {
+    "precision": 0.6857,
+    "recall": 0.6342,
+    "f1": 0.659
+  },
+  "macro": {
+    "precision": 0.2328,
+    "recall": 0.1934,
+    "f1": 0.2029
+  },
+  "per_category": {
+    "access_control": {
+      "support": 14,
+      "predicted": 9,
+      "precision": 0.5556,
+      "recall": 0.3571,
+      "f1": 0.4348
+    },
+    "arithmetic": {
+      "support": 217,
+      "predicted": 262,
+      "precision": 0.7366,
+      "recall": 0.8894,
+      "f1": 0.8058
+    },
+    "bad_randomness": {
+      "support": 5,
+      "predicted": 3,
+      "precision": 1.0,
+      "recall": 0.6,
+      "f1": 0.75
+    },
+    "denial_of_service": {
+      "support": 33,
+      "predicted": 31,
+      "precision": 0.6774,
+      "recall": 0.6364,
+      "f1": 0.6562
+    },
+    "front_running": {
+      "support": 4,
+      "predicted": 0,
+      "precision": null,
+      "recall": 0.0,
+      "f1": 0.0
+    },
+    "reentrancy": {
+      "support": 54,
+      "predicted": 49,
+      "precision": 0.5714,
+      "recall": 0.5185,
+      "f1": 0.5437
+    },
+    "short_addresses": {
+      "support": 0,
+      "predicted": 0,
+      "precision": null,
+      "recall": null,
+      "f1": null
+    },
+    "swc_100_function default visibility": {
+      "support": 9,
+      "predicted": 2,
+      "precision": 0.5,
+      "recall": 0.1111,
+      "f1": 0.1818
+    },
+    "swc_102_outdated compiler version": {
+      "support": 18,
+      "predicted": 3,
+      "precision": 0.3333,
+      "recall": 0.0556,
+      "f1": 0.0952
+    },
+    "swc_103_floating pragma": {
+      "support": 19,
+      "predicted": 22,
+      "precision": 0.5,
+      "recall": 0.5789,
+      "f1": 0.5366
+    },
+    "swc_105_unprotected ether withdrawal": {
+      "support": 6,
+      "predicted": 0,
+      "precision": null,
+      "recall": 0.0,
+      "f1": 0.0
+    },
+    "swc_106_unprotected selfdestruct instruction": {
+      "support": 1,
+      "predicted": 0,
+      "precision": null,
+      "recall": 0.0,
+      "f1": 0.0
+    },
+    "swc_108_state variable default visibility": {
+      "support": 3,
+      "predicted": 0,
+      "precision": null,
+      "recall": 0.0,
+      "f1": 0.0
+    },
+    "swc_109_uninitialized storage pointer": {
+      "support": 0,
+      "predicted": 0,
+      "precision": null,
+      "recall": null,
+      "f1": null
+    },
+    "swc_110_assert violation": {
+      "support": 3,
+      "predicted": 0,
+      "precision": null,
+      "recall": 0.0,
+      "f1": 0.0
+    },
+    "swc_111_use of deprecated solidity functions": {
+      "support": 1,
+      "predicted": 0,
+      "precision": null,
+      "recall": 0.0,
+      "f1": 0.0
+    },
+    "swc_112_delegatecall to untrusted callee": {
+      "support": 1,
+      "predicted": 0,
+      "precision": null,
+      "recall": 0.0,
+      "f1": 0.0
+    },
+    "swc_113_dos with failed call": {
+      "support": 6,
+      "predicted": 0,
+      "precision": null,
+      "recall": 0.0,
+      "f1": 0.0
+    },
+    "swc_117_signature malleability": {
+      "support": 0,
+      "predicted": 0,
+      "precision": null,
+      "recall": null,
+      "f1": null
+    },
+    "swc_118_incorrect constructor name": {
+      "support": 0,
+      "predicted": 0,
+      "precision": null,
+      "recall": null,
+      "f1": null
+    },
+    "swc_119_shadowing state variables": {
+      "support": 8,
+      "predicted": 0,
+      "precision": null,
+      "recall": 0.0,
+      "f1": 0.0
+    },
+    "swc_120_weak sources of randomness from chain attributes": {
+      "support": 1,
+      "predicted": 0,
+      "precision": null,
+      "recall": 0.0,
+      "f1": 0.0
+    },
+    "swc_121_missing protection against signature replay attacks": {
+      "support": 0,
+      "predicted": 0,
+      "precision": null,
+      "recall": null,
+      "f1": null
+    },
+    "swc_122_lack of proper signature verification": {
+      "support": 2,
+      "predicted": 0,
+      "precision": null,
+      "recall": 0.0,
+      "f1": 0.0
+    },
+    "swc_123_requirement violation": {
+      "support": 5,
+      "predicted": 0,
+      "precision": null,
+      "recall": 0.0,
+      "f1": 0.0
+    },
+    "swc_124_write to arbitrary storage location": {
+      "support": 3,
+      "predicted": 0,
+      "precision": null,
+      "recall": 0.0,
+      "f1": 0.0
+    },
+    "swc_125_incorrect inheritance order": {
+      "support": 1,
+      "predicted": 0,
+      "precision": null,
+      "recall": 0.0,
+      "f1": 0.0
+    },
+    "swc_126_insufficient gas griefing": {
+      "support": 1,
+      "predicted": 0,
+      "precision": null,
+      "recall": 0.0,
+      "f1": 0.0
+    },
+    "swc_128_dos with block gas limit": {
+      "support": 18,
+      "predicted": 0,
+      "precision": null,
+      "recall": 0.0,
+      "f1": 0.0
+    },
+    "swc_129_typographical error": {
+      "support": 2,
+      "predicted": 0,
+      "precision": null,
+      "recall": 0.0,
+      "f1": 0.0
+    },
+    "swc_131_presence of unused variables": {
+      "support": 6,
+      "predicted": 0,
+      "precision": null,
+      "recall": 0.0,
+      "f1": 0.0
+    },
+    "swc_132_unexpected ether balance": {
+      "support": 1,
+      "predicted": 0,
+      "precision": null,
+      "recall": 0.0,
+      "f1": 0.0
+    },
+    "swc_133_hash collisions with multiple variable length arguments": {
+      "support": 2,
+      "predicted": 0,
+      "precision": null,
+      "recall": 0.0,
+      "f1": 0.0
+    },
+    "swc_134_message call with hardcoded gas amount": {
+      "support": 1,
+      "predicted": 0,
+      "precision": null,
+      "recall": 0.0,
+      "f1": 0.0
+    },
+    "swc_135_code with no effects": {
+      "support": 49,
+      "predicted": 42,
+      "precision": 0.2619,
+      "recall": 0.2245,
+      "f1": 0.2418
+    },
+    "time_manipulation": {
+      "support": 111,
+      "predicted": 141,
+      "precision": 0.7163,
+      "recall": 0.9099,
+      "f1": 0.8016
+    },
+    "transaction_order_dependence": {
+      "support": 23,
+      "predicted": 11,
+      "precision": 1.0,
+      "recall": 0.4783,
+      "f1": 0.6471
+    },
+    "tx_origin_auth": {
+      "support": 15,
+      "predicted": 13,
+      "precision": 1.0,
+      "recall": 0.8667,
+      "f1": 0.9286
+    },
+    "unchecked_low_level_calls": {
+      "support": 64,
+      "predicted": 65,
+      "precision": 0.6923,
+      "recall": 0.7031,
+      "f1": 0.6977
+    },
+    "unhandled+ac0_exceptions": {
+      "support": 0,
+      "predicted": 0,
+      "precision": null,
+      "recall": null,
+      "f1": null
+    },
+    "unhandled_exceptions": {
+      "support": 12,
+      "predicted": 12,
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0
+    }
+  },
+  "caveat": "Absence of a category tag in the source annotations is not a reliable negative; per-category recall is a lower bound."
+}

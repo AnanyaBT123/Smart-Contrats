@@ -1,0 +1,156 @@
+{
+  "generated": "2026-12-13T15:36:15.721945+00:00",
+  "checks": [
+    {
+      "check": "jsonl eligible rows",
+      "claimed": 3399,
+      "actual": 3767,
+      "source": "ML_DATA_LEAKAGE_AUDIT.md / ML_EVALUATION_SUMMARY.json",
+      "status": "mismatch"
+    },
+    {
+      "check": "train rows",
+      "claimed": 2700,
+      "actual": 2999,
+      "source": "ML_EVALUATION_SUMMARY.json",
+      "status": "mismatch"
+    },
+    {
+      "check": "test rows",
+      "claimed": 699,
+      "actual": 768,
+      "source": "ML_EVALUATION_SUMMARY.json",
+      "status": "mismatch"
+    },
+    {
+      "check": "train_features.csv rows",
+      "claimed": 2700,
+      "actual": 2999,
+      "source": "train_features.csv",
+      "status": "mismatch"
+    },
+    {
+      "check": "test_features.csv rows",
+      "claimed": 699,
+      "actual": 768,
+      "source": "test_features.csv",
+      "status": "mismatch"
+    },
+    {
+      "check": "training CSV SHA-256",
+      "claimed": "733669a142a4540c17815844cdcb3b9f0d182de84e88f3e9fa4fd7acc86252ee",
+      "actual": "5ac03778350b719b23e1f71e9121c2ad9c31eb23d06497785894b4ea590b262c",
+      "source": "consolidated_model_metadata.json",
+      "status": "mismatch"
+    },
+    {
+      "check": "saved model random_forest.pkl SHA-256",
+      "claimed": "66eff843ce88f3ef843c044069bcebc8f78f93526d187101208aa6c6901c20c9",
+      "actual": "66eff843ce88f3ef843c044069bcebc8f78f93526d187101208aa6c6901c20c9",
+      "source": "ML_EVALUATION_SUMMARY.json",
+      "status": "match"
+    },
+    {
+      "check": "saved model logistic_regression.pkl SHA-256",
+      "claimed": "932704367b03820370a96ff31965b54f65a6670d3b3b3129db20d80db3e8ab35",
+      "actual": "932704367b03820370a96ff31965b54f65a6670d3b3b3129db20d80db3e8ab35",
+      "source": "ML_EVALUATION_SUMMARY.json",
+      "status": "match"
+    },
+    {
+      "check": "category model SHA-256",
+      "claimed": "n/a",
+      "actual": "ccfbc9636823f9cfc4e7eb279bb14d5e06eff6f6e9c69eda290a11d454c780e2",
+      "source": "consolidated_model_metadata.json",
+      "status": "skipped"
+    },
+    {
+      "check": "split_group overlap claimed by audit",
+      "claimed": 0,
+      "actual": 95,
+      "source": "ML_DATA_LEAKAGE_AUDIT.md",
+      "status": "mismatch"
+    }
+  ],
+  "mismatches": [
+    {
+      "check": "jsonl eligible rows",
+      "claimed": 3399,
+      "actual": 3767,
+      "source": "ML_DATA_LEAKAGE_AUDIT.md / ML_EVALUATION_SUMMARY.json",
+      "status": "mismatch"
+    },
+    {
+      "check": "train rows",
+      "claimed": 2700,
+      "actual": 2999,
+      "source": "ML_EVALUATION_SUMMARY.json",
+      "status": "mismatch"
+    },
+    {
+      "check": "test rows",
+      "claimed": 699,
+      "actual": 768,
+      "source": "ML_EVALUATION_SUMMARY.json",
+      "status": "mismatch"
+    },
+    {
+      "check": "train_features.csv rows",
+      "claimed": 2700,
+      "actual": 2999,
+      "source": "train_features.csv",
+      "status": "mismatch"
+    },
+    {
+      "check": "test_features.csv rows",
+      "claimed": 699,
+      "actual": 768,
+      "source": "test_features.csv",
+      "status": "mismatch"
+    },
+    {
+      "check": "training CSV SHA-256",
+      "claimed": "733669a142a4540c17815844cdcb3b9f0d182de84e88f3e9fa4fd7acc86252ee",
+      "actual": "5ac03778350b719b23e1f71e9121c2ad9c31eb23d06497785894b4ea590b262c",
+      "source": "consolidated_model_metadata.json",
+      "status": "mismatch"
+    },
+    {
+      "check": "split_group overlap claimed by audit",
+      "claimed": 0,
+      "actual": 95,
+      "source": "ML_DATA_LEAKAGE_AUDIT.md",
+      "status": "mismatch"
+    }
+  ],
+  "split_rule": {
+    "rule": "int(SHA256(split_group)[:8], 16) % 10 < 2 -> test",
+    "violating_eligible_rows": 1217,
+    "violating_rows_any_status": 1217,
+    "crossing_split_groups": 95,
+    "crossing_rows_by_dataset": {
+      "DAppSCAN": 303,
+      "smartbugs-curated": 2,
+      "paper1-annotated": 5
+    },
+    "train_size": 2999,
+    "test_size": 768,
+    "train_label_counts": {
+      "1": 2518,
+      "0": 481
+    },
+    "test_label_counts": {
+      "1": 652,
+      "0": 116
+    }
+  },
+  "manifest_counts": {
+    "registry_records": 84111,
+    "supervised_eligible_unique_contracts": 3767
+  },
+  "corpus_sha256": {
+    "labeled_contract_features.jsonl": "8c3b705b00f847998585e34f7dfcc577682b1198ddb4844ed8f124efaebc2007",
+    "train_features.csv": "5ac03778350b719b23e1f71e9121c2ad9c31eb23d06497785894b4ea590b262c",
+    "test_features.csv": "78d61b2e318bedbf08bcf10eb225b3996a0ae93e393a4e9c1b95564c7850f00c"
+  }
+}

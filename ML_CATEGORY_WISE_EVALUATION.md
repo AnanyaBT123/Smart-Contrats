@@ -1,4 +1,6 @@
 > Historical evaluation of the original binary classifier. A separate multi-label category candidate model was subsequently added in `ml/models/category_model.pkl`; it is fit on 2,739 category-labeled source contracts across 41 category labels and has not received independent category evaluation.
+>
+> Superseded: the tables below describe the previously saved binary artifacts on the old 699-row holdout. The classifier has since been retrained on the leakage-free split (2,982 train / 785 holdout); current numbers are in `reports/consolidated_model/metrics.json`.
 
 # ML Category-Wise Evaluation
 

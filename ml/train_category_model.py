@@ -27,7 +27,7 @@ ROWS = ROOT / "datasets" / "consolidated" / "labeled_contract_features.jsonl"
 MODEL_DIR = ROOT / "ml" / "models"
 MODEL_PATH = MODEL_DIR / "category_model.pkl"
 METADATA_PATH = MODEL_DIR / "category_model_metadata.json"
-MIN_POSITIVES = 1
+MIN_POSITIVES = 5
 TRAINABLE_DATASETS = {"paper1-annotated", "DAppSCAN", "SolidiFI-benchmark", "smartbugs-curated"}
 WILD_MANIFEST = ROOT / "datasets" / "normalized" / "smartbugs_wild.jsonl"
 CATEGORY_ALIASES = {
@@ -185,6 +185,54 @@ def adapt_tfidf_to_wild_corpus(vectorizer: TfidfVectorizer, labeled_texts: list[
     }
 
 
+def _fit(texts: list[str], labels: list[set[str]], kept: list[str]) -> dict:
+    vectorizer = TfidfVectorizer(analyzer="char", ngram_range=(3, 4), min_df=2,
+                                 max_features=60_000, sublinear_tf=True,
+                                 strip_accents="unicode", dtype=np.float32)
+    vectorizer.fit(texts)
+    X = vectorizer.transform(texts)
+    binarizer = MultiLabelBinarizer(classes=kept)
+    y = binarizer.fit_transform(labels)
+    classifier = OneVsRestClassifier(
+        SGDClassifier(loss="log_loss", max_iter=1000, tol=1e-3,
+                      class_weight=None, random_state=42, average=True)
+    )
+    classifier.fit(X, y)
+    return {"vectorizer": vectorizer, "classifier": classifier, "labels": kept}
+
+
+def _evaluate(bundle: dict, test_texts: list[str],
+              test_labels: list[set[str]], threshold: float) -> dict:
+    """Multi-label metrics on a held-out split at the shipped threshold."""
+    X = bundle["vectorizer"].transform(test_texts)
+    labels = bundle["labels"]
+    proba = bundle["classifier"].predict_proba(X)
+    true_matrix = MultiLabelBinarizer(classes=labels).fit_transform(test_labels)
+    pred_matrix = (proba >= threshold).astype(int)
+
+    from sklearn.metrics import f1_score, precision_score, recall_score
+    per_label = {}
+    for index, label in enumerate(labels):
+        support = int(true_matrix[:, index].sum())
+        if not support:
+            continue
+        per_label[label] = {
+            "support": support,
+            "precision": round(float(precision_score(true_matrix[:, index], pred_matrix[:, index], zero_division=0)), 4),
+            "recall": round(float(recall_score(true_matrix[:, index], pred_matrix[:, index], zero_division=0)), 4),
+            "f1": round(float(f1_score(true_matrix[:, index], pred_matrix[:, index], zero_division=0)), 4),
+        }
+    return {
+        "threshold": threshold,
+        "test_rows": len(test_texts),
+        "micro_f1": round(float(f1_score(true_matrix, pred_matrix, average="micro", zero_division=0)), 4),
+        "micro_precision": round(float(precision_score(true_matrix, pred_matrix, average="micro", zero_division=0)), 4),
+        "micro_recall": round(float(recall_score(true_matrix, pred_matrix, average="micro", zero_division=0)), 4),
+        "macro_f1": round(float(f1_score(true_matrix, pred_matrix, average="macro", zero_division=0)), 4),
+        "per_label": per_label,
+    }
+
+
 def train() -> dict:
     texts, label_sets, hashes, source_counts = build_training_rows()
     supports = Counter(label for labels in label_sets for label in labels)
@@ -197,6 +245,19 @@ def train() -> dict:
     texts = [texts[i] for i in keep]
     hashes = [hashes[i] for i in keep]
     filtered_labels = [filtered_labels[i] for i in keep]
+
+    rng = np.random.RandomState(42)
+    order = rng.permutation(len(texts))
+    test_size = max(1, int(round(0.2 * len(order))))
+    test_idx = set(order[:test_size].tolist())
+    train_texts = [texts[i] for i in range(len(texts)) if i not in test_idx]
+    train_labels = [filtered_labels[i] for i in range(len(texts)) if i not in test_idx]
+    eval_texts = [texts[i] for i in sorted(test_idx)]
+    eval_labels = [filtered_labels[i] for i in sorted(test_idx)]
+
+    threshold = 0.2
+    eval_bundle = _fit(train_texts, train_labels, kept)
+    evaluation = _evaluate(eval_bundle, eval_texts, eval_labels, threshold)
 
     vectorizer = TfidfVectorizer(analyzer="char", ngram_range=(3, 4), min_df=2,
                                  max_features=60_000, sublinear_tf=True,
@@ -213,7 +274,7 @@ def train() -> dict:
     classifier.fit(X, y)
     MODEL_DIR.mkdir(parents=True, exist_ok=True)
     bundle = {"vectorizer": vectorizer, "classifier": classifier,
-              "labels": kept, "threshold": 0.2, "min_positive_support": MIN_POSITIVES}
+              "labels": kept, "threshold": threshold, "min_positive_support": MIN_POSITIVES}
     with MODEL_PATH.open("wb") as stream:
         pickle.dump(bundle, stream, protocol=pickle.HIGHEST_PROTOCOL)
 
@@ -227,8 +288,9 @@ def train() -> dict:
         "known_vulnerability_rows_only": True,
         "secure_rows_used_for_category_training": 0,
         "feature_type": "character 3-4 gram TF-IDF from Solidity source with comments removed",
+        "evaluation": evaluation,
         "unlabeled_corpus_adaptation": wild_adaptation,
-        "category_score_threshold": 0.2,
+        "category_score_threshold": threshold,
         "minimum_category_positive_support": MIN_POSITIVES,
         "category_aliases": CATEGORY_ALIASES,
         "categories_trained": {label: counts[label] for label in kept},
@@ -244,8 +306,12 @@ def train() -> dict:
         "limitations": [
             "Category tags are model candidates, not confirmed findings or exploitability verdicts.",
             "Source taxonomies remain dataset-native except for the explicit aliases listed in metadata.",
-            "All observed category labels are included; categories with very few examples have weak or no generalization evidence.",
-            "This artifact is fit on all available category-labeled source rows and has no independent category test result.",
+            "Categories retained need at least "
+            f"{MIN_POSITIVES} source-backed examples; rarer ones are listed in "
+            "categories_omitted_below_minimum_support and fall back to the static rule layer.",
+            "The shipped model is refit on all labeled rows after the held-out evaluation; "
+            "metrics under 'evaluation' come from a 20% held-out split (random_state=42) and "
+            "measure generalization, not the shipped fit.",
             "The category model categorizes labeled-positive records; the separate binary model handles the vulnerable/secure decision.",
             "The source annotations vary in completeness; absence of a tag is not a reliable negative label.",
             "Solidity comments are removed to reduce label leakage from explanatory comments and audit annotations.",

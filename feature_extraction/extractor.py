@@ -37,13 +37,87 @@ def _extract_function_bodies(src: str) -> List[Tuple[str, str]]:
     return functions
 
 
+def _extract_function_definitions(src: str) -> List[Tuple[str, str, str]]:
+    """Extract (name, header, body) triples, header carrying visibility and modifiers."""
+    definitions = []
+    pattern = re.compile(r"\bfunction\s+([A-Za-z0-9_]*)\s*\([^)]*\)[^{;]*\{")
+    for match in pattern.finditer(src):
+        start_brace = match.end() - 1
+        depth = 0
+        end_brace = start_brace
+        for i in range(start_brace, len(src)):
+            if src[i] == "{":
+                depth += 1
+            elif src[i] == "}":
+                depth -= 1
+                if depth == 0:
+                    end_brace = i
+                    break
+        definitions.append((match.group(1) or "anonymous", match.group(0), src[start_brace + 1:end_brace]))
+    return definitions
+
+
+def _strip_comments_and_strings(source: str) -> str:
+    """Blank comments and string literals, keeping offsets and line breaks intact.
+
+    Feature regexes must only see code: Solidity prose such as "reentrancy is now
+    harmless" or a revert message like "transfer failed" otherwise sets flags such
+    as timestamp_dependency or transfer_or_send_used.
+    """
+    out = list(source)
+    i, n = 0, len(source)
+    while i < n:
+        ch = source[i]
+        nxt = source[i + 1] if i + 1 < n else ""
+        if ch == "/" and nxt == "/":
+            while i < n and source[i] != "\n":
+                out[i] = " "
+                i += 1
+        elif ch == "/" and nxt == "*":
+            out[i] = out[i + 1] = " "
+            i += 2
+            while i < n and not (source[i] == "*" and i + 1 < n and source[i + 1] == "/"):
+                if source[i] != "\n":
+                    out[i] = " "
+                i += 1
+            if i < n:
+                out[i] = " "
+                if i + 1 < n:
+                    out[i + 1] = " "
+                i += 2
+        elif ch in "\"'":
+            quote = ch
+            out[i] = " "
+            i += 1
+            while i < n:
+                current = source[i]
+                if current == "\\":
+                    out[i] = " "
+                    if i + 1 < n:
+                        out[i + 1] = " "
+                    i += 2
+                    continue
+                if current == quote:
+                    out[i] = " "
+                    i += 1
+                    break
+                if current != "\n":
+                    out[i] = " "
+                i += 1
+        else:
+            i += 1
+    return "".join(out)
+
+
 def extract_features_from_source(source_code: str) -> Dict[str, Union[int, float]]:
     """
     Extract comprehensive numerical feature dictionary from Solidity source code.
     Includes both the research prompt specification and ML training features.
     """
-    src = source_code
-    lines = [line.strip() for line in src.splitlines() if line.strip() and not line.strip().startswith("//")]
+    raw_source = source_code
+    src = _strip_comments_and_strings(source_code)
+    lines = [line.strip() for line in raw_source.splitlines()
+             if line.strip() and not line.strip().startswith("//")]
     loc = len(lines)
 
     # Contract definition
@@ -115,6 +189,42 @@ def extract_features_from_source(source_code: str) -> Dict[str, Union[int, float
 
     cei_flag = 1 if (state_update_after_call == 0) else 0
 
+    # Semantic vulnerability-pattern features. These target constructs that the
+    # aggregate counters above cannot see, such as a checked or unchecked
+    # arithmetic block, a commit-reveal scheme, or an unguarded external setter.
+    unchecked_block = 1 if re.search(r"\bunchecked\s*\{", src) else 0
+    safe_math = 1 if re.search(r"\b(SafeMath|SafeERC20)\b", src) else 0
+    inverted_access = 1 if re.search(r"require\s*\([^;]*(msg\.sender|tx\.origin)\s*!=", src) else 0
+    tx_origin_auth = 1 if (tx_origin and re.search(r"\b(require|assert|if)\s*\([^;]*tx\.origin", src)) else 0
+    assembly_present = 1 if re.search(r"\bassembly\s*\{", src) else 0
+    calldata_parse = 1 if re.search(r"calldataload|abi\.decode|shr\s*\(", src) else 0
+    block_randomness = 1 if (
+        re.search(r"blockhash\s*\(", src)
+        or re.search(r"(keccak256|sha256)\s*\([^;)]*block\.(timestamp|number|difficulty|prevrandao|coinbase)", src)
+        or re.search(r"block\.(timestamp|number|difficulty|prevrandao|coinbase)[^;\n]*%", src)
+        or re.search(r"%[^;\n]*block\.(timestamp|number|difficulty|prevrandao|coinbase)", src)
+    ) else 0
+    commit_reveal = 1 if (
+        re.search(r"\bcommit", src, re.IGNORECASE)
+        and re.search(r"(keccak256|abi\.encode)", src)
+    ) else 0
+    guarded_subtraction = 0
+    payment_loop = 0
+    unprotected_state_write = 0
+    declaration = re.compile(r"\b(uint\d*|int\d*|address|bool|string|bytes\d*|mapping)\b[^;=()]*=")
+    assignment = re.compile(r"(?<![=!<>+*/-])\b[A-Za-z_]\w*(\[[^\]]*\])?\s*(?:[-+*/]?=)\s*(?!=)")
+    for _name, header, body in _extract_function_definitions(src):
+        if "-=" in body and re.search(r"require\s*\([^;]*>=", body):
+            guarded_subtraction = 1
+        if re.search(r"\b(for|while)\b", body) and re.search(r"\.(call|transfer|send)\s*[({]", body):
+            payment_loop = 1
+        external_public = re.search(r"\b(external|public)\b", header) is not None
+        has_modifier_guard = re.search(r"\bonly[A-Za-z0-9_]*", header) is not None
+        unguarded = not re.search(r"\b(require|assert|revert|msg\.sender|_msgSender)\b", body)
+        writes_state = assignment.search(body) is not None and declaration.search(body) is None
+        if external_public and not has_modifier_guard and unguarded and writes_state:
+            unprotected_state_write = 1
+
     return {
         # Research specification feature set
         "number_of_functions": number_of_functions,
@@ -169,7 +279,69 @@ def extract_features_from_source(source_code: str) -> Dict[str, Union[int, float
         "has_withdraw_function": has_withdraw,
         "has_modifier": 1 if modifier_count > 0 else 0,
         "loc": loc,
+
+        # Semantic vulnerability-pattern features
+        "unchecked_block_present": unchecked_block,
+        "safe_math_used": safe_math,
+        "inverted_access_check": inverted_access,
+        "tx_origin_auth": tx_origin_auth,
+        "assembly_present": assembly_present,
+        "calldata_address_parse": calldata_parse,
+        "block_randomness": block_randomness,
+        "commit_reveal_present": commit_reveal,
+        "guarded_subtraction": guarded_subtraction,
+        "payment_loop": payment_loop,
+        "unprotected_state_write": unprotected_state_write,
     }
+
+
+MODEL_FEATURE_KEYS = (
+    # Structure and size
+    "loc",
+    "function_count",
+    "external_calls_count",
+    "number_of_call_value_operations",
+    "number_of_state_variables",
+    "number_of_mappings",
+    "number_of_payable_functions",
+    "number_of_low_level_calls",
+    "number_of_contracts",
+    "number_of_modifiers",
+    "cyclomatic_complexity",
+    "require_statements",
+    "assert_statements",
+    "emit_events",
+    "has_payable_fallback",
+    "has_receive_function",
+    # Interaction and control flow
+    "state_update_after_external_call",
+    "checks_before_external_call",
+    "reentrancy_guard_present",
+    "has_withdraw_function",
+    "transfer_or_send_used",
+    "delegatecall_present",
+    "external_call_present",
+    "checks_effects_interactions",
+    "eth_balance_checks",
+    "payment_loop",
+    # Vulnerability-pattern signals
+    "timestamp_dependency",
+    "tx_origin_usage",
+    "tx_origin_auth",
+    "selfdestruct_present",
+    "integer_overflow_risk",
+    "unchecked_return_value",
+    "access_control_present",
+    "inverted_access_check",
+    "unprotected_state_write",
+    "unchecked_block_present",
+    "safe_math_used",
+    "guarded_subtraction",
+    "assembly_present",
+    "calldata_address_parse",
+    "block_randomness",
+    "commit_reveal_present",
+)
 
 
 def extract_features(sol_file_path: str) -> Dict[str, Union[int, float]]:

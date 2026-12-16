@@ -8,22 +8,23 @@ The current evaluation is reproducible for the saved mixed split, but it is **no
 
 ## Split and sample trace
 
-- Training set: 2,700 unique source hashes (2,219 positive, 481 negative).
-- Holdout: 699 unique source hashes (583 positive, 116 negative).
-- Samples originate from Paper 1, DAppSCAN, SolidiFI and SmartBugs Curated; membership overlaps when the same source is present in multiple datasets.
-- The split groups byte-identical source via `content_sha256`; `train_features.csv` and `test_features.csv` have zero exact hash or `split_group` overlap.
+- Training set: 2,982 unique source hashes (2,497 positive, 485 negative).
+- Holdout: 785 unique source hashes (673 positive, 112 negative).
+- Samples originate from Paper 1, DAppSCAN, SolidiFI, SCONE and SmartBugs Curated; membership overlaps when the same source is present in multiple datasets.
+- The split groups content-normalized duplicates and DAppSCAN project folders via `split_group`; `train_features.csv` and `test_features.csv` have zero exact hash or `split_group` overlap (pinned by `tests/test_ml.py::test_consolidated_split_is_group_disjoint`).
 - Actual assignment: `int(SHA256(split_group)[:8], 16) % 10 < 2` is test; otherwise train (roughly 80/20, deterministic).
 - Metadata field `random_state=42` is **not** used by this hash split; it governs model estimator seeds / is recorded metadata.
 - The stored training CSV hash matches model metadata.
 
 | Source membership | Train samples | Train positive / negative | Holdout samples | Holdout positive / negative |
 |---|---:|---:|---:|---:|
-| paper1-annotated | 1699 | 1218 / 481 | 420 | 304 / 116 |
-| DAppSCAN | 731 | 731 / 0 | 205 | 205 / 0 |
-| SolidiFI-benchmark | 269 | 269 / 0 | 74 | 74 / 0 |
-| smartbugs-curated | 111 | 111 / 0 | 32 | 32 / 0 |
+| paper1-annotated | 1688 | 1203 / 485 | 431 | 319 / 112 |
+| DAppSCAN | 739 | 739 / 0 | 197 | 197 / 0 |
+| SolidiFI-benchmark | 261 | 261 / 0 | 82 | 82 / 0 |
+| smartbugs-curated | 114 | 114 / 0 | 29 | 29 / 0 |
+| scone-bench | 293 | 293 / 0 | 75 | 75 / 0 |
 
-Counts are source memberships and overlap; they must not be summed as disjoint partition totals. The combined eligible feature set contains 3,399 unique labeled source hashes.
+Counts are source memberships and overlap; they must not be summed as disjoint partition totals. The combined eligible feature set contains 3,767 unique labeled source hashes.
 
 ## Duplicate and grouping audit
 

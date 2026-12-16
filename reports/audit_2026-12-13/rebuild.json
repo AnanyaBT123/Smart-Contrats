@@ -1,0 +1,21 @@
+{
+  "generated": "2026-12-13T15:36:15.768812+00:00",
+  "rule": "same hash rule applied to the consolidated increase group identity",
+  "train_size": 2982,
+  "test_size": 785,
+  "train_label_counts": {
+    "1": 2497,
+    "0": 485
+  },
+  "test_label_counts": {
+    "1": 673,
+    "0": 112
+  },
+  "split_group_overlap": 0,
+  "content_sha256_overlap": 0,
+  "test_positive_share": 0.8573,
+  "outputs": [
+    "train_features.csv",
+    "test_features.csv"
+  ]
+}

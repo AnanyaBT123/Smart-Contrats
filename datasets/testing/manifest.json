@@ -1,0 +1,29 @@
+{
+  "created_at": "2026-12-14T16:47:45.870886+00:00",
+  "purpose": "held-out evaluation only; never merged into training",
+  "rows": 95,
+  "label_counts": {
+    "0": 47,
+    "1": 48
+  },
+  "categories": [
+    "access_control",
+    "arithmetic",
+    "bad_randomness",
+    "denial_of_service",
+    "front_running",
+    "reentrancy",
+    "short_address",
+    "time_manipulation",
+    "unchecked_low_level_calls"
+  ],
+  "origins": [
+    "repository_contracts",
+    "synthetic_suite"
+  ],
+  "corpus_rows_compared": 3767,
+  "corpus_hash_overlap": 0,
+  "duplicate_rows_within_heldout": 0,
+  "dropped_for_corpus_overlap": [],
+  "output": "heldout_contracts.csv"
+}
