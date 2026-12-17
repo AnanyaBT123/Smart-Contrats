@@ -53,7 +53,12 @@ contract SecureVaultReentrancyTest is Test {
 
         // Attacker deposits 1 ETH, then immediately tries to re-enter
         vm.prank(ATTACKER_EOA);
-        attacker.attack{value: ATTACKER_DEPOSIT_ETH}();
+        bool attackCompleted;
+        try attacker.attack{value: ATTACKER_DEPOSIT_ETH}() {
+            attackCompleted = true;
+        } catch {
+            emit log(">>> ATTACK REVERTED: reentrant withdraws rolled back");
+        }
 
         uint256 vaultAfter   = address(vault).balance;
         uint256 attackerAfter = address(attacker).balance;
@@ -64,7 +69,7 @@ contract SecureVaultReentrancyTest is Test {
         emit log_named_uint("Re-entrant call count",               attackCount);
 
         // Log whether the exploit succeeded
-        if (attackerAfter > ATTACKER_DEPOSIT_ETH) {
+        if (attackCompleted && attackerAfter > ATTACKER_DEPOSIT_ETH) {
             emit log(">>> EXPLOIT SUCCEEDED: attacker drained more than deposited");
         } else {
             emit log(">>> EXPLOIT FAILED: reentrancy guard or CEI prevented drain");
@@ -94,7 +99,7 @@ contract SecureVaultReentrancyTest is Test {
             );
         } catch {
             // Reverted – also acceptable (guard worked)
-            emit log("Attack reverted – reentrancy guard active");
+            emit log("Attack reverted - reentrancy guard active");
         }
     }
 }

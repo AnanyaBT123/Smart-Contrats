@@ -130,7 +130,12 @@ contract {contract_name}ReentrancyTest is Test {{
 
         // Attacker deposits 1 ETH, then immediately tries to re-enter
         vm.prank(ATTACKER_EOA);
-        attacker.attack{{value: ATTACKER_DEPOSIT_ETH}}();
+        bool attackCompleted;
+        try attacker.attack{{value: ATTACKER_DEPOSIT_ETH}}() {{
+            attackCompleted = true;
+        }} catch {{
+            emit log(">>> ATTACK REVERTED: reentrant withdraws rolled back");
+        }}
 
         uint256 vaultAfter   = address(vault).balance;
         uint256 attackerAfter = address(attacker).balance;
@@ -141,7 +146,7 @@ contract {contract_name}ReentrancyTest is Test {{
         emit log_named_uint("Re-entrant call count",               attackCount);
 
         // Log whether the exploit succeeded
-        if (attackerAfter > ATTACKER_DEPOSIT_ETH) {{
+        if (attackCompleted && attackerAfter > ATTACKER_DEPOSIT_ETH) {{
             emit log(">>> EXPLOIT SUCCEEDED: attacker drained more than deposited");
         }} else {{
             emit log(">>> EXPLOIT FAILED: reentrancy guard or CEI prevented drain");
@@ -171,7 +176,7 @@ contract {contract_name}ReentrancyTest is Test {{
             );
         }} catch {{
             // Reverted – also acceptable (guard worked)
-            emit log("Attack reverted – reentrancy guard active");
+            emit log("Attack reverted - reentrancy guard active");
         }}
     }}
 }}
@@ -247,6 +252,15 @@ contract {contract_name}UncheckedCallTest is Test {{
 
 def _infer_contract_name(contract_path: str) -> str:
     """Derive a contract name from its file path (strip extension, camel-case)."""
+    try:
+        source = Path(contract_path).read_text(encoding="utf-8", errors="ignore")
+    except OSError:
+        source = ""
+    stripped = re.sub(r"/\*.*?\*/", "", source, flags=re.DOTALL)
+    stripped = re.sub(r"//[^\n]*", "", stripped)
+    declared = re.search(r"\b(?:abstract\s+)?contract\s+([A-Za-z_]\w*)", stripped)
+    if declared:
+        return declared.group(1)
     stem = Path(contract_path).stem
     # Remove any non-alphanumeric characters except underscores
     stem = re.sub(r"[^a-zA-Z0-9_]", "", stem)

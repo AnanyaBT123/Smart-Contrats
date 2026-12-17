@@ -1,21 +1,21 @@
 {
   "cycle": 1,
-  "at": "2026-12-16T11:55:35.763486+00:00",
+  "at": "2026-12-17T01:59:42.360599+00:00",
   "passed": true,
   "suite": {
     "step": "pytest",
     "exit_code": 0,
-    "seconds": 5.8,
+    "seconds": 6.9,
     "summary": [
       "    warnings.warn(\"y_pred contains classes not in y_true\")",
       "-- Docs: https://docs.pytest.org/en/stable/how-to/capture-warnings.html",
-      "======================== 75 passed, 2 warnings in 5.13s ========================"
+      "======================== 75 passed, 2 warnings in 5.99s ========================"
     ]
   },
   "heldout": {
     "step": "heldout",
     "exit_code": 0,
-    "seconds": 0.8,
+    "seconds": 0.6,
     "rows": 95,
     "recall": 0.9791666666666666,
     "specificity": 0.9574468085106383,

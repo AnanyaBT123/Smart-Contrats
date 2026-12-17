@@ -67,7 +67,11 @@ def execute_dynamic_test(
     foundry_available = _foundry_available()
 
     if foundry_available:
-        result = run_foundry_test(test_file)
+        project_dir, staged_test = _stage_foundry_project(contract_path, test_file)
+        try:
+            result = run_foundry_test(staged_test, project_root=project_dir)
+        finally:
+            shutil.rmtree(project_dir, ignore_errors=True)
         result["method"] = "foundry"
         result["foundry_available"] = True
     else:
@@ -81,7 +85,56 @@ def execute_dynamic_test(
     return result
 
 
-def run_foundry_test(test_file: str) -> dict:
+_REPO_ROOT = Path(__file__).resolve().parents[1]
+_FORGE_STD = _REPO_ROOT / "lib" / "forge-std"
+
+
+def _stage_foundry_project(contract_path: str, test_file: str) -> tuple[str, str]:
+    """Assemble a throwaway Foundry project that compiles *contract_path* and *test_file*."""
+    project = tempfile.mkdtemp(prefix="foundry_reentrancy_")
+    src_dir = os.path.join(project, "src")
+    test_dir = os.path.join(project, "test")
+    lib_dir = os.path.join(project, "lib")
+    os.makedirs(src_dir)
+    os.makedirs(test_dir)
+    os.makedirs(lib_dir)
+
+    shutil.copyfile(contract_path, os.path.join(src_dir, "Target.sol"))
+    shutil.copyfile(
+        _REPO_ROOT / "contracts" / "attackers" / "ReentrancyAttacker.sol",
+        os.path.join(src_dir, "ReentrancyAttacker.sol"),
+    )
+
+    with open(test_file, encoding="utf-8") as fh:
+        code = fh.read()
+    code = re.sub(
+        r'import\s+"\.\./contracts/vulnerable/[^"]+\.sol";',
+        'import "../src/Target.sol";',
+        code,
+    )
+    code = re.sub(
+        r'import\s+"\.\./contracts/attackers/ReentrancyAttacker\.sol";',
+        'import "../src/ReentrancyAttacker.sol";',
+        code,
+    )
+    staged_test = os.path.join(test_dir, os.path.basename(test_file))
+    with open(staged_test, "w", encoding="utf-8") as fh:
+        fh.write(code)
+
+    os.symlink(str(_FORGE_STD), os.path.join(lib_dir, "forge-std"))
+    with open(os.path.join(project, "foundry.toml"), "w", encoding="utf-8") as fh:
+        fh.write(
+            '[profile.default]\n'
+            'src = "src"\n'
+            'test = "test"\n'
+            'libs = ["lib"]\n'
+            'solc_version = "0.8.19"\n'
+            'remappings = ["forge-std/=lib/forge-std/src/"]\n'
+        )
+    return project, staged_test
+
+
+def run_foundry_test(test_file: str, project_root: str | None = None) -> dict:
     """Run ``forge test`` on *test_file* and parse the output.
 
     Returns
@@ -90,11 +143,12 @@ def run_foundry_test(test_file: str) -> dict:
         Parsed results.  ``success`` is ``True`` when ``forge`` exits 0.
         ``trace`` contains the raw stdout.
     """
-    base_dir = _find_foundry_project_root(test_file)
+    base_dir = project_root or _find_foundry_project_root(test_file)
+    match_path = os.path.relpath(test_file, base_dir) if project_root else test_file
 
     cmd = [
         "forge", "test",
-        "--match-path", test_file,
+        "--match-path", match_path,
         "-vvvv",           # maximum verbosity for trace
         "--no-match-test", "SKIP",
     ]
@@ -286,6 +340,14 @@ def _parse_foundry_output(raw: str) -> dict:
     m = re.search(r"Re-entrant call count[:\s]+(\d+)", raw, re.IGNORECASE)
     if m:
         result["reentrant_calls"] = int(m.group(1))
+    if result["reentrant_calls"] == 0:
+        # A reverted attack resets attackCount to 0; count the ReentrantCall
+        # events forge traced before the revert, per test, and take the max.
+        for section in re.split(r"(?m)^(?=\[(?:PASS|FAIL))", raw):
+            result["reentrant_calls"] = max(
+                result["reentrant_calls"],
+                len(re.findall(r"emit ReentrantCall\(", section)),
+            )
 
     # Gas usage
     m = re.search(r"Gas used[:\s]+([\d_,]+)", raw, re.IGNORECASE)
